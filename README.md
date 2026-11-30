@@ -1,14 +1,14 @@
 <p align="right"><a href="README.en.md">🇬🇧 English</a></p>
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="AllForOne">
+  <img src="assets/hero.svg" width="100%" alt="AllForOne: los comentarios «REPO» de un reel pasan por gh y salen como repos verificados">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/repos-182-a78bfa?style=for-the-badge&labelColor=0f172a" alt="repos">
-  <img src="https://img.shields.io/badge/áreas-12-22d3ee?style=for-the-badge&labelColor=0f172a" alt="áreas">
-  <img src="https://img.shields.io/badge/tips-53-f472b6?style=for-the-badge&labelColor=0f172a" alt="tips">
-  <img src="https://img.shields.io/badge/actualizado-2026--11--30-34d399?style=for-the-badge&labelColor=0f172a" alt="actualizado">
+  <img src="https://img.shields.io/badge/repos-182-d62976?style=for-the-badge&labelColor=0d1117" alt="repos">
+  <img src="https://img.shields.io/badge/áreas-12-962fbf?style=for-the-badge&labelColor=0d1117" alt="áreas">
+  <img src="https://img.shields.io/badge/tips-53-fa7e1e?style=for-the-badge&labelColor=0d1117" alt="tips">
+  <img src="https://img.shields.io/badge/actualizado-2026--11--30-3fb950?style=for-the-badge&labelColor=0d1117" alt="actualizado">
 </p>
 
 <h3 align="center">Los repos que los reels te piden «comentá X» para pasarte.<br>Acá, gratis, verificados y listos para instalar.</h3>
@@ -376,7 +376,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 3.7k · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/Vincentwei1021/anything2explainer)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 <details>
@@ -390,7 +390,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 357 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CK42BB/vox-explainer-skill)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 <details>
@@ -404,7 +404,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 527 · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 <details>
@@ -418,7 +418,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 100 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/lintsinghua/paint-mv-skills)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 <details>
@@ -432,7 +432,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 5.6k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/cgzirim/seek-tune)
 
-🎥 Visto en: [▶ Post de fotos: Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/)
+🎥 Visto en: [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/)
 
 </details>
 <details>
@@ -488,7 +488,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 28.2k · 📚 librería · 📄 MIT · 🌐 [web](https://resemble-ai.github.io/chatterbox_demopage/) · 🐙 [GitHub](https://github.com/resemble-ai/chatterbox)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -502,7 +502,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 113.8k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/openai/whisper)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 
@@ -562,7 +562,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 3.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/LottieFiles/motion-design-skill)
 
-🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/)
+🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
 </details>
 <details>
@@ -660,7 +660,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 19.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/greensock/gsap-skills)
 
-🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/), [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
+🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/), [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
 
 </details>
 <details>
@@ -772,7 +772,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 23.7k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Vincentwei1021/video-shotcraft)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
 
 </details>
 <details>
@@ -786,7 +786,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 3.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/bangtutorial/bang-motion)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 <details>
@@ -800,7 +800,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 1.5k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/haidrrrry/claude-remotion-skill)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
 </details>
 
@@ -876,7 +876,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 119.3k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/pbakaus/impeccable)
 
-🎥 Visto en: [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/), [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -918,7 +918,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 2.2k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/zanwei/design-dna)
 
-🎥 Visto en: [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/)
+🎥 Visto en: [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
 </details>
 <details>
@@ -932,7 +932,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 912 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🌐 [web](https://genjutsu.athevon.dev) · 🐙 [GitHub](https://github.com/AThevon/genjutsu)
 
-🎥 Visto en: [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/)
+🎥 Visto en: [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
 </details>
 <details>
@@ -946,7 +946,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 63.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/Nutlope/hallmark)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -960,7 +960,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 534 · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/senlindesign/taste-skill)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -974,7 +974,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 75.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/cathrynlavery/diagram-design)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -1129,7 +1129,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 6.7k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/czlonkowski/n8n-skills)
 
-🎥 Visto en: [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/)
+🎥 Visto en: [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
 </details>
 <details>
@@ -1143,7 +1143,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 75.2k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/blader/humanizer)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -1157,7 +1157,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 107.2k · 📚 librería · 📄 BSD-3-Clause · 🐙 [GitHub](https://github.com/D4Vinci/Scrapling)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -1199,7 +1199,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 4.1k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Jakeschincariol/linkedin-agent-skill)
 
-🎥 Visto en: [▶ Post de fotos: Cristian | News AI](https://www.instagram.com/reel/DgE57NGE3L5/)
+🎥 Visto en: [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/)
 
 </details>
 <details>
@@ -1213,7 +1213,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 4 · 🧩 skill · 📄 MIT. · 🌐 [web](https://liftli.ai/skills/) · 🐙 [GitHub](https://github.com/liftli-ai/linkedin-agent-skills)
 
-🎥 Visto en: [▶ Post de fotos: Cristian | News AI](https://www.instagram.com/reel/DgE57NGE3L5/)
+🎥 Visto en: [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/)
 
 </details>
 <details>
@@ -1227,7 +1227,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 4 · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/artificialguybr/resume-ats-linkedin-optimizer)
 
-🎥 Visto en: [▶ Post de fotos: Cristian | News AI](https://www.instagram.com/reel/DgE57NGE3L5/)
+🎥 Visto en: [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/)
 
 </details>
 <details>
@@ -1241,7 +1241,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 12 · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Flitternie/linkedin-optimizer)
 
-🎥 Visto en: [▶ Post de fotos: Cristian | News AI](https://www.instagram.com/reel/DgE57NGE3L5/)
+🎥 Visto en: [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/)
 
 </details>
 <details>
@@ -1297,7 +1297,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 42.7k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://postiz.com) · 🐙 [GitHub](https://github.com/gitroomhq/postiz-app)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -1311,7 +1311,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 6.9k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://httpsms.com) · 🐙 [GitHub](https://github.com/NdoleStudio/httpsms)
 
-🎥 Visto en: [▶ Post de fotos: Github Projects](https://www.instagram.com/reel/DgVAEgFhpBt/)
+🎥 Visto en: [Github Projects](https://www.instagram.com/reel/DgVAEgFhpBt/)
 
 </details>
 
@@ -1873,7 +1873,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 88.3k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/rtk-ai/rtk)
 
-🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [@stj.taneja](https://www.instagram.com/reel/DgG34V_uEGZ/), [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [@stj.taneja](https://www.instagram.com/reel/DgG34V_uEGZ/), [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -1887,7 +1887,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 155.2k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Graphify-Labs/graphify)
 
-🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -1901,7 +1901,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 201.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/DietrichGebert/ponytail)
 
-🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -1957,7 +1957,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 202.6k · 🗂️ colección · 📄 cada skill trae la suya · 🐙 [GitHub](https://github.com/anthropics/skills)
 
-🎥 Visto en: [▶ Post de fotos: Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
+🎥 Visto en: [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
 </details>
 <details>
@@ -1971,7 +1971,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 16.8k · ⌨️ CLI · 📄 MIT · 🐙 [GitHub](https://github.com/ast-grep/ast-grep)
 
-🎥 Visto en: [▶ Post de fotos: Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/)
+🎥 Visto en: [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/)
 
 </details>
 <details>
@@ -1985,7 +1985,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 34.6k · 🧷 plugin · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/mksglu/context-mode)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -1999,7 +1999,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 123.8k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/JuliusBrussee/caveman)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2013,7 +2013,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 81.2k · 📚 librería · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/headroomlabs-ai/headroom)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2027,7 +2027,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 33k · 🔌 MCP · 📄 MIT · 🐙 [GitHub](https://github.com/tirth8205/code-review-graph)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2041,7 +2041,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 471 · 🔌 MCP · 📄 MIT · 🐙 [GitHub](https://github.com/elara-labs/code-context-engine)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2055,7 +2055,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 184 · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/diegosouzapw/OmniGlyph)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2069,7 +2069,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 484.1k · 🔌 MCP · 📄 MIT · 🐙 [GitHub](https://github.com/morluto/rea)
 
-🎥 Visto en: [▶ Post de fotos: Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/), [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/), [@tobi.tecnologia](https://www.instagram.com/reel/DgMCH5HsBUO/)
+🎥 Visto en: [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/), [@tobi.tecnologia](https://www.instagram.com/reel/DgMCH5HsBUO/)
 
 </details>
 <details>
@@ -2083,7 +2083,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 28.3k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/NVIDIA/SkillSpector)
 
-🎥 Visto en: [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/)
+🎥 Visto en: [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
 </details>
 <details>
@@ -2097,7 +2097,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 29.4k · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/elementalsouls/Claude-BugHunter)
 
-🎥 Visto en: [▶ Post de fotos: Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/)
+🎥 Visto en: [Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/)
 
 </details>
 <details>
@@ -2307,7 +2307,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 72k · 🤖 agente · 📄 Apache-2.0 · 🌐 [web](https://cline.bot) · 🐙 [GitHub](https://github.com/cline/cline)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 
@@ -2372,7 +2372,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 24.1k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://egm.dev) · 🐙 [GitHub](https://github.com/google/elephant-goldfish-model)
 
-🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Dfzrv8tDyCQ/), [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/)
+🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Dfzrv8tDyCQ/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
 </details>
 <details>
@@ -2414,7 +2414,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 330.3k · 🧷 plugin · 📄 MIT · 🌐 [web](https://claude.com/plugins/superpowers) · 🐙 [GitHub](https://github.com/obra/superpowers)
 
-🎥 Visto en: [@orbit.builders](https://www.instagram.com/reel/DgG4rwDDUfe/), [@_mati.alvez](https://www.instagram.com/reel/DgJShIVEjAJ/), [▶ Post de fotos: Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/)
+🎥 Visto en: [@orbit.builders](https://www.instagram.com/reel/DgG4rwDDUfe/), [@_mati.alvez](https://www.instagram.com/reel/DgJShIVEjAJ/), [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
 </details>
 <details>
@@ -2428,7 +2428,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 77.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/mvanhorn/last30days-skill)
 
-🎥 Visto en: [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
 </details>
 <details>
@@ -2498,7 +2498,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 | **[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)** 🆕 | 40.8k | 🛠️ otro | Mensajes de clientes en una sola bandeja (en vez de Intercom) |
 | **[CapSoftware/Cap](https://github.com/CapSoftware/Cap)** 🆕 | 25.8k | 🛠️ otro | Grabar la pantalla y compartirla con un link (en vez de Loom) |
 | **[WordPress/openverse](https://github.com/WordPress/openverse)** 🆕 | 890 | 🛠️ otro | Buscador de sonidos, música e imágenes con licencia libre (en vez de bancos pagos) |
-| **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** ⚠️ 🆕 | 60.4k | 🛠️ otro | Servidor local compatible con la API de Anthropic que reparte entre modelos gratis (Gemini, Grok, Kimi, Qwen…): Claude Code sin suscripción, pero sin modelos de Claude |
+| **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** ⚠️ 🆕 | 60.5k | 🛠️ otro | Servidor local compatible con la API de Anthropic que reparte entre modelos gratis (Gemini, Grok, Kimi, Qwen…): Claude Code sin suscripción, pero sin modelos de Claude |
 | **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** ⚠️ 🆕 | 74.6k | 🛠️ otro | Puente para usar Claude Code, Codex u OpenCode con modelos gratis de 61 proveedores, con cambio automático si uno se cae (no son modelos de Claude) |
 | **[ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway)** 🆕 | 302 | 🛠️ otro | Pasarela única para 30+ proveedores de IA: manda cada pedido al más barato y cachea respuestas repetidas (para apps con API) |
 | **[storytold/wordcraft](https://github.com/storytold/wordcraft)** 🆕 | 18.8k | 🛠️ otro | Procesador de textos libre que abre y guarda .docx, con control de cambios, citas y PDF; reemplaza a Word |
@@ -2620,7 +2620,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 40.8k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://www.chatwoot.com) · 🐙 [GitHub](https://github.com/chatwoot/chatwoot)
 
-🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -2634,7 +2634,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 25.8k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://cap.so) · 🐙 [GitHub](https://github.com/CapSoftware/Cap)
 
-🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -2660,7 +2660,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README; cuentas gratis en los proveedores.
 
-⭐ 60.4k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/tashfeenahmed/freellmapi)
+⭐ 60.5k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/tashfeenahmed/freellmapi)
 
 🎥 Visto en: [@pietrodrame.ai](https://www.instagram.com/reel/DgHzQqZs1wR/)
 
@@ -2690,7 +2690,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 302 · 🛠️ otro · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/ferro-labs/ai-gateway)
 
-🎥 Visto en: [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
+🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
 </details>
 <details>
@@ -2774,7 +2774,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 38.4k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/ItzCrazyKns/Vane)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -2788,7 +2788,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 61.7k · 🛠️ otro · 📄 AGPL-3.0 con partes comerciales · 🌐 [web](https://twenty.com) · 🐙 [GitHub](https://github.com/twentyhq/twenty)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -2802,7 +2802,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 24.5k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://listmonk.app) · 🐙 [GitHub](https://github.com/knadh/listmonk)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 <details>
@@ -2816,7 +2816,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 16k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://documenso.com) · 🐙 [GitHub](https://github.com/documenso/documenso)
 
-🎥 Visto en: [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/)
+🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
 
@@ -2931,7 +2931,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 7.9k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/PWhiddy/PokemonRedExperiments)
 
-🎥 Visto en: [▶ Post de fotos: Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/)
+🎥 Visto en: [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/)
 
 </details>
 <details>
@@ -3083,7 +3083,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 ⭐ 4.6k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CloudAI-X/threejs-skills)
 
-🎥 Visto en: [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/)
+🎥 Visto en: [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
 </details>
 <details>
@@ -3150,7 +3150,7 @@ flowchart LR
 
 ## 🎥 Fuentes
 
-Gracias a quienes los mostraron primero: [@_mati.alvez](https://www.instagram.com/reel/DgJShIVEjAJ/) · [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/) · [@_mati.alvez](https://www.instagram.com/reel/DfXQZ2XxJDF/) · [@acr_ccc](https://www.instagram.com/reel/DgWLPQKEayA/) · [@adriaestevez.ai](https://www.instagram.com/reel/DgF-WmdhRON/) · [@agustin.ruppel](https://www.instagram.com/reel/DeUP-4pl-9f/) · [@ai.lution](https://www.instagram.com/reel/DgFoJAKh1Yt/) · [@aimortal.ig](https://www.instagram.com/reel/DgNrma7B1pD/) · [@aldopaucaria](https://www.instagram.com/reel/Df8RBPgjvTt/) · [@aldopaucaria](https://www.instagram.com/reel/DgOSnETAD2e/) · [@aldopaucaria](https://www.instagram.com/reel/Dfzrv8tDyCQ/) · [@aldopaucaria](https://www.instagram.com/reel/Df41R_HpUxD/) · [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/) · [@andres.rodev](https://www.instagram.com/reel/DgMvxjBBzp1/) · [@antonspain_ia](https://www.instagram.com/reel/DgPkdwKhKKx/) · [@antonspain_ia](https://www.instagram.com/reel/Df_pUWqHI1r/) · [@bencorde](https://www.instagram.com/reel/DgGhb2CMP5X/) · [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/) · [@carlosai_](https://www.instagram.com/reel/DgQCIS8ojQx/) · [@carlosai_](https://www.instagram.com/reel/DfsULEPIpHe/) · [@codigollamingo](https://www.instagram.com/reel/DevZ0uRgiM5/) · [@cookin.code](https://www.instagram.com/reel/DgOY-7gCRHp/) · [@cromeda.studio](https://www.instagram.com/reel/DgE5qQSgOzx/) · [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/) · [@danielsan_avila](https://www.instagram.com/reel/Df5jHKPqhQ8/) · [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/) · [@duncanrogoff](https://www.instagram.com/reel/Df9VMkRiml0/) · [@frames.explains](https://www.instagram.com/reel/DgIoU8gj2Jr/) · [@francisco__miranda](https://www.instagram.com/reel/DgLO-e7BPX5/) · [@francisco__miranda](https://www.instagram.com/reel/Df0kGBPMuUD/) · [@gentlemanprogramming](https://www.instagram.com/reel/DgQRzawBWVD/) · [@git.loco](https://www.instagram.com/reel/DgRuT3yvUUJ/) · [@gitrepo.es](https://www.instagram.com/reel/DgVo42xu0XI/) · [@gitrepo.es](https://www.instagram.com/reel/DgQfQOVTYlx/) · [@gitrepo.es](https://www.instagram.com/reel/DgSvkXAM-IF/) · [@gitrepo.es](https://www.instagram.com/reel/Df67F0rAplI/) · [@gitrepo.es](https://www.instagram.com/reel/Df7kYBJCH9U/) · [@gitrepo.es](https://www.instagram.com/reel/DgN6duKpubf/) · [@gitrepo.es](https://www.instagram.com/reel/DgPhjBsxC5M/) · [@gitrepo.es](https://www.instagram.com/reel/DfcBko1k1ND/) · [@gitrepo.es](https://www.instagram.com/reel/DgVUP9niqVp/) · [@gitrepo.es](https://www.instagram.com/reel/DgNl9I8SkTc/) · [@gitrepo.es](https://www.instagram.com/reel/DgXP2vtP4HF/) · [@gitrepo.es](https://www.instagram.com/reel/DgQDchaS2vH/) · [@iaconangel](https://www.instagram.com/reel/DgQq3cmoGct/) · [@isa_marcial](https://www.instagram.com/reel/DgI_Zl7CdB2/) · [@jamesoceb](https://www.instagram.com/reel/DgK1_5MBjS_/) · [@jamessotovalle](https://www.instagram.com/reel/DgGZ0AIiY6I/) · [@jamessotovalle](https://www.instagram.com/reel/DgEa2GIxoyb/) · [@javiniguezoficial](https://www.instagram.com/reel/DdBmsT-KOyp/) · [@javiniguezoficial](https://www.instagram.com/reel/DdbWmxmKjtO/) · [@javiniguezoficial](https://www.instagram.com/reel/DZmxlSkKmbP/) · [@javiniguezoficial](https://www.instagram.com/reel/DfuTCPWKo21/) · [@joseaitomatik](https://www.instagram.com/reel/DgI33AHApDU/) · [@kspmn](https://www.instagram.com/reel/DgCnP-DRXBO/) · [@leodeverasoficial](https://www.instagram.com/reel/DgAsAxlh5JP/) · [@luatech.ia](https://www.instagram.com/reel/DfcOvgtFfn7/) · [@lucasns.ia](https://www.instagram.com/reel/DgLOP9IReeY/) · [@luis.gamingg](https://www.instagram.com/reel/DfYWF1Ixob3/) · [@lynxstudiosbcn](https://www.instagram.com/reel/DfvXi6KERBK/) · [@marcosdiaz.es](https://www.instagram.com/reel/DgLofkfRqE_/) · [@marketingaagency](https://www.instagram.com/reel/DgNlwPLhJsb/) · [@marketingaagency](https://www.instagram.com/reel/DgOeemthjk7/) · [@marketingaagency](https://www.instagram.com/reel/DgOV-ShBC6U/) · [@marketingaagency](https://www.instagram.com/reel/DgQisbbha9Z/) · [@marketingaagency](https://www.instagram.com/reel/DgS2XIeBDh_/) · [@maximobrunosen6](https://www.instagram.com/reel/DedK_IRO0gE/) · [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/) · [@midu.dev](https://www.instagram.com/reel/DeroLlfiFNh/) · [@midu.dev](https://www.instagram.com/reel/DfzxGd3AilI/) · [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/) · [@modelboxsi](https://www.instagram.com/reel/DgV1jUWB_OQ/) · [@motionreel.dev](https://www.instagram.com/reel/DgISEs0CQtX/) · [@mr.eflow](https://www.instagram.com/reel/DcZpxwhR7zG/) · [@nacho.mirandap](https://www.instagram.com/reel/DgOZeHMpFPI/) · [@nicoespinola.ai](https://www.instagram.com/reel/DgMCHsAieog/) · [@ninodirector](https://www.instagram.com/reel/DgApNlLhOTo/) · [@nocode.serch](https://www.instagram.com/reel/DgPysPLB7wA/) · [@noisy.ia](https://www.instagram.com/reel/De159S7v3Qy/) · [@noticiasde.ia](https://www.instagram.com/reel/Df1iZaSOzvS/) · [@nycolabs](https://www.instagram.com/reel/DgJG294Fdcl/) · [@nzstudio__._](https://www.instagram.com/reel/Dft2BG2DQhE/) · [@ojitodigital](https://www.instagram.com/reel/DgR_bdPxchU/) · [@orbit.builders](https://www.instagram.com/reel/DgItalQlCrA/) · [@orbit.builders](https://www.instagram.com/reel/DgG4rwDDUfe/) · [@oscarboix.ia](https://www.instagram.com/reel/DgF6775imXJ/) · [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/) · [@pietrodrame.ai](https://www.instagram.com/reel/DgHzQqZs1wR/) · [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/) · [@quadstar.ai](https://www.instagram.com/reel/DgQKsGxCa39/) · [@ramonibarra.k](https://www.instagram.com/reel/DgMC_R5jest/) · [@relyviews](https://www.instagram.com/reel/DffWecwjyDx/) · [@reporadar.ig](https://www.instagram.com/reel/DgQoZFLPdIx/) · [@rmfoundersia](https://www.instagram.com/reel/DgU4-7tu2jh/) · [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/) · [@santiremedio](https://www.instagram.com/reel/DgOcY_ghiAJ/) · [@santiremedio](https://www.instagram.com/reel/DgGnVrVipnq/) · [@santiremedio](https://www.instagram.com/reel/DgOfMdBvMRK/) · [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/) · [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/) · [@santiremedio](https://www.instagram.com/reel/DgEDxdcTYRG/) · [@santiremedio](https://www.instagram.com/reel/DgGmnXhioeC/) · [@santiremedio](https://www.instagram.com/reel/DgOakTKxgjv/) · [@sergivalencia.ai](https://www.instagram.com/reel/DgH1xMDt6hN/) · [@silvesttre.ai](https://www.instagram.com/reel/DeWzrEvsgHN/) · [@skool_com](https://www.instagram.com/reel/De42FTdMzZs/) · [@soybrandux](https://www.instagram.com/reel/DgI54Ybqe0z/) · [@stj.taneja](https://www.instagram.com/reel/DgG34V_uEGZ/) · [@tecnologiadescubierta](https://www.instagram.com/reel/DgF27VxObEq/) · [@theneuraldrop](https://www.instagram.com/reel/DgKslRTScap/) · [@theneuraldrop](https://www.instagram.com/reel/DgFjAdakgOL/) · [@tiberiu.ai](https://www.instagram.com/reel/DgMhuT3I8kH/) · [@tinrovicai](https://www.instagram.com/reel/DgJTh-BhSeT/) · [@tivadarsimonai](https://www.instagram.com/reel/Df1xnHIDmT5/) · [@tobi.tecnologia](https://www.instagram.com/reel/DgMCH5HsBUO/) · [@tonyshev.es](https://www.instagram.com/reel/DgPSF9hPvmT/) · [@ux.jonathan](https://www.instagram.com/reel/Dfp8ogTTqmi/) · [@visualizemy_](https://www.instagram.com/reel/DgLKy4hTAGZ/) · [@xabatz](https://www.instagram.com/reel/DgP5uLhoI6s/) · [@yeffduran](https://www.instagram.com/reel/DgTjbo7AqEx/) · [▶ Claude Code Edits Your Videos Now — video-use (17.5K⭐ Git…](https://www.youtube.com/watch?v=TkjEZEA84Go) · [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM) · [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/) · [▶ Post de fotos: Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/) · [▶ Post de fotos: Altin Morina | Programming & Productivity](https://www.instagram.com/reel/DfrsUrYiPFW/) · [▶ Post de fotos: Cristian | News AI](https://www.instagram.com/reel/DgE57NGE3L5/) · [▶ Post de fotos: Falconi | AI Creativo](https://www.instagram.com/reel/Dfzx3AGjZFA/) · [▶ Post de fotos: Github Projects](https://www.instagram.com/reel/DgVAEgFhpBt/) · [▶ Post de fotos: Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/) · [▶ Post de fotos: Ignacio Rodriguez | Agencias de IA](https://www.instagram.com/reel/Df2BpVhFlK2/) · [▶ Post de fotos: Madiyar Begenov | Tech, AI & Finance | Sha…](https://www.instagram.com/reel/DgAH1s2DREU/) · [▶ Post de fotos: Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/) · [▶ Post de fotos: Sergi | IA y automatización](https://www.instagram.com/reel/DgSFt1qDXhg/) · [▶ Post de fotos: Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/) · [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA)
+Gracias a quienes los mostraron primero: [@gitrepo.es](https://www.instagram.com/gitrepo.es/) <sub>×12</sub> · [@santiremedio](https://www.instagram.com/santiremedio/) <sub>×8</sub> · [@marketingaagency](https://www.instagram.com/marketingaagency/) <sub>×5</sub> · [@aldopaucaria](https://www.instagram.com/aldopaucaria/) <sub>×4</sub> · [@javiniguezoficial](https://www.instagram.com/javiniguezoficial/) <sub>×4</sub> · [@_mati.alvez](https://www.instagram.com/_mati.alvez/) <sub>×3</sub> · [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/) <sub>×2</sub> · [@antonspain_ia](https://www.instagram.com/antonspain_ia/) <sub>×2</sub> · [@carlosai_](https://www.instagram.com/carlosai_/) <sub>×2</sub> · [@francisco__miranda](https://www.instagram.com/francisco__miranda/) <sub>×2</sub> · [Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/) <sub>×2</sub> · [@jamessotovalle](https://www.instagram.com/jamessotovalle/) <sub>×2</sub> · [@midu.dev](https://www.instagram.com/midu.dev/) <sub>×2</sub> · [@orbit.builders](https://www.instagram.com/orbit.builders/) <sub>×2</sub> · [@theneuraldrop](https://www.instagram.com/theneuraldrop/) <sub>×2</sub> · [@acr_ccc](https://www.instagram.com/acr_ccc/) · [@adriaestevez.ai](https://www.instagram.com/adriaestevez.ai/) · [@agustin.ruppel](https://www.instagram.com/agustin.ruppel/) · [@ai.lution](https://www.instagram.com/ai.lution/) · [@aimortal.ig](https://www.instagram.com/aimortal.ig/) · [@alexmcarrera](https://www.instagram.com/alexmcarrera/) · [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/) · [@andres.rodev](https://www.instagram.com/andres.rodev/) · [@bencorde](https://www.instagram.com/bencorde/) · [@capazeroo](https://www.instagram.com/capazeroo/) · [▶ Claude Code Edits Your Videos Now — video-use (17.5K⭐ Git…](https://www.youtube.com/watch?v=TkjEZEA84Go) · [@codigollamingo](https://www.instagram.com/codigollamingo/) · [@cookin.code](https://www.instagram.com/cookin.code/) · [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/) · [@cromeda.studio](https://www.instagram.com/cromeda.studio/) · [@crowmotion.ai](https://www.instagram.com/crowmotion.ai/) · [@danielsan_avila](https://www.instagram.com/danielsan_avila/) · [@davidev.tech](https://www.instagram.com/davidev.tech/) · [@duncanrogoff](https://www.instagram.com/duncanrogoff/) · [Falconi](https://www.instagram.com/reel/Dfzx3AGjZFA/) · [@frames.explains](https://www.instagram.com/frames.explains/) · [@gentlemanprogramming](https://www.instagram.com/gentlemanprogramming/) · [@git.loco](https://www.instagram.com/git.loco/) · [@iaconangel](https://www.instagram.com/iaconangel/) · [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/) · [@isa_marcial](https://www.instagram.com/isa_marcial/) · [@jamesoceb](https://www.instagram.com/jamesoceb/) · [@joseaitomatik](https://www.instagram.com/joseaitomatik/) · [@kspmn](https://www.instagram.com/kspmn/) · [@leodeverasoficial](https://www.instagram.com/leodeverasoficial/) · [@luatech.ia](https://www.instagram.com/luatech.ia/) · [@lucasns.ia](https://www.instagram.com/lucasns.ia/) · [@luis.gamingg](https://www.instagram.com/luis.gamingg/) · [@lynxstudiosbcn](https://www.instagram.com/lynxstudiosbcn/) · [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/) · [@marcosdiaz.es](https://www.instagram.com/marcosdiaz.es/) · [@maximobrunosen6](https://www.instagram.com/maximobrunosen6/) · [@maxjohnscn](https://www.instagram.com/maxjohnscn/) · [@mihad.builds](https://www.instagram.com/mihad.builds/) · [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/) · [@modelboxsi](https://www.instagram.com/modelboxsi/) · [@motionreel.dev](https://www.instagram.com/motionreel.dev/) · [@mr.eflow](https://www.instagram.com/mr.eflow/) · [@nacho.mirandap](https://www.instagram.com/nacho.mirandap/) · [@nicoespinola.ai](https://www.instagram.com/nicoespinola.ai/) · [@ninodirector](https://www.instagram.com/ninodirector/) · [@nocode.serch](https://www.instagram.com/nocode.serch/) · [@noisy.ia](https://www.instagram.com/noisy.ia/) · [@noticiasde.ia](https://www.instagram.com/noticiasde.ia/) · [@nycolabs](https://www.instagram.com/nycolabs/) · [@nzstudio__._](https://www.instagram.com/nzstudio__._/) · [@ojitodigital](https://www.instagram.com/ojitodigital/) · [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM) · [@oscarboix.ia](https://www.instagram.com/oscarboix.ia/) · [@paidbyfacu](https://www.instagram.com/paidbyfacu/) · [@pietrodrame.ai](https://www.instagram.com/pietrodrame.ai/) · [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA) · [@promptenespanol](https://www.instagram.com/promptenespanol/) · [@quadstar.ai](https://www.instagram.com/quadstar.ai/) · [@ramonibarra.k](https://www.instagram.com/ramonibarra.k/) · [@relyviews](https://www.instagram.com/relyviews/) · [@reporadar.ig](https://www.instagram.com/reporadar.ig/) · [@rmfoundersia](https://www.instagram.com/rmfoundersia/) · [@rogelioserrano.ai](https://www.instagram.com/rogelioserrano.ai/) · [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/) · [@sergivalencia.ai](https://www.instagram.com/sergivalencia.ai/) · [@silvesttre.ai](https://www.instagram.com/silvesttre.ai/) · [@skool_com](https://www.instagram.com/skool_com/) · [@soybrandux](https://www.instagram.com/soybrandux/) · [@stj.taneja](https://www.instagram.com/stj.taneja/) · [@tecnologiadescubierta](https://www.instagram.com/tecnologiadescubierta/) · [@tiberiu.ai](https://www.instagram.com/tiberiu.ai/) · [@tinrovicai](https://www.instagram.com/tinrovicai/) · [@tivadarsimonai](https://www.instagram.com/tivadarsimonai/) · [@tobi.tecnologia](https://www.instagram.com/tobi.tecnologia/) · [@tonyshev.es](https://www.instagram.com/tonyshev.es/) · [@ux.jonathan](https://www.instagram.com/ux.jonathan/) · [@visualizemy_](https://www.instagram.com/visualizemy_/) · [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/) · [@xabatz](https://www.instagram.com/xabatz/) · [@yeffduran](https://www.instagram.com/yeffduran/)
 
 <p align="center"><img src="assets/divisor.svg" width="100%"></p>
 

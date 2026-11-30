@@ -1,55 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#120a2a"/><stop offset="1" stop-color="#04131c"/></linearGradient>
-  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#22d3ee;#f472b6;#a78bfa" dur="7s" repeatCount="indefinite"/></stop>
-    <stop offset=".5" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#f472b6;#a78bfa;#22d3ee" dur="7s" repeatCount="indefinite"/></stop>
-    <stop offset="1" stop-color="#f472b6"><animate attributeName="stop-color" values="#f472b6;#a78bfa;#22d3ee;#f472b6" dur="7s" repeatCount="indefinite"/></stop>
-  </linearGradient>
-  <radialGradient id="glow"><stop offset="0" stop-color="#7c3aed" stop-opacity=".55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <linearGradient id="reel" x1="0" y1="1" x2="1" y2="0"><stop offset="0.00" stop-color="#feda75"/><stop offset="0.25" stop-color="#fa7e1e"/><stop offset="0.50" stop-color="#d62976"/><stop offset="0.75" stop-color="#962fbf"/><stop offset="1.00" stop-color="#4f5bd5"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120a17"/><stop offset=".5" stop-color="#0d1117"/><stop offset="1" stop-color="#0a1412"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fa7e1e"/><stop offset=".45" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient>
+  <linearGradient id="sombra" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#d62976" stop-opacity=".35"/><stop offset="1" stop-color="#d62976" stop-opacity="0"/></radialGradient>
+  <clipPath id="pantalla"><rect x="72" y="32" width="196" height="336" rx="22"/></clipPath>
+  <path id="h0" d="M374 61 C 428 61, 460 200, 512 200"/>
+<path id="h1" d="M416 115 C 470 115, 460 200, 512 200"/>
+<path id="h2" d="M438 169 C 492 169, 460 200, 512 200"/>
+<path id="h3" d="M408 223 C 462 223, 460 200, 512 200"/>
+<path id="h4" d="M374 277 C 428 277, 460 200, 512 200"/>
+<path id="h5" d="M416 331 C 470 331, 460 200, 512 200"/>
 </defs>
 <style>
-  .flow{stroke-width:1.4;stroke-dasharray:6 10;opacity:.45;animation:flow 2.2s linear infinite}
-  @keyframes flow{to{stroke-dashoffset:-64}}
-  .node{animation:float 4s ease-in-out infinite alternate}
-  @keyframes float{from{transform:translateY(-4px)}to{transform:translateY(4px)}}
-  .ring{stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ring 2.6s ease-out infinite}
-  @keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
-  .lbl{font:600 13px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#cbd5e1;letter-spacing:.5px}
-  .orb{transform-box:fill-box;transform-origin:center;animation:pulse 3.5s ease-in-out infinite}
-  @keyframes pulse{50%{transform:scale(1.15);opacity:.75}}
-  .title{font:900 92px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;letter-spacing:-2px}
-  .sub{font:500 21px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#e2e8f0;opacity:0;animation:in 1.2s .4s ease forwards}
-  .tag{font:700 13px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#94a3b8;letter-spacing:4px;opacity:0;animation:in 1.2s .9s ease forwards}
-  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .cm{animation:flota 3s ease-in-out infinite alternate}
+  @keyframes flota{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+  .ct{font:700 14px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#e6edf3}
+  .cap{font:700 15px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#fff}
+  .cta{font:600 12px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#fff;opacity:.85}
+  .play{transform-box:fill-box;transform-origin:center;animation:late 1.6s ease-in-out infinite}
+  @keyframes late{50%{transform:scale(1.12)}}
+  .flow{stroke-dasharray:5 9;animation:fl 1.4s linear infinite}
+  @keyframes fl{to{stroke-dashoffset:-56}}
+  .ok{font:700 12px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#3fb950;letter-spacing:2px}
+  .title{font:900 86px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;letter-spacing:-2px}
+  .sub{font:500 20px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#e6edf3}
+  .tag{font:700 12px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#8b949e;letter-spacing:3px}
+  .card{opacity:0;animation:entra .8s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes entra{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+  .repo{font:600 16px ui-monospace, 'Cascadia Code', Consolas, monospace;fill:#e6edf3}
+  .star{font:700 15px 'Segoe UI', Inter, Helvetica, Arial, sans-serif;fill:#e3b341}
 </style>
-<rect width="1200" height="380" rx="24" fill="url(#bg)"/>
-<line x1="600" y1="40" x2="600" y2="190" stroke="#a78bfa" class="flow" style="animation-delay:0.00s"/>
-<line x1="835" y1="60" x2="600" y2="190" stroke="#f472b6" class="flow" style="animation-delay:0.35s"/>
-<line x1="1007" y1="115" x2="600" y2="190" stroke="#e879f9" class="flow" style="animation-delay:0.70s"/>
-<line x1="1070" y1="190" x2="600" y2="190" stroke="#34d399" class="flow" style="animation-delay:1.05s"/>
-<line x1="1007" y1="265" x2="600" y2="190" stroke="#60a5fa" class="flow" style="animation-delay:1.40s"/>
-<line x1="835" y1="320" x2="600" y2="190" stroke="#fb923c" class="flow" style="animation-delay:1.75s"/>
-<line x1="600" y1="340" x2="600" y2="190" stroke="#facc15" class="flow" style="animation-delay:2.10s"/>
-<line x1="365" y1="320" x2="600" y2="190" stroke="#4ade80" class="flow" style="animation-delay:2.45s"/>
-<line x1="193" y1="265" x2="600" y2="190" stroke="#22d3ee" class="flow" style="animation-delay:2.80s"/>
-<line x1="130" y1="190" x2="600" y2="190" stroke="#f97316" class="flow" style="animation-delay:3.15s"/>
-<line x1="193" y1="115" x2="600" y2="190" stroke="#38bdf8" class="flow" style="animation-delay:3.50s"/>
-<line x1="365" y1="60" x2="600" y2="190" stroke="#a3e635" class="flow" style="animation-delay:3.85s"/>
-<ellipse cx="600" cy="190" rx="330" ry="150" fill="url(#glow)" class="orb"/>
-<g class="node" style="animation-delay:0.00s"><circle cx="600" cy="40" r="7" fill="#a78bfa"/><circle cx="600" cy="40" r="7" fill="none" stroke="#a78bfa" class="ring" style="animation-delay:0.00s"/><text x="600" y="26" text-anchor="middle" class="lbl">skills</text></g>
-<g class="node" style="animation-delay:0.35s"><circle cx="835" cy="60" r="7" fill="#f472b6"/><circle cx="835" cy="60" r="7" fill="none" stroke="#f472b6" class="ring" style="animation-delay:0.35s"/><text x="835" y="46" text-anchor="middle" class="lbl">MCPs</text></g>
-<g class="node" style="animation-delay:0.70s"><circle cx="1007" cy="115" r="7" fill="#e879f9"/><circle cx="1007" cy="115" r="7" fill="none" stroke="#e879f9" class="ring" style="animation-delay:0.70s"/><text x="1007" y="101" text-anchor="middle" class="lbl">plugins</text></g>
-<g class="node" style="animation-delay:1.05s"><circle cx="1070" cy="190" r="7" fill="#34d399"/><circle cx="1070" cy="190" r="7" fill="none" stroke="#34d399" class="ring" style="animation-delay:1.05s"/><text x="1070" y="176" text-anchor="middle" class="lbl">CLI</text></g>
-<g class="node" style="animation-delay:1.40s"><circle cx="1007" cy="265" r="7" fill="#60a5fa"/><circle cx="1007" cy="265" r="7" fill="none" stroke="#60a5fa" class="ring" style="animation-delay:1.40s"/><text x="1007" y="289" text-anchor="middle" class="lbl">agentes</text></g>
-<g class="node" style="animation-delay:1.75s"><circle cx="835" cy="320" r="7" fill="#fb923c"/><circle cx="835" cy="320" r="7" fill="none" stroke="#fb923c" class="ring" style="animation-delay:1.75s"/><text x="835" y="344" text-anchor="middle" class="lbl">tips</text></g>
-<g class="node" style="animation-delay:2.10s"><circle cx="600" cy="340" r="7" fill="#facc15"/><circle cx="600" cy="340" r="7" fill="none" stroke="#facc15" class="ring" style="animation-delay:2.10s"/><text x="600" y="364" text-anchor="middle" class="lbl">diseño</text></g>
-<g class="node" style="animation-delay:2.45s"><circle cx="365" cy="320" r="7" fill="#4ade80"/><circle cx="365" cy="320" r="7" fill="none" stroke="#4ade80" class="ring" style="animation-delay:2.45s"/><text x="365" y="344" text-anchor="middle" class="lbl">video</text></g>
-<g class="node" style="animation-delay:2.80s"><circle cx="193" cy="265" r="7" fill="#22d3ee"/><circle cx="193" cy="265" r="7" fill="none" stroke="#22d3ee" class="ring" style="animation-delay:2.80s"/><text x="193" y="289" text-anchor="middle" class="lbl">QA</text></g>
-<g class="node" style="animation-delay:3.15s"><circle cx="130" cy="190" r="7" fill="#f97316"/><circle cx="130" cy="190" r="7" fill="none" stroke="#f97316" class="ring" style="animation-delay:3.15s"/><text x="130" y="214" text-anchor="middle" class="lbl">mobile</text></g>
-<g class="node" style="animation-delay:3.50s"><circle cx="193" cy="115" r="7" fill="#38bdf8"/><circle cx="193" cy="115" r="7" fill="none" stroke="#38bdf8" class="ring" style="animation-delay:3.50s"/><text x="193" y="101" text-anchor="middle" class="lbl">juegos</text></g>
-<g class="node" style="animation-delay:3.85s"><circle cx="365" cy="60" r="7" fill="#a3e635"/><circle cx="365" cy="60" r="7" fill="none" stroke="#a3e635" class="ring" style="animation-delay:3.85s"/><text x="365" y="46" text-anchor="middle" class="lbl">audio</text></g>
-<text x="600" y="200" text-anchor="middle" class="title" fill="url(#txt)">AllForOne</text>
-<text x="600" y="240" text-anchor="middle" class="sub">Todo lo que sirve para Claude Code, en un solo lugar</text>
-<text x="600" y="272" text-anchor="middle" class="tag">SKILLS · PLUGINS · MCPs · HERRAMIENTAS · TIPS</text>
+<rect width="1200" height="400" rx="24" fill="url(#bg)"/>
+<ellipse cx="170" cy="200" rx="200" ry="190" fill="url(#glow)"/>
+
+<rect x="64" y="22" width="212" height="356" rx="30" fill="#05050a" stroke="#2a2933" stroke-width="2"/>
+<g clip-path="url(#pantalla)">
+  <rect x="72" y="32" width="196" height="336" fill="url(#reel)" opacity=".85"/>
+  <rect x="72" y="32" width="196" height="336" fill="url(#sombra)"/>
+  <g class="play"><circle cx="170" cy="170" r="30" fill="#fff" fill-opacity=".18"/><path d="M161 155 L185 170 L161 185 Z" fill="#fff"/></g>
+  <text x="86" y="318" class="cap">El repo que cambia todo</text>
+  <text x="86" y="340" class="cta">comentá REPO y te lo paso</text>
+</g>
+<rect x="140" y="40" width="60" height="6" rx="3" fill="#05050a"/>
+<path d="M252 262 c-6-7-16-1-10 7l10 9 10-9c6-8-4-14-10-7z" fill="#fff" opacity=".9"/>
+
+<g class="cm" style="animation-delay:0.00s"><rect x="296" y="46" width="72" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="311" cy="61" r="7" fill="#feda75"/><text x="324" y="66" class="ct">REPO</text></g>
+<g class="cm" style="animation-delay:0.45s"><rect x="322" y="100" width="88" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="337" cy="115" r="7" fill="#fa7e1e"/><text x="350" y="120" class="ct">REPO!!</text></g>
+<g class="cm" style="animation-delay:0.90s"><rect x="296" y="154" width="136" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="311" cy="169" r="7" fill="#d62976"/><text x="324" y="174" class="ct">pasalo porfa</text></g>
+<g class="cm" style="animation-delay:1.35s"><rect x="322" y="208" width="80" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="337" cy="223" r="7" fill="#962fbf"/><text x="350" y="228" class="ct">link?</text></g>
+<g class="cm" style="animation-delay:1.80s"><rect x="296" y="262" width="72" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="311" cy="277" r="7" fill="#4f5bd5"/><text x="324" y="282" class="ct">REPO</text></g>
+<g class="cm" style="animation-delay:2.25s"><rect x="322" y="316" width="88" height="30" rx="15" fill="#1c1b24" stroke="#3a3946"/><circle cx="337" cy="331" r="7" fill="#feda75"/><text x="350" y="336" class="ct">REPO 🙏</text></g>
+
+<use href="#h0" fill="none" stroke="#feda75" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#feda75"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#h0"/></animateMotion></circle>
+<use href="#h1" fill="none" stroke="#fa7e1e" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#fa7e1e"><animateMotion dur="2.6s" begin="0.43s" repeatCount="indefinite"><mpath href="#h1"/></animateMotion></circle>
+<use href="#h2" fill="none" stroke="#d62976" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#d62976"><animateMotion dur="2.6s" begin="0.86s" repeatCount="indefinite"><mpath href="#h2"/></animateMotion></circle>
+<use href="#h3" fill="none" stroke="#962fbf" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#962fbf"><animateMotion dur="2.6s" begin="1.29s" repeatCount="indefinite"><mpath href="#h3"/></animateMotion></circle>
+<use href="#h4" fill="none" stroke="#4f5bd5" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#4f5bd5"><animateMotion dur="2.6s" begin="1.72s" repeatCount="indefinite"><mpath href="#h4"/></animateMotion></circle>
+<use href="#h5" fill="none" stroke="#feda75" stroke-width="1.5" class="flow" opacity=".55"/><circle r="3.5" fill="#feda75"><animateMotion dur="2.6s" begin="2.15s" repeatCount="indefinite"><mpath href="#h5"/></animateMotion></circle>
+<path d="M566 200 H650" stroke="#3fb950" stroke-width="2" class="flow" opacity=".8"/>
+<circle cx="540" cy="200" r="26" fill="#0d1117" stroke="#3fb950" stroke-width="2.5"/>
+<path d="M528 200l8 8 14-16" fill="none" stroke="#3fb950" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="250" text-anchor="middle" class="ok">gh · VERIFICADO</text>
+
+<text x="656" y="100" class="title" fill="url(#txt)">AllForOne</text>
+<text x="660" y="140" class="sub">Los repos que los reels te piden comentar.</text>
+<text x="660" y="166" class="tag">GRATIS · VERIFICADOS · LISTOS PARA INSTALAR</text>
+<g class="card" style="animation-delay:0.80s"><rect x="660" y="186" width="470" height="46" rx="10" fill="#161b22" stroke="#30363d"/><rect x="660" y="186" width="4" height="46" rx="2" fill="#a78bfa"/><path d="M682 209l5 5 9-10" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="708" y="215" class="repo">sindresorhus/awesome</text><text x="1112" y="215" text-anchor="end" class="star">★ 545.2k</text></g>
+<g class="card" style="animation-delay:1.15s"><rect x="660" y="244" width="470" height="46" rx="10" fill="#161b22" stroke="#30363d"/><rect x="660" y="244" width="4" height="46" rx="2" fill="#22d3ee"/><path d="M682 267l5 5 9-10" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="708" y="273" class="repo">morluto/rea</text><text x="1112" y="273" text-anchor="end" class="star">★ 484.1k</text></g>
+<g class="card" style="animation-delay:1.50s"><rect x="660" y="302" width="470" height="46" rx="10" fill="#161b22" stroke="#30363d"/><rect x="660" y="302" width="4" height="46" rx="2" fill="#22d3ee"/><path d="M682 325l5 5 9-10" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><text x="708" y="331" class="repo">openclaw/openclaw</text><text x="1112" y="331" text-anchor="end" class="star">★ 395.5k</text></g>
 </svg>
