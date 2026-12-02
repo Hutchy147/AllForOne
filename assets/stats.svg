@@ -10,7 +10,7 @@
 <g class="card" style="animation-delay:0.15s">
   <rect x="24" y="18" width="270" height="114" rx="18" fill="#161b22" stroke="#d62976" stroke-opacity=".55"/>
   <rect x="24" y="18" width="270" height="114" rx="18" fill="none" stroke="#d62976" stroke-width="2" class="shine" style="animation-delay:0.75s"/>
-  <text x="159" y="82" text-anchor="middle" class="num" fill="#d62976">182</text>
+  <text x="159" y="82" text-anchor="middle" class="num" fill="#d62976">193</text>
   <text x="159" y="112" text-anchor="middle" class="lbl">repos</text>
 </g>
 <g class="card" style="animation-delay:0.33s">
@@ -28,7 +28,7 @@
 <g class="card" style="animation-delay:0.69s">
   <rect x="906" y="18" width="270" height="114" rx="18" fill="#161b22" stroke="#3fb950" stroke-opacity=".55"/>
   <rect x="906" y="18" width="270" height="114" rx="18" fill="none" stroke="#3fb950" stroke-width="2" class="shine" style="animation-delay:1.29s"/>
-  <text x="1041" y="82" text-anchor="middle" class="num" fill="#3fb950">135</text>
+  <text x="1041" y="82" text-anchor="middle" class="num" fill="#3fb950">147</text>
   <text x="1041" y="112" text-anchor="middle" class="lbl">fuentes</text>
 </g>
 </svg>

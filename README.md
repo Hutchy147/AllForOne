@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/repos-182-d62976?style=for-the-badge&labelColor=0d1117" alt="repos">
+  <img src="https://img.shields.io/badge/repos-193-d62976?style=for-the-badge&labelColor=0d1117" alt="repos">
   <img src="https://img.shields.io/badge/áreas-12-962fbf?style=for-the-badge&labelColor=0d1117" alt="áreas">
   <img src="https://img.shields.io/badge/tips-53-fa7e1e?style=for-the-badge&labelColor=0d1117" alt="tips">
-  <img src="https://img.shields.io/badge/actualizado-2026--11--30-3fb950?style=for-the-badge&labelColor=0d1117" alt="actualizado">
+  <img src="https://img.shields.io/badge/actualizado-2026--12--02-3fb950?style=for-the-badge&labelColor=0d1117" alt="actualizado">
 </p>
 
 <h3 align="center">Los repos que los reels te piden «comentá X» para pasarte.<br>Acá, gratis, verificados y listos para instalar.</h3>
@@ -23,7 +23,7 @@
   <a href="#sumar">🤝 Sumar un repo</a>
 </p>
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="182 repos, 12 áreas, 53 tips, 135 fuentes"></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="193 repos, 12 áreas, 53 tips, 147 fuentes"></p>
 
 Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». Casi ninguno da el link, y muchos piden «comentá X y te lo mando». **AllForOne** junta los que existen de verdad: cada repo se buscó en GitHub, se leyó su README y se anotó **para qué sirve, cómo se instala y dónde se vio**.
 
@@ -43,14 +43,14 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | Área | Para qué sirve |
 |---|---|---|
-| **[openai/whisper](https://github.com/openai/whisper)** | 🎬 Video y audio | Transcripción local de audio y video en decenas de idiomas (en vez de Otter.ai) |
-| **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** | 🤖 Agentes y entorno | Superagente abierto para tareas largas de investigación, código y creación, con sandbox, memoria, skills y subagentes |
-| **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** | 🤖 Agentes y entorno | Panel único para Claude Code, Codex, Cursor y OpenCode, con worktree por tarea, PR con un botón y app de celular para aprobar a distancia |
-| **[cline/cline](https://github.com/cline/cline)** | 🤖 Agentes y entorno | Agente de código en VS Code o CLI que pide permiso en cada paso, con el modelo que elijas (en vez de Cursor) |
-| **[twentyhq/twenty](https://github.com/twentyhq/twenty)** | 🆓 Alternativas gratis | CRM abierto y autoalojado (en vez de HubSpot o Salesforce) |
-| **[gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)** | 📣 Automatización y redes | Programar publicaciones en todas las redes con ayuda de IA (en vez de Hootsuite) |
-| **[ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)** | 🆓 Alternativas gratis | Buscador con IA que responde citando fuentes, antes Perplexica (en vez de Perplexity Pro) |
-| **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** | 🧊 3D y Blender | Claude maneja Blender y arma escenas 3D a pedido (antes «blender-mcp») |
+| **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** | 📣 Automatización y redes | Lee y busca en X, Reddit, YouTube, GitHub y más sin pagar APIs |
+| **[toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)** | 🆓 Alternativas gratis | Alternativa abierta a Notion + Miro: documentos, pizarra infinita y tablas, local-first y con colaboración |
+| **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | 🤖 Agentes y entorno | Auditoría de seguridad en varias fases que solo reporta vulnerabilidades explotables y verificadas |
+| **[binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)** | 📣 Automatización y redes | Notificaciones push al celular con un POST: sirve para que el agente te avise |
+| **[google-research/harness2](https://github.com/google-research/harness2)** | 🤖 Agentes y entorno | Prueba variantes del harness (prompt, memoria, herramientas, skills), se queda con la mejor y guarda lecciones |
+| **[heydamir/unslop](https://github.com/heydamir/unslop)** | 🎨 Diseño y marca | Convierte una UI con cara de IA en una interfaz diseñada |
+| **[AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)** | 📣 Automatización y redes | Gateway de streaming para cámaras RTSP/Tapo: el agente puede ver la cámara |
+| **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** | ✨ Motion y animación | Videos, motion, 3D y juegos escritos como React/TS por el agente y renderizados en tu GPU (inestable) |
 
 <a id="top"></a>
 
@@ -58,11 +58,11 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | | Repo | ⭐ | Para qué sirve |
 |:-:|---|:-:|---|
-| 🥇 | **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** | 545.2k | Índice de listas «awesome» por tema para encontrar herramientas y recursos |
-| 🥈 | **[morluto/rea](https://github.com/morluto/rea)** | 484.1k | Ingeniería inversa de apps con agentes (de lo que se ve hasta el binario), con Rizin, Frida y GDB, y la evidencia de cada conclusión |
-| 🥉 | **[openclaw/openclaw](https://github.com/openclaw/openclaw)** | 395.5k | Asistente de IA que corre en tu compu y al que le escribís desde WhatsApp, Telegram y otros chats para que haga tareas |
-| 4️⃣ | **[obra/superpowers](https://github.com/obra/superpowers)** | 330.3k | Metodología de desarrollo con skills: planes, TDD, debugging, worktrees y subagentes con revisor por tarea y registro en disco |
-| 5️⃣ | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 313.3k | Configuración enorme para Claude Code (71 agentes, 314 skills, ~100 comandos): sirve como cantera para sacar piezas sueltas |
+| 🥇 | **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** | 546.3k | Índice de listas «awesome» por tema para encontrar herramientas y recursos |
+| 🥈 | **[morluto/rea](https://github.com/morluto/rea)** | 486.7k | Ingeniería inversa de apps con agentes (de lo que se ve hasta el binario), con Rizin, Frida y GDB, y la evidencia de cada conclusión |
+| 🥉 | **[openclaw/openclaw](https://github.com/openclaw/openclaw)** | 395.6k | Asistente de IA que corre en tu compu y al que le escribís desde WhatsApp, Telegram y otros chats para que haga tareas |
+| 4️⃣ | **[obra/superpowers](https://github.com/obra/superpowers)** | 331k | Metodología de desarrollo con skills: planes, TDD, debugging, worktrees y subagentes con revisor por tarea y registro en disco |
+| 5️⃣ | **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 314.9k | Configuración enorme para Claude Code (71 agentes, 314 skills, ~100 comandos): sirve como cantera para sacar piezas sueltas |
 
 <a id="indice"></a>
 
@@ -72,11 +72,11 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | ¿Qué querés hacer? | Andá directo a |
 |---|---|
-| 🎬 **[Crear contenido](#contenido)**<br><sub>Editás video, audio, diseño o marca.</sub> | [🎬 Video y audio](#video) (26) · [✨ Motion y animación](#motion) (18) · [🎨 Diseño y marca](#diseno) (14) · [📣 Automatización y redes](#automatizacion) (18) |
-| 💻 **[Programar](#programar)**<br><sub>Hacés webs, apps o herramientas con agentes.</sub> | [🌐 Web y frontend](#web) (8) · [📱 Mobile](#mobile) (4) · [🧪 Navegador y QA](#navegador) (5) · [🤖 Agentes y entorno](#agentes) (44) |
+| 🎬 **[Crear contenido](#contenido)**<br><sub>Editás video, audio, diseño o marca.</sub> | [🎬 Video y audio](#video) (26) · [✨ Motion y animación](#motion) (19) · [🎨 Diseño y marca](#diseno) (15) · [📣 Automatización y redes](#automatizacion) (21) |
+| 💻 **[Programar](#programar)**<br><sub>Hacés webs, apps o herramientas con agentes.</sub> | [🌐 Web y frontend](#web) (8) · [📱 Mobile](#mobile) (5) · [🧪 Navegador y QA](#navegador) (5) · [🤖 Agentes y entorno](#agentes) (47) |
 | 🧠 **[Pensar y decidir](#pensar)**<br><sub>Querés planificar mejor o tomar una decisión.</sub> | [🧠 Planificar y decidir](#planificar) (7) |
-| 🆓 **[Ahorrar](#ahorrar)**<br><sub>Querés dejar de pagar apps y usar open source.</sub> | [🆓 Alternativas gratis](#alternativas) (22) |
-| 🎮 **[Hacer juegos](#hacer-juegos)**<br><sub>Querés prototipar un juego desde una frase.</sub> | [🎮 Juegos](#juegos) (8) · [🧊 3D y Blender](#3d) (8) |
+| 🆓 **[Ahorrar](#ahorrar)**<br><sub>Querés dejar de pagar apps y usar open source.</sub> | [🆓 Alternativas gratis](#alternativas) (23) |
+| 🎮 **[Hacer juegos](#hacer-juegos)**<br><sub>Querés prototipar un juego desde una frase.</sub> | [🎮 Juegos](#juegos) (9) · [🧊 3D y Blender](#3d) (8) |
 
 <details>
 <summary><b>Ver todas las áreas</b></summary>
@@ -84,16 +84,16 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 | | Área | Repos | Tips |
 |---|---|:-:|:-:|
 | 🎬 | [**Video y audio**](#video) — Editar, sonorizar y grabar video con agentes. | 26 | 10 |
-| ✨ | [**Motion y animación**](#motion) — Motion graphics, animación con código y videos de lanzamiento hechos por el agente. | 18 | 2 |
-| 🎨 | [**Diseño y marca**](#diseno) — Logos, identidad e íconos con criterio de diseñador. | 14 | 1 |
-| 📣 | [**Automatización y redes**](#automatizacion) — Clips, videos para redes y tareas repetitivas en la web, en piloto automático. | 18 | 2 |
+| ✨ | [**Motion y animación**](#motion) — Motion graphics, animación con código y videos de lanzamiento hechos por el agente. | 19 | 2 |
+| 🎨 | [**Diseño y marca**](#diseno) — Logos, identidad e íconos con criterio de diseñador. | 15 | 1 |
+| 📣 | [**Automatización y redes**](#automatizacion) — Clips, videos para redes y tareas repetitivas en la web, en piloto automático. | 21 | 2 |
 | 🌐 | [**Web y frontend**](#web) — Frontend moderno y sistemas de componentes, sin que el agente invente. | 8 | 4 |
-| 📱 | [**Mobile**](#mobile) — iOS y Android desde Claude Code, con o sin Mac. | 4 | 3 |
+| 📱 | [**Mobile**](#mobile) — iOS y Android desde Claude Code, con o sin Mac. | 5 | 3 |
 | 🧪 | [**Navegador y QA**](#navegador) — Que el agente maneje el navegador, depure y pruebe como una persona. | 5 | 0 |
-| 🤖 | [**Agentes y entorno**](#agentes) — Correr varios agentes, instalar skills y armar tu terminal. | 44 | 20 |
+| 🤖 | [**Agentes y entorno**](#agentes) — Correr varios agentes, instalar skills y armar tu terminal. | 47 | 20 |
 | 🧠 | [**Planificar y decidir**](#planificar) — Pensar antes de construir: consejos de asesores, revisores sin contexto, planes que se defienden solos. | 7 | 6 |
-| 🆓 | [**Alternativas gratis**](#alternativas) — Apps open source para dejar de pagar suscripciones: voz, SEO, notas, agenda, soporte y más. | 22 | 1 |
-| 🎮 | [**Juegos**](#juegos) — De una frase a un juego jugable. | 8 | 4 |
+| 🆓 | [**Alternativas gratis**](#alternativas) — Apps open source para dejar de pagar suscripciones: voz, SEO, notas, agenda, soporte y más. | 23 | 1 |
+| 🎮 | [**Juegos**](#juegos) — De una frase a un juego jugable. | 9 | 4 |
 | 🧊 | [**3D y Blender**](#3d) — Blender, assets 3D y efectos para la web y los juegos. | 8 | 0 |
 
 </details>
@@ -115,31 +115,31 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
 | **[browser-use/video-use](https://github.com/browser-use/video-use)** | 31.8k | 🧩 skill | Editar video con Claude Code a partir del material en bruto (cortes, color, subtítulos, autoevaluación) |
-| **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** | 6.1k | 🔌 MCP | Que el agente escuche, mida y genere sonido (SFX desde código, crítica de mezcla); trae la skill real-sound |
-| **[Clipwing/skills](https://github.com/Clipwing/skills)** | 232 | 🧩 skill | Real SFX: pone grabaciones reales en el cuadro exacto de un video (más otras skills de edición) |
-| **[webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)** | 37.7k | 🛠️ otro | App para grabar demos de pantalla pulidas (zoom en los clics, marco, línea de tiempo) |
-| **[mojomast/open-higgsfield-skills](https://github.com/mojomast/open-higgsfield-skills)** ⚠️ | 81 | 🗂️ colección | 37 skills para que el agente dirija un video entero con ComfyUI (FLUX, LTX, voz); pide GPU de 16 GB o Colab |
-| **[librosa/librosa](https://github.com/librosa/librosa)** 🆕 | 9.3k | 📚 librería | Análisis de audio: detectar el beat para cortar o animar al ritmo |
-| **[m-bain/whisperX](https://github.com/m-bain/whisperX)** 🆕 | 26.3k | 📚 librería | Transcripción con tiempo exacto por palabra, para subtítulos |
-| **[FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)** 🆕 | 68.5k | ⌨️ CLI | La navaja suiza del video: cortar, convertir, unir cuadros en MP4 |
-| **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** 🆕 | 93k | 🛠️ otro | Editor de video open source con IA: editás tu material o rehacés cualquier video con Claude |
-| **[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** 🆕 | 3.3k | 🗂️ colección | 15 skills para editar videos, reels y Shorts con Claude Code: cortes por transcripción y storytelling |
-| **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** 🆕 | 19.1k | 🛠️ otro | De un video largo saca clips verticales con subtítulos, portada y texto para TikTok, Reels y Shorts |
-| **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** 🆕 | 27.1k | 📚 librería | Transcribir y subtitular en tu compu, más rápido que Whisper |
-| **[bradautomates/claude-video](https://github.com/bradautomates/claude-video)** 🆕 | 22.2k | 🧷 plugin | `/watch <url>`: Claude mira un video (cuadros + transcripción) y puede convertir lo que enseña en una skill |
-| **[FujiwaraChoki/supoclip](https://github.com/FujiwaraChoki/supoclip)** 🆕 | 4.3k | 🛠️ otro | Alternativa open source a OpusClip: clips verticales con puntaje viral, cara centrada y subtítulos por palabra (revisar licencia) |
-| **[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)** 🆕 | 211.8k | ⌨️ CLI | Baja videos y reels de casi cualquier sitio, para estudiar planos o editarlos |
-| **[vincentsch/explainroo](https://github.com/vincentsch/explainroo)** 🆕 | 1.5k | ⌨️ CLI | Videos explicativos y demos de producto armados por el agente desde un guion, con voz y subtítulos locales |
-| **[Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** 🆕 | 3.7k | 🧩 skill | De un tema o artículo, un video explicativo completo: diagramas animados, voz, subtítulos y capítulos |
-| **[CK42BB/vox-explainer-skill](https://github.com/CK42BB/vox-explainer-skill)** 🆕 | 357 | 🧩 skill | De un tema, un explicativo estilo Vox terminado: visuales animados, voz, música y subtítulos |
-| **[hi-nikola/hand-drawn-explainer-video-nikola](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola)** 🆕 | 527 | 🧩 skill | Explicativos dibujados a mano trazo por trazo (en chino, pensada para Codex) |
-| **[lintsinghua/paint-mv-skills](https://github.com/lintsinghua/paint-mv-skills)** ⚠️ 🆕 | 100 | 🧩 skill | Convierte una canción y su letra en un videoclip pintado en acuarela |
+| **[Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)** | 6.3k | 🔌 MCP | Que el agente escuche, mida y genere sonido (SFX desde código, crítica de mezcla); trae la skill real-sound |
+| **[Clipwing/skills](https://github.com/Clipwing/skills)** | 245 | 🧩 skill | Real SFX: pone grabaciones reales en el cuadro exacto de un video (más otras skills de edición) |
+| **[webadderallorg/Recordly](https://github.com/webadderallorg/Recordly)** | 37.8k | 🛠️ otro | App para grabar demos de pantalla pulidas (zoom en los clics, marco, línea de tiempo) |
+| **[mojomast/open-higgsfield-skills](https://github.com/mojomast/open-higgsfield-skills)** ⚠️ | 98 | 🗂️ colección | 37 skills para que el agente dirija un video entero con ComfyUI (FLUX, LTX, voz); pide GPU de 16 GB o Colab |
+| **[librosa/librosa](https://github.com/librosa/librosa)** | 9.3k | 📚 librería | Análisis de audio: detectar el beat para cortar o animar al ritmo |
+| **[m-bain/whisperX](https://github.com/m-bain/whisperX)** | 26.4k | 📚 librería | Transcripción con tiempo exacto por palabra, para subtítulos |
+| **[FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)** | 68.7k | ⌨️ CLI | La navaja suiza del video: cortar, convertir, unir cuadros en MP4 |
+| **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** | 94.4k | 🛠️ otro | Editor de video open source con IA: editás tu material o rehacés cualquier video con Claude |
+| **[nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)** | 3.3k | 🗂️ colección | 15 skills para editar videos, reels y Shorts con Claude Code: cortes por transcripción y storytelling |
+| **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** | 20.7k | 🛠️ otro | De un video largo saca clips verticales con subtítulos, portada y texto para TikTok, Reels y Shorts |
+| **[SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper)** | 27.2k | 📚 librería | Transcribir y subtitular en tu compu, más rápido que Whisper |
+| **[bradautomates/claude-video](https://github.com/bradautomates/claude-video)** | 22.4k | 🧷 plugin | `/watch <url>`: Claude mira un video (cuadros + transcripción) y puede convertir lo que enseña en una skill |
+| **[FujiwaraChoki/supoclip](https://github.com/FujiwaraChoki/supoclip)** | 4.4k | 🛠️ otro | Alternativa open source a OpusClip: clips verticales con puntaje viral, cara centrada y subtítulos por palabra (revisar licencia) |
+| **[yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)** 🆕 | 212.3k | ⌨️ CLI | Baja videos y reels de casi cualquier sitio, para estudiar planos o editarlos |
+| **[vincentsch/explainroo](https://github.com/vincentsch/explainroo)** 🆕 | 1.6k | ⌨️ CLI | Videos explicativos y demos de producto armados por el agente desde un guion, con voz y subtítulos locales |
+| **[Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** 🆕 | 3.8k | 🧩 skill | De un tema o artículo, un video explicativo completo: diagramas animados, voz, subtítulos y capítulos |
+| **[CK42BB/vox-explainer-skill](https://github.com/CK42BB/vox-explainer-skill)** 🆕 | 374 | 🧩 skill | De un tema, un explicativo estilo Vox terminado: visuales animados, voz, música y subtítulos |
+| **[hi-nikola/hand-drawn-explainer-video-nikola](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola)** 🆕 | 529 | 🧩 skill | Explicativos dibujados a mano trazo por trazo (en chino, pensada para Codex) |
+| **[lintsinghua/paint-mv-skills](https://github.com/lintsinghua/paint-mv-skills)** ⚠️ 🆕 | 102 | 🧩 skill | Convierte una canción y su letra en un videoclip pintado en acuarela |
 | **[cgzirim/seek-tune](https://github.com/cgzirim/seek-tune)** 🆕 | 5.6k | 🛠️ otro | El algoritmo de Shazam en Go: reconoce una canción con unos segundos de audio con ruido |
-| **[Comfy-Org/comfy-mcp](https://github.com/Comfy-Org/comfy-mcp)** 🆕 | 383 | 🔌 MCP | Maneja ComfyUI desde Claude Code: arma workflows y genera imagen y video con modelos locales |
-| **[nexu-io/openmotion](https://github.com/nexu-io/openmotion)** 🆕 | 17.7k | 🧩 skill | Copia el estilo de edición de un video de referencia y lo rearma con tu texto y tu marca en una línea de tiempo editable; exporta MP4 |
-| **[hypit-ai/hypit](https://github.com/hypit-ai/hypit)** 🆕 | 31.9k | 🧩 skill | Clona el formato de un video viral (subtítulos, b-roll, efectos) y saca variantes con otro presentador, gancho, producto o idioma |
-| **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** 🆕 | 28.2k | 📚 librería | Texto a voz y clonado de voz local, también en español (en vez de ElevenLabs) |
-| **[openai/whisper](https://github.com/openai/whisper)** 🆕 | 113.8k | 📚 librería | Transcripción local de audio y video en decenas de idiomas (en vez de Otter.ai) |
+| **[Comfy-Org/comfy-mcp](https://github.com/Comfy-Org/comfy-mcp)** 🆕 | 385 | 🔌 MCP | Maneja ComfyUI desde Claude Code: arma workflows y genera imagen y video con modelos locales |
+| **[nexu-io/openmotion](https://github.com/nexu-io/openmotion)** 🆕 | 18.3k | 🧩 skill | Copia el estilo de edición de un video de referencia y lo rearma con tu texto y tu marca en una línea de tiempo editable; exporta MP4 |
+| **[hypit-ai/hypit](https://github.com/hypit-ai/hypit)** 🆕 | 32.1k | 🧩 skill | Clona el formato de un video viral (subtítulos, b-roll, efectos) y saca variantes con otro presentador, gancho, producto o idioma |
+| **[resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox)** 🆕 | 28.3k | 📚 librería | Texto a voz y clonado de voz local, también en español (en vez de ElevenLabs) |
+| **[openai/whisper](https://github.com/openai/whisper)** 🆕 | 114k | 📚 librería | Transcripción local de audio y video en decenas de idiomas (en vez de Otter.ai) |
 
 <details>
 <summary>📖 <b>browser-use/video-use</b> — ficha completa</summary>
@@ -164,7 +164,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** uv y ffmpeg.
 
-⭐ 6.1k · 🔌 MCP · 📄 MIT · 🌐 [web](https://leonxlnx.github.io/earshot-site/) · 🐙 [GitHub](https://github.com/Leonxlnx/earshot)
+⭐ 6.3k · 🔌 MCP · 📄 MIT · 🌐 [web](https://leonxlnx.github.io/earshot-site/) · 🐙 [GitHub](https://github.com/Leonxlnx/earshot)
 
 🎥 Visto en: [@francisco__miranda](https://www.instagram.com/reel/Df0kGBPMuUD/), [@nzstudio__._](https://www.instagram.com/reel/Dft2BG2DQhE/), [@theneuraldrop](https://www.instagram.com/reel/DgFjAdakgOL/)
 
@@ -178,7 +178,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code; ffmpeg.
 
-⭐ 232 · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/Clipwing/skills)
+⭐ 245 · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/Clipwing/skills)
 
 🎥 Visto en: [@francisco__miranda](https://www.instagram.com/reel/Df0kGBPMuUD/), [@nzstudio__._](https://www.instagram.com/reel/Dft2BG2DQhE/)
 
@@ -192,7 +192,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Mac, Windows o Linux.
 
-⭐ 37.7k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://recordly.dev) · 🐙 [GitHub](https://github.com/webadderallorg/Recordly)
+⭐ 37.8k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://recordly.dev) · 🐙 [GitHub](https://github.com/webadderallorg/Recordly)
 
 🎥 Visto en: [@agustin.ruppel](https://www.instagram.com/reel/DeUP-4pl-9f/)
 
@@ -206,7 +206,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Servidor ComfyUI con GPU de 16 GB o más (o Google Colab) y los pesos de los modelos.
 
-⭐ 81 · 🗂️ colección · 📄 propia (revisar antes de usar) · 🐙 [GitHub](https://github.com/mojomast/open-higgsfield-skills)
+⭐ 98 · 🗂️ colección · 📄 propia (revisar antes de usar) · 🐙 [GitHub](https://github.com/mojomast/open-higgsfield-skills)
 
 🎥 Visto en: [@lynxstudiosbcn](https://www.instagram.com/reel/DfvXi6KERBK/)
 
@@ -234,7 +234,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python; GPU recomendada.
 
-⭐ 26.3k · 📚 librería · 📄 BSD-2-Clause · 🐙 [GitHub](https://github.com/m-bain/whisperX)
+⭐ 26.4k · 📚 librería · 📄 BSD-2-Clause · 🐙 [GitHub](https://github.com/m-bain/whisperX)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -248,7 +248,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno; hay binarios para todos los sistemas.
 
-⭐ 68.5k · ⌨️ CLI · 🌐 [web](https://ffmpeg.org/) · 🐙 [GitHub](https://github.com/FFmpeg/FFmpeg)
+⭐ 68.7k · ⌨️ CLI · 🌐 [web](https://ffmpeg.org/) · 🐙 [GitHub](https://github.com/FFmpeg/FFmpeg)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@theneuraldrop](https://www.instagram.com/reel/DgKslRTScap/)
 
@@ -262,7 +262,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js y FFmpeg.
 
-⭐ 93k · 🛠️ otro · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/heygen-com/hyperframes)
+⭐ 94.4k · 🛠️ otro · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/heygen-com/hyperframes)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/), [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
@@ -290,7 +290,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 19.1k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/zhouxiaoka/autoclip)
+⭐ 20.7k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/zhouxiaoka/autoclip)
 
 🎥 Visto en: [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/), [@gitrepo.es](https://www.instagram.com/reel/DgQfQOVTYlx/)
 
@@ -304,7 +304,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python; GPU opcional.
 
-⭐ 27.1k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/SYSTRAN/faster-whisper)
+⭐ 27.2k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/SYSTRAN/faster-whisper)
 
 🎥 Visto en: [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/), [@carlosai_](https://www.instagram.com/reel/DfsULEPIpHe/), [@theneuraldrop](https://www.instagram.com/reel/DgKslRTScap/)
 
@@ -318,7 +318,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (no anda en Claude Chat ni en Cowork) o Codex.
 
-⭐ 22.2k · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/bradautomates/claude-video)
+⭐ 22.4k · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/bradautomates/claude-video)
 
 🎥 Visto en: [@santiremedio](https://www.instagram.com/reel/DgGnVrVipnq/)
 
@@ -332,7 +332,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** se instala en tu propio servidor; ver README. La licencia no es MIT: revisala antes de usarlo comercialmente.
 
-⭐ 4.3k · 🛠️ otro · 🐙 [GitHub](https://github.com/FujiwaraChoki/supoclip)
+⭐ 4.4k · 🛠️ otro · 🐙 [GitHub](https://github.com/FujiwaraChoki/supoclip)
 
 🎥 Visto en: [@santiremedio](https://www.instagram.com/reel/DgGmnXhioeC/)
 
@@ -346,7 +346,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python; FFmpeg para unir audio y video.
 
-⭐ 211.8k · ⌨️ CLI · 📄 Unlicense · 🐙 [GitHub](https://github.com/yt-dlp/yt-dlp)
+⭐ 212.3k · ⌨️ CLI · 📄 Unlicense · 🐙 [GitHub](https://github.com/yt-dlp/yt-dlp)
 
 🎥 Visto en: [@carlosai_](https://www.instagram.com/reel/DfsULEPIpHe/), [@theneuraldrop](https://www.instagram.com/reel/DgKslRTScap/)
 
@@ -360,7 +360,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node; Claude Code u otro agente.
 
-⭐ 1.5k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://www.explainroo.com) · 🐙 [GitHub](https://github.com/vincentsch/explainroo)
+⭐ 1.6k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://www.explainroo.com) · 🐙 [GitHub](https://github.com/vincentsch/explainroo)
 
 🎥 Visto en: [@carlosai_](https://www.instagram.com/reel/DfsULEPIpHe/)
 
@@ -374,7 +374,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code o Codex; clonar el repo.
 
-⭐ 3.7k · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/Vincentwei1021/anything2explainer)
+⭐ 3.8k · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/Vincentwei1021/anything2explainer)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
@@ -388,7 +388,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code; clonar en ~/.claude/skills/vox-explainer.
 
-⭐ 357 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CK42BB/vox-explainer-skill)
+⭐ 374 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CK42BB/vox-explainer-skill)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
@@ -402,7 +402,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** clonar en la carpeta de skills del agente.
 
-⭐ 527 · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola)
+⭐ 529 · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
@@ -416,7 +416,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** clonar el repo.
 
-⭐ 100 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/lintsinghua/paint-mv-skills)
+⭐ 102 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/lintsinghua/paint-mv-skills)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
@@ -444,7 +444,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ComfyUI instalado; GPU para modelos locales.
 
-⭐ 383 · 🔌 MCP · 📄 other. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Comfy-Org/comfy-mcp)
+⭐ 385 · 🔌 MCP · 📄 other. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Comfy-Org/comfy-mcp)
 
 🎥 Visto en: [@ramonibarra.k](https://www.instagram.com/reel/DgMC_R5jest/)
 
@@ -458,7 +458,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code o Codex y claves de API propias.
 
-⭐ 17.7k · 🧩 skill · 📄 Apache-2.0. · 🌐 [web](https://open-design.ai/motion/) · 🐙 [GitHub](https://github.com/nexu-io/openmotion)
+⭐ 18.3k · 🧩 skill · 📄 Apache-2.0. · 🌐 [web](https://open-design.ai/motion/) · 🐙 [GitHub](https://github.com/nexu-io/openmotion)
 
 🎥 Visto en: [@aimortal.ig](https://www.instagram.com/reel/DgNrma7B1pD/)
 
@@ -472,7 +472,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code o Codex y claves de API de los modelos de video y voz.
 
-⭐ 31.9k · 🧩 skill · 📄 propia (ver el repo). · 🌐 [web](https://hypit.ai) · 🐙 [GitHub](https://github.com/hypit-ai/hypit)
+⭐ 32.1k · 🧩 skill · 📄 propia (ver el repo). · 🌐 [web](https://hypit.ai) · 🐙 [GitHub](https://github.com/hypit-ai/hypit)
 
 🎥 Visto en: [@noisy.ia](https://www.instagram.com/reel/De159S7v3Qy/)
 
@@ -486,7 +486,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python; GPU recomendada.
 
-⭐ 28.2k · 📚 librería · 📄 MIT · 🌐 [web](https://resemble-ai.github.io/chatterbox_demopage/) · 🐙 [GitHub](https://github.com/resemble-ai/chatterbox)
+⭐ 28.3k · 📚 librería · 📄 MIT · 🌐 [web](https://resemble-ai.github.io/chatterbox_demopage/) · 🐙 [GitHub](https://github.com/resemble-ai/chatterbox)
 
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -500,7 +500,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python y ffmpeg; GPU opcional para los modelos grandes.
 
-⭐ 113.8k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/openai/whisper)
+⭐ 114k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/openai/whisper)
 
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -532,24 +532,25 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill)** 🆕 | 3.9k | 🧩 skill | Principios de motion (timing, easing, coreografía) para que las animaciones del agente no se vean robóticas |
-| **[Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)** 🆕 | 4.2k | 🗂️ colección | 15 estilos de motion graphics con su prompt y su código, para copiar |
-| **[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** 🆕 | 8k | 🧩 skill | Animar pinturas con código, en 35 estilos de arte |
-| **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** 🆕 | 43.1k | 📚 librería | Animaciones matemáticas y explicativas en Python |
-| **[storytold/effectcraft](https://github.com/storytold/effectcraft)** ⚠️ 🆕 | 9.4k | 🛠️ otro | Motion graphics y composición open source, en Rust |
-| **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** 🆕 | 1.5k | 🧩 skill | Videos de lanzamiento cinematográficos desde código, dirigidos por el agente |
-| **[remotion-dev/skills](https://github.com/remotion-dev/skills)** 🆕 | 8.4k | 🧩 skill | Skills oficiales de Remotion: video hecho con React desde el agente |
-| **[greensock/gsap-skills](https://github.com/greensock/gsap-skills)** 🆕 | 19.3k | 🧩 skill | Skills oficiales de GSAP para que el agente anime bien con timelines |
-| **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** 🆕 | 76.7k | 📚 librería | Hacer videos con React, la base de casi todas las skills de video |
-| **[motiondivision/motion](https://github.com/motiondivision/motion)** 🆕 | 35.9k | 📚 librería | Librería de animación para React y JS (ex Framer Motion) |
-| **[airbnb/lottie-web](https://github.com/airbnb/lottie-web)** 🆕 | 32.7k | 📚 librería | Reproduce animaciones de After Effects en web y apps |
-| **[AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion)** 🆕 | 560 | 🧩 skill | Videos de lanzamiento de producto nivel Dribbble desde código |
-| **[t3knobox/klik-anim-skill-creation](https://github.com/t3knobox/klik-anim-skill-creation)** ⚠️ 🆕 | 110 | 🧩 skill | Leyes de animación y método completo para motion graphics con Remotion |
-| **[199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)** 🆕 | 247 | 🧩 skill | Animaciones web con Motion.dev: springs, scroll y gestos |
-| **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** 🆕 | 29.9k | 🧩 skill | Ilustraciones isométricas interactivas de máquinas y sistemas en SVG, con WebGL y efectos 3D opcionales |
-| **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** 🆕 | 23.7k | 🧩 skill | Capturas de tu app o web convertidas en videos de producto con look de cine (Remotion, 150 recetas de plano) |
-| **[bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion)** 🆕 | 3.3k | 🧩 skill | Motion graphics de cine en el navegador: aperturas, promos, cortinas y tipografía animada |
+| **[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill)** | 4k | 🧩 skill | Principios de motion (timing, easing, coreografía) para que las animaciones del agente no se vean robóticas |
+| **[Vincentwei1021/mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15)** | 4.3k | 🗂️ colección | 15 estilos de motion graphics con su prompt y su código, para copiar |
+| **[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** | 8.1k | 🧩 skill | Animar pinturas con código, en 35 estilos de arte |
+| **[ManimCommunity/manim](https://github.com/ManimCommunity/manim)** | 43.2k | 📚 librería | Animaciones matemáticas y explicativas en Python |
+| **[storytold/effectcraft](https://github.com/storytold/effectcraft)** ⚠️ | 9.5k | 🛠️ otro | Motion graphics y composición open source, en Rust |
+| **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** | 1.6k | 🧩 skill | Videos de lanzamiento cinematográficos desde código, dirigidos por el agente |
+| **[remotion-dev/skills](https://github.com/remotion-dev/skills)** | 8.6k | 🧩 skill | Skills oficiales de Remotion: video hecho con React desde el agente |
+| **[greensock/gsap-skills](https://github.com/greensock/gsap-skills)** | 19.4k | 🧩 skill | Skills oficiales de GSAP para que el agente anime bien con timelines |
+| **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** | 77.2k | 📚 librería | Hacer videos con React, la base de casi todas las skills de video |
+| **[motiondivision/motion](https://github.com/motiondivision/motion)** | 36k | 📚 librería | Librería de animación para React y JS (ex Framer Motion) |
+| **[airbnb/lottie-web](https://github.com/airbnb/lottie-web)** | 32.8k | 📚 librería | Reproduce animaciones de After Effects en web y apps |
+| **[AbubakrChan/product-launch-motion](https://github.com/AbubakrChan/product-launch-motion)** | 565 | 🧩 skill | Videos de lanzamiento de producto nivel Dribbble desde código |
+| **[t3knobox/klik-anim-skill-creation](https://github.com/t3knobox/klik-anim-skill-creation)** ⚠️ | 110 | 🧩 skill | Leyes de animación y método completo para motion graphics con Remotion |
+| **[199-biotechnologies/motion-dev-animations-skill](https://github.com/199-biotechnologies/motion-dev-animations-skill)** | 249 | 🧩 skill | Animaciones web con Motion.dev: springs, scroll y gestos |
+| **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** | 30.1k | 🧩 skill | Ilustraciones isométricas interactivas de máquinas y sistemas en SVG, con WebGL y efectos 3D opcionales |
+| **[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)** 🆕 | 24.2k | 🧩 skill | Capturas de tu app o web convertidas en videos de producto con look de cine (Remotion, 150 recetas de plano) |
+| **[bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion)** 🆕 | 3.4k | 🧩 skill | Motion graphics de cine en el navegador: aperturas, promos, cortinas y tipografía animada |
 | **[haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill)** 🆕 | 1.5k | 🧩 skill | Remotion sin cara de IA: transiciones suaves, grano de película, subtítulos animados y mejor timing |
+| **[shinyobjectz/raea](https://github.com/shinyobjectz/raea)** 🆕 | 5.6k | ⌨️ CLI | Videos, motion, 3D y juegos escritos como React/TS por el agente y renderizados en tu GPU (inestable) |
 
 <details>
 <summary>📖 <b>LottieFiles/motion-design-skill</b> — ficha completa</summary>
@@ -560,7 +561,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills (Claude Code, Codex, Cursor).
 
-⭐ 3.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/LottieFiles/motion-design-skill)
+⭐ 4k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/LottieFiles/motion-design-skill)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
@@ -574,7 +575,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** navegador para verlos; el agente que quieras para reproducirlos.
 
-⭐ 4.2k · 🗂️ colección · 📄 MIT · 🌐 [web](https://vincentwei1021.github.io/mg-styles-15/) · 🐙 [GitHub](https://github.com/Vincentwei1021/mg-styles-15)
+⭐ 4.3k · 🗂️ colección · 📄 MIT · 🌐 [web](https://vincentwei1021.github.io/mg-styles-15/) · 🐙 [GitHub](https://github.com/Vincentwei1021/mg-styles-15)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -588,7 +589,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 8k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/alchaincyf/huashu-art-motion)
+⭐ 8.1k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/alchaincyf/huashu-art-motion)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -602,7 +603,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python, FFmpeg y, para fórmulas, LaTeX.
 
-⭐ 43.1k · 📚 librería · 📄 MIT · 🌐 [web](https://www.manim.community) · 🐙 [GitHub](https://github.com/ManimCommunity/manim)
+⭐ 43.2k · 📚 librería · 📄 MIT · 🌐 [web](https://www.manim.community) · 🐙 [GitHub](https://github.com/ManimCommunity/manim)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -616,7 +617,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 9.4k · 🛠️ otro · 📄 Apache-2.0 · 🌐 [web](https://getartcraft.com/apps/effectcraft) · 🐙 [GitHub](https://github.com/storytold/effectcraft)
+⭐ 9.5k · 🛠️ otro · 📄 Apache-2.0 · 🌐 [web](https://getartcraft.com/apps/effectcraft) · 🐙 [GitHub](https://github.com/storytold/effectcraft)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -630,7 +631,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 1.5k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/Leonxlnx/cinetic)
+⭐ 1.6k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/Leonxlnx/cinetic)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -644,7 +645,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js y un proyecto de Remotion.
 
-⭐ 8.4k · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/remotion-dev/skills)
+⭐ 8.6k · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/remotion-dev/skills)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
@@ -658,7 +659,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 19.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/greensock/gsap-skills)
+⭐ 19.4k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/greensock/gsap-skills)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/), [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
 
@@ -672,7 +673,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js.
 
-⭐ 76.7k · 📚 librería · 🌐 [web](https://remotion.dev) · 🐙 [GitHub](https://github.com/remotion-dev/remotion)
+⭐ 77.2k · 📚 librería · 🌐 [web](https://remotion.dev) · 🐙 [GitHub](https://github.com/remotion-dev/remotion)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/), [@promptenespanol](https://www.instagram.com/reel/DgMFyXbvEBh/)
 
@@ -686,7 +687,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** React o JS.
 
-⭐ 35.9k · 📚 librería · 📄 MIT · 🌐 [web](https://motion.dev) · 🐙 [GitHub](https://github.com/motiondivision/motion)
+⭐ 36k · 📚 librería · 📄 MIT · 🌐 [web](https://motion.dev) · 🐙 [GitHub](https://github.com/motiondivision/motion)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/)
 
@@ -700,7 +701,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** navegador o app.
 
-⭐ 32.7k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/airbnb/lottie-web)
+⭐ 32.8k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/airbnb/lottie-web)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/)
 
@@ -714,7 +715,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code.
 
-⭐ 560 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/AbubakrChan/product-launch-motion)
+⭐ 565 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/AbubakrChan/product-launch-motion)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/)
 
@@ -742,7 +743,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code.
 
-⭐ 247 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/199-biotechnologies/motion-dev-animations-skill)
+⭐ 249 · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/199-biotechnologies/motion-dev-animations-skill)
 
 🎥 Visto en: [@alexmcarrera](https://www.instagram.com/reel/DfnaTaqP7hY/)
 
@@ -756,7 +757,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills; navegador.
 
-⭐ 29.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/wheresryan22/anatomy)
+⭐ 30.1k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/wheresryan22/anatomy)
 
 🎥 Visto en: [@codigollamingo](https://www.instagram.com/reel/DevZ0uRgiM5/)
 
@@ -770,7 +771,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node y Claude Code o Codex (`npx skills add Vincentwei1021/video-shotcraft`).
 
-⭐ 23.7k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Vincentwei1021/video-shotcraft)
+⭐ 24.2k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Vincentwei1021/video-shotcraft)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/), [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
 
@@ -784,7 +785,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (`/plugin marketplace add bangtutorial/bang-motion`).
 
-⭐ 3.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/bangtutorial/bang-motion)
+⭐ 3.4k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/bangtutorial/bang-motion)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
 
@@ -801,6 +802,20 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 ⭐ 1.5k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/haidrrrry/claude-remotion-skill)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfjvOWBj9aC/)
+
+</details>
+<details>
+<summary>📖 <b>shinyobjectz/raea</b> — ficha completa</summary>
+
+**Qué hace:** Motor de render donde el agente escribe videos, motion graphics, 3D y juegos como código React y TypeScript, y los renderiza en tu GPU más rápido que en tiempo real. Trae skills y plugin para Claude Code; el autor avisa que todavía es inestable.
+
+**Cómo se instala:** ver README (script `curl` de raea.io/install)
+
+**Requisitos:** macOS, Linux o Windows con GPU (DirectX 12 o Vulkan en Windows).
+
+⭐ 5.6k · ⌨️ CLI · 📄 propia (ver repo) · 🌐 [web](https://raea.io) · 🐙 [GitHub](https://github.com/shinyobjectz/raea)
+
+🎥 Visto en: [@github.wizard](https://www.instagram.com/reel/DgYtw1_TEbH/)
 
 </details>
 
@@ -822,20 +837,21 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** | 8.2k | 🧩 skill | Diseño de logos con brief, 3 conceptos, pruebas a 16 px y export de favicon e íconos |
-| **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** 🆕 | 129.9k | 🗂️ colección | DESIGN.md con el sistema de diseño de marcas conocidas (Apple, Nike, Ferrari…) para que el agente diseñe con una base real |
-| **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** 🆕 | 119.3k | 🧩 skill | Vocabulario de diseño para el agente (polish, bolder, critique, audit): detecta y arregla lo que delata una web hecha con IA |
-| **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** 🆕 | 156.2k | 🧩 skill | Estilos de diseño y paletas de color para que la interfaz salga bien de entrada |
-| **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** 🆕 | 149.3k | 🛠️ otro | Imágenes, fondos y video con IA en tu PC, armando el flujo con nodos; pide buena GPU |
+| **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** | 8.3k | 🧩 skill | Diseño de logos con brief, 3 conceptos, pruebas a 16 px y export de favicon e íconos |
+| **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** | 130.7k | 🗂️ colección | DESIGN.md con el sistema de diseño de marcas conocidas (Apple, Nike, Ferrari…) para que el agente diseñe con una base real |
+| **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** | 120.6k | 🧩 skill | Vocabulario de diseño para el agente (polish, bolder, critique, audit): detecta y arregla lo que delata una web hecha con IA |
+| **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** | 157.3k | 🧩 skill | Estilos de diseño y paletas de color para que la interfaz salga bien de entrada |
+| **[Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI)** 🆕 | 149.6k | 🛠️ otro | Imágenes, fondos y video con IA en tu PC, armando el flujo con nodos; pide buena GPU |
 | **[zanwei/design-dna](https://github.com/zanwei/design-dna)** 🆕 | 2.2k | 🧩 skill | De una web o captura de referencia saca colores, tipografía, espaciado y layout como tokens reutilizables |
-| **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** ⚠️ 🆕 | 912 | 🧩 skill | Creative coding para la pasada final: microinteracciones, motion y sistemas de diseño |
-| **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** 🆕 | 63.3k | 🧩 skill | Skill de diseño anti «AI slop»: páginas que no parecen hechas con IA |
-| **[senlindesign/taste-skill](https://github.com/senlindesign/taste-skill)** ⚠️ 🆕 | 534 | 🧩 skill | Saca el «gusto» de diseño de una web (tokens concretos) y explica por qué funciona |
-| **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** 🆕 | 75.9k | 🧩 skill | Diagramas editoriales prolijos con tu propia marca, para Claude Code, Codex y Cursor |
+| **[AThevon/genjutsu](https://github.com/AThevon/genjutsu)** ⚠️ 🆕 | 923 | 🧩 skill | Creative coding para la pasada final: microinteracciones, motion y sistemas de diseño |
+| **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** 🆕 | 64.7k | 🧩 skill | Skill de diseño anti «AI slop»: páginas que no parecen hechas con IA |
+| **[senlindesign/taste-skill](https://github.com/senlindesign/taste-skill)** ⚠️ 🆕 | 536 | 🧩 skill | Saca el «gusto» de diseño de una web (tokens concretos) y explica por qué funciona |
+| **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** 🆕 | 77.5k | 🧩 skill | Diagramas editoriales prolijos con tu propia marca, para Claude Code, Codex y Cursor |
 | **[Fannovel16/comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux)** | 4.3k | 🛠️ otro | Preprocesadores de ControlNet para ComfyUI: pose, profundidad, bordes y líneas rectas, para que la imagen generada respete una guía (por ejemplo, la perspectiva de un fondo) |
 | **[cvg/GeoCalib](https://github.com/cvg/GeoCalib)** | 966 | 📚 librería | De una sola imagen calcula horizonte, inclinación y campo de visión: sirve para detectar fondos hechos con IA con la perspectiva rota |
 | **[jinlinyi/PerspectiveFields](https://github.com/jinlinyi/PerspectiveFields)** ⚠️ | 319 | 📚 librería | Mapa de perspectiva píxel por píxel: muestra en qué zona de una imagen la perspectiva se contradice |
 | **[xiaohulugo/VanishingPointDetection](https://github.com/xiaohulugo/VanishingPointDetection)** ⚠️ | 236 | 📚 librería | Encuentra los puntos de fuga en escenas con líneas rectas (interiores, calles, edificios) |
+| **[heydamir/unslop](https://github.com/heydamir/unslop)** 🆕 | 25k | 🧩 skill | Convierte una UI con cara de IA en una interfaz diseñada |
 
 <details>
 <summary>📖 <b>kaankiziltug/logo-design-skill</b> — ficha completa</summary>
@@ -846,7 +862,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code, Gemini CLI, Codex u otro agente con skills.
 
-⭐ 8.2k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/kaankiziltug/logo-design-skill)
+⭐ 8.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/kaankiziltug/logo-design-skill)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/DfcBko1k1ND/)
 
@@ -860,7 +876,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno.
 
-⭐ 129.9k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/VoltAgent/awesome-design-md)
+⭐ 130.7k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/VoltAgent/awesome-design-md)
 
 🎥 Visto en: [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/)
 
@@ -874,7 +890,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 119.3k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/pbakaus/impeccable)
+⭐ 120.6k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/pbakaus/impeccable)
 
 🎥 Visto en: [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -888,7 +904,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 156.2k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+⭐ 157.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
 🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/)
 
@@ -902,7 +918,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** GPU con bastante memoria (o mucha paciencia en CPU).
 
-⭐ 149.3k · 🛠️ otro · 📄 GPL-3.0 · 🌐 [web](https://www.comfy.org) · 🐙 [GitHub](https://github.com/Comfy-Org/ComfyUI)
+⭐ 149.6k · 🛠️ otro · 📄 GPL-3.0 · 🌐 [web](https://www.comfy.org) · 🐙 [GitHub](https://github.com/Comfy-Org/ComfyUI)
 
 🎥 Visto en: [@carlosai_](https://www.instagram.com/reel/DfsULEPIpHe/), [@ramonibarra.k](https://www.instagram.com/reel/DgMC_R5jest/), [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/)
 
@@ -930,7 +946,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** `npx skills add https://genjutsu.athevon.dev -g`.
 
-⭐ 912 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🌐 [web](https://genjutsu.athevon.dev) · 🐙 [GitHub](https://github.com/AThevon/genjutsu)
+⭐ 923 · 🧩 skill · 📄 sin reconocer en GitHub (revisar) · 🌐 [web](https://genjutsu.athevon.dev) · 🐙 [GitHub](https://github.com/AThevon/genjutsu)
 
 🎥 Visto en: [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
@@ -944,7 +960,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** `npx skills add nutlope/hallmark -g`.
 
-⭐ 63.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/Nutlope/hallmark)
+⭐ 64.7k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/Nutlope/hallmark)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -958,7 +974,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** clonar en ~/.claude/skills/taste.
 
-⭐ 534 · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/senlindesign/taste-skill)
+⭐ 536 · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/senlindesign/taste-skill)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -972,7 +988,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** `npx skills add cathrynlavery/diagram-design`.
 
-⭐ 75.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/cathrynlavery/diagram-design)
+⭐ 77.5k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/cathrynlavery/diagram-design)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -1025,6 +1041,20 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 ⭐ 236 · 📚 librería · 🌐 [web](—) · 🐙 [GitHub](https://github.com/xiaohulugo/VanishingPointDetection)
 
 </details>
+<details>
+<summary>📖 <b>heydamir/unslop</b> — ficha completa</summary>
+
+**Qué hace:** Skill para Claude que toma una interfaz con cara de hecha por IA y la convierte en un diseño cuidado: tipografía, espaciado, jerarquía y detalles.
+
+**Cómo se instala:** `claude plugin marketplace add heydamir/unslop` + `claude plugin install unslop@heydamir`
+
+**Requisitos:** Claude Code con plugins.
+
+⭐ 25k · 🧩 skill · 📄 ver repo · 🐙 [GitHub](https://github.com/heydamir/unslop)
+
+🎥 Visto en: [@antonspain_ia](https://www.instagram.com/reel/DgZyJxLTl4r/)
+
+</details>
 
 <details>
 <summary><b>💡 1 tips de diseño y marca</b></summary>
@@ -1043,24 +1073,27 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** 🆕 | 4.7k | ⌨️ CLI | Graba el tráfico de una web y te arma un cliente de API, para que el agente pida datos directo en vez de hacer clic a clic (ojo con los términos de cada sitio) |
-| **[browser-use/browser-use](https://github.com/browser-use/browser-use)** 🆕 | 122.4k | 📚 librería | Agente que usa la web como una persona: pedidos, facturas, formularios |
-| **[docling-project/docling](https://github.com/docling-project/docling)** 🆕 | 71.2k | 📚 librería | Convierte PDFs y escaneos en datos limpios para IA |
-| **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** 🆕 | 146.8k | 🛠️ otro | De un tema arma un video entero (guion, imágenes, voz, subtítulos, música) para YouTube, Shorts, Reels o TikTok; da un borrador, no el final |
+| **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** | 4.9k | ⌨️ CLI | Graba el tráfico de una web y te arma un cliente de API, para que el agente pida datos directo en vez de hacer clic a clic (ojo con los términos de cada sitio) |
+| **[browser-use/browser-use](https://github.com/browser-use/browser-use)** | 122.5k | 📚 librería | Agente que usa la web como una persona: pedidos, facturas, formularios |
+| **[docling-project/docling](https://github.com/docling-project/docling)** | 71.3k | 📚 librería | Convierte PDFs y escaneos en datos limpios para IA |
+| **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** | 147.2k | 🛠️ otro | De un tema arma un video entero (guion, imágenes, voz, subtítulos, música) para YouTube, Shorts, Reels o TikTok; da un borrador, no el final |
 | **[czlonkowski/n8n-skills](https://github.com/czlonkowski/n8n-skills)** 🆕 | 6.7k | 🧩 skill | 14 skills para que Claude Code arme flujos de n8n que funcionen (nodos, expresiones, validación) |
-| **[blader/humanizer](https://github.com/blader/humanizer)** 🆕 | 75.2k | 🧩 skill | Le saca a un texto las marcas de escritura hecha con IA para que suene a persona |
-| **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** 🆕 | 107.2k | 📚 librería | Framework de scraping web en Python, de un pedido suelto a rastreos grandes, con modo para agentes |
-| **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** 🆕 | 8.1k | 🧩 skill | 11 skills para un canal de YouTube: ganchos puntuados, título y miniatura juntos, retención y Shorts |
-| **[dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)** 🆕 | 1.2k | 🧩 skill | Arma el mapa de marketing de una marca (anuncios, redes, SEO, embudo) con evidencia citada |
-| **[Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)** 🆕 | 4.1k | 🧩 skill | 11 skills para LinkedIn: posts con 21 fórmulas de gancho, comentarios, respuestas, puntaje del perfil (`/li-profile`, `/li-audit`), plan semanal y un humanizador que le saca el tono de IA. Escribe y no publica nada. Probablemente es el del reel |
+| **[blader/humanizer](https://github.com/blader/humanizer)** 🆕 | 76.1k | 🧩 skill | Le saca a un texto las marcas de escritura hecha con IA para que suene a persona |
+| **[D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling)** 🆕 | 107.6k | 📚 librería | Framework de scraping web en Python, de un pedido suelto a rastreos grandes, con modo para agentes |
+| **[Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)** 🆕 | 8.4k | 🧩 skill | 11 skills para un canal de YouTube: ganchos puntuados, título y miniatura juntos, retención y Shorts |
+| **[dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)** 🆕 | 1.3k | 🧩 skill | Arma el mapa de marketing de una marca (anuncios, redes, SEO, embudo) con evidencia citada |
+| **[Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill)** 🆕 | 4.2k | 🧩 skill | 11 skills para LinkedIn: posts con 21 fórmulas de gancho, comentarios, respuestas, puntaje del perfil (`/li-profile`, `/li-audit`), plan semanal y un humanizador que le saca el tono de IA. Escribe y no publica nada. Probablemente es el del reel |
 | **[liftli-ai/linkedin-agent-skills](https://github.com/liftli-ai/linkedin-agent-skills)** ⚠️ 🆕 | 4 | 🧩 skill | 31 skills para LinkedIn: ganchos, posts, comentarios, auditoría del perfil y revisión antes de publicar. Se puede instalar una sola |
 | **[artificialguybr/resume-ats-linkedin-optimizer](https://github.com/artificialguybr/resume-ats-linkedin-optimizer)** ⚠️ 🆕 | 4 | 🧩 skill | Arma y audita el CV y el perfil de LinkedIn (titular, «Acerca de», aptitudes) para que aparezcas en las búsquedas de reclutadores y pases los filtros ATS. No inventa datos |
 | **[Flitternie/linkedin-optimizer](https://github.com/Flitternie/linkedin-optimizer)** ⚠️ 🆕 | 12 | 🧩 skill | Revisa y mejora el perfil de LinkedIn a partir del CV y la web personal, y lo edita desde el navegador. Está pensada para perfiles de investigación en IA |
 | **[zetazetazone/reelkit-dm](https://github.com/zetazetazone/reelkit-dm)** ⚠️ 🆕 | 1 | 🛠️ otro | Comentario en un reel → DM con tu link, respuestas a historias, editor de flujos y bandeja, en tu propia cuenta de Cloudflare con la API oficial de Instagram |
-| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** 🆕 | 212.6k | 🛠️ otro | Automatizaciones con bloques visuales y código cuando hace falta, con IA integrada; se instala en tu servidor con Docker |
+| **[n8n-io/n8n](https://github.com/n8n-io/n8n)** 🆕 | 212.8k | 🛠️ otro | Automatizaciones con bloques visuales y código cuando hace falta, con IA integrada; se instala en tu servidor con Docker |
 | **[Rich627/whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin)** ⚠️ 🆕 | 132 | 🧷 plugin | Canal de WhatsApp para Claude Code: le escribís desde el celular, transcribe audios y aprueba herramientas a distancia; protocolo no oficial por defecto |
-| **[gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)** 🆕 | 42.7k | 🛠️ otro | Programar publicaciones en todas las redes con ayuda de IA (en vez de Hootsuite) |
-| **[NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms)** 🆕 | 6.9k | 🛠️ otro | Un Android como gateway de SMS: mandar y recibir mensajes con una API HTTP y webhooks (en vez de Twilio) |
+| **[gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)** 🆕 | 42.9k | 🛠️ otro | Programar publicaciones en todas las redes con ayuda de IA (en vez de Hootsuite) |
+| **[NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms)** 🆕 | 7.1k | 🛠️ otro | Un Android como gateway de SMS: mandar y recibir mensajes con una API HTTP y webhooks (en vez de Twilio) |
+| **[AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc)** 🆕 | 14.8k | 🛠️ otro | Gateway de streaming para cámaras RTSP/Tapo: el agente puede ver la cámara |
+| **[binwiederhier/ntfy](https://github.com/binwiederhier/ntfy)** 🆕 | 35.9k | 🛠️ otro | Notificaciones push al celular con un POST: sirve para que el agente te avise |
+| **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** 🆕 | 116.6k | ⌨️ CLI | Lee y busca en X, Reddit, YouTube, GitHub y más sin pagar APIs |
 
 <details>
 <summary>📖 <b>kalil0321/reverse-api-engineer</b> — ficha completa</summary>
@@ -1071,7 +1104,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python (uv o pip) y Node.js para el navegador del agente.
 
-⭐ 4.7k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://reverseapi.dev) · 🐙 [GitHub](https://github.com/kalil0321/reverse-api-engineer)
+⭐ 4.9k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://reverseapi.dev) · 🐙 [GitHub](https://github.com/kalil0321/reverse-api-engineer)
 
 🎥 Visto en: [@silvesttre.ai](https://www.instagram.com/reel/DeWzrEvsgHN/)
 
@@ -1085,7 +1118,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python y una API key de un modelo.
 
-⭐ 122.4k · 📚 librería · 📄 MIT · 🌐 [web](https://browser-use.com) · 🐙 [GitHub](https://github.com/browser-use/browser-use)
+⭐ 122.5k · 📚 librería · 📄 MIT · 🌐 [web](https://browser-use.com) · 🐙 [GitHub](https://github.com/browser-use/browser-use)
 
 🎥 Visto en: [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/)
 
@@ -1099,7 +1132,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python.
 
-⭐ 71.2k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/docling-project/docling)
+⭐ 71.3k · 📚 librería · 📄 MIT · 🐙 [GitHub](https://github.com/docling-project/docling)
 
 🎥 Visto en: [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/)
 
@@ -1113,7 +1146,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python o Docker; un modelo para el guion (puede ser local).
 
-⭐ 146.8k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/harry0703/MoneyPrinterTurbo)
+⭐ 147.2k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/harry0703/MoneyPrinterTurbo)
 
 🎥 Visto en: [@maximobrunosen6](https://www.instagram.com/reel/DedK_IRO0gE/)
 
@@ -1141,7 +1174,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (`/plugin marketplace add blader/humanizer`).
 
-⭐ 75.2k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/blader/humanizer)
+⭐ 76.1k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/blader/humanizer)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -1155,7 +1188,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python (`pip install "scrapling[shell]"`).
 
-⭐ 107.2k · 📚 librería · 📄 BSD-3-Clause · 🐙 [GitHub](https://github.com/D4Vinci/Scrapling)
+⭐ 107.6k · 📚 librería · 📄 BSD-3-Clause · 🐙 [GitHub](https://github.com/D4Vinci/Scrapling)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -1169,7 +1202,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code con un plan pago.
 
-⭐ 8.1k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Jakeschincariol/youtube-agent-skill)
+⭐ 8.4k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Jakeschincariol/youtube-agent-skill)
 
 🎥 Visto en: [@frames.explains](https://www.instagram.com/reel/DgIoU8gj2Jr/)
 
@@ -1183,7 +1216,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code o Codex.
 
-⭐ 1.2k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/dansugc/reverse-engineer-marketing)
+⭐ 1.3k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/dansugc/reverse-engineer-marketing)
 
 🎥 Visto en: [@tobi.tecnologia](https://www.instagram.com/reel/DgMCH5HsBUO/)
 
@@ -1197,7 +1230,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code.
 
-⭐ 4.1k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Jakeschincariol/linkedin-agent-skill)
+⭐ 4.2k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/Jakeschincariol/linkedin-agent-skill)
 
 🎥 Visto en: [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/)
 
@@ -1267,7 +1300,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js o Docker.
 
-⭐ 212.6k · 🛠️ otro · 📄 Sustainable Use License (fair-code). · 🌐 [web](https://n8n.io) · 🐙 [GitHub](https://github.com/n8n-io/n8n)
+⭐ 212.8k · 🛠️ otro · 📄 Sustainable Use License (fair-code). · 🌐 [web](https://n8n.io) · 🐙 [GitHub](https://github.com/n8n-io/n8n)
 
 🎥 Visto en: [@nocode.serch](https://www.instagram.com/reel/DgPysPLB7wA/)
 
@@ -1295,7 +1328,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Docker y un servidor propio (o su versión en la nube).
 
-⭐ 42.7k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://postiz.com) · 🐙 [GitHub](https://github.com/gitroomhq/postiz-app)
+⭐ 42.9k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://postiz.com) · 🐙 [GitHub](https://github.com/gitroomhq/postiz-app)
 
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -1309,9 +1342,51 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un teléfono Android con su app instalada y plan de SMS.
 
-⭐ 6.9k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://httpsms.com) · 🐙 [GitHub](https://github.com/NdoleStudio/httpsms)
+⭐ 7.1k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://httpsms.com) · 🐙 [GitHub](https://github.com/NdoleStudio/httpsms)
 
 🎥 Visto en: [Github Projects](https://www.instagram.com/reel/DgVAEgFhpBt/)
+
+</details>
+<details>
+<summary>📖 <b>AlexxIT/go2rtc</b> — ficha completa</summary>
+
+**Qué hace:** Aplicación de streaming de cámaras y gateway de medios de baja latencia. Soporta RTSP, cámaras Tapo y muchos otros protocolos, y sirve para que un agente lea la imagen de una cámara de casa.
+
+**Cómo se instala:** binario o Docker (ver README)
+
+**Requisitos:** Binario o Docker; cámara con RTSP o compatible.
+
+⭐ 14.8k · 🛠️ otro · 📄 MIT · 🌐 [web](https://go2rtc.org) · 🐙 [GitHub](https://github.com/AlexxIT/go2rtc)
+
+🎥 Visto en: [@srjavi.stark](https://www.instagram.com/reel/DgZQHEVsAU7/)
+
+</details>
+<details>
+<summary>📖 <b>binwiederhier/ntfy</b> — ficha completa</summary>
+
+**Qué hace:** Servicio de notificaciones push al celular o al escritorio con un simple PUT o POST HTTP. Útil para que un script o un agente te avise cuando pasa algo.
+
+**Cómo se instala:** app ntfy + `curl -d "msg" ntfy.sh/<tema>`
+
+**Requisitos:** App ntfy en el celular; servidor público ntfy.sh o propio.
+
+⭐ 35.9k · 🛠️ otro · 📄 Apache-2.0 · 🌐 [web](https://ntfy.sh) · 🐙 [GitHub](https://github.com/binwiederhier/ntfy)
+
+🎥 Visto en: [@srjavi.stark](https://www.instagram.com/reel/DgZQHEVsAU7/)
+
+</details>
+<details>
+<summary>📖 <b>Panniantong/Agent-Reach</b> — ficha completa</summary>
+
+**Qué hace:** CLI que le da al agente acceso de lectura y búsqueda a X, Reddit, YouTube, GitHub, Bilibili y XiaoHongShu sin pagar APIs.
+
+**Cómo se instala:** ver README
+
+**Requisitos:** Python.
+
+⭐ 116.6k · ⌨️ CLI · 📄 MIT · 🐙 [GitHub](https://github.com/Panniantong/Agent-Reach)
+
+🎥 Visto en: [@antonspain_ia](https://www.instagram.com/reel/DgZyJxLTl4r/)
 
 </details>
 
@@ -1339,14 +1414,14 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** | 27.9k | 🧩 skill | Que el agente escriba frontend moderno y no patrones viejos; `legacy-scan` audita un repo |
-| **[meta/astryx](https://github.com/meta/astryx)** | 34k | 📚 librería | Sistema de diseño React de Meta (más de 150 componentes) pensado para agentes |
-| **[cocopon/tweakpane](https://github.com/cocopon/tweakpane)** 🆕 | 4.8k | 📚 librería | Panel de sliders para ajustar parámetros de una animación en vivo |
-| **[GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars)** 🆕 | 37.3k | 🗂️ colección | Más de 100 clones open source de apps famosas (Netflix, Airbnb, WhatsApp…) con código, demo y stack, para arrancar desde una base |
-| **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** 🆕 | 53k | 📚 librería | Más de 215 componentes animados para React y Next.js, para copiar y pegar |
-| **[storytold/craft-anything](https://github.com/storytold/craft-anything)** 🆕 | 46.1k | ⌨️ CLI | Estudia una web, app o juego y arma tu versión con Claude Code, comparando en 3 anchos hasta que se parece |
-| **[anomalyco/rune](https://github.com/anomalyco/rune)** 🆕 | 8.9k | 📚 librería | Framework de interfaz nativo en Rust con render por GPU para escritorio, iOS y web; el agente puede renderizar a PNG y manejarlo por script |
-| **[Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs)** 🆕 | 4.1k | 📚 librería | Indicadores de carga en orbe de puntos para interfaces de IA, 9 estados y 2 tamaños, en vez de un spinner genérico |
+| **[GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** | 28.6k | 🧩 skill | Que el agente escriba frontend moderno y no patrones viejos; `legacy-scan` audita un repo |
+| **[meta/astryx](https://github.com/meta/astryx)** | 34.4k | 📚 librería | Sistema de diseño React de Meta (más de 150 componentes) pensado para agentes |
+| **[cocopon/tweakpane](https://github.com/cocopon/tweakpane)** | 4.8k | 📚 librería | Panel de sliders para ajustar parámetros de una animación en vivo |
+| **[GorvGoyl/Clone-Wars](https://github.com/GorvGoyl/Clone-Wars)** | 37.4k | 🗂️ colección | Más de 100 clones open source de apps famosas (Netflix, Airbnb, WhatsApp…) con código, demo y stack, para arrancar desde una base |
+| **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** | 53.3k | 📚 librería | Más de 215 componentes animados para React y Next.js, para copiar y pegar |
+| **[storytold/craft-anything](https://github.com/storytold/craft-anything)** 🆕 | 47.2k | ⌨️ CLI | Estudia una web, app o juego y arma tu versión con Claude Code, comparando en 3 anchos hasta que se parece |
+| **[anomalyco/rune](https://github.com/anomalyco/rune)** 🆕 | 9.3k | 📚 librería | Framework de interfaz nativo en Rust con render por GPU para escritorio, iOS y web; el agente puede renderizar a PNG y manejarlo por script |
+| **[Jakubantalik/thinking-orbs](https://github.com/Jakubantalik/thinking-orbs)** 🆕 | 4.2k | 📚 librería | Indicadores de carga en orbe de puntos para interfaces de IA, 9 estados y 2 tamaños, en vez de un spinner genérico |
 
 <details>
 <summary>📖 <b>GoogleChrome/modern-web-guidance</b> — ficha completa</summary>
@@ -1357,7 +1432,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node. Manda telemetría; se apaga con `DISABLE_TELEMETRY=1`.
 
-⭐ 27.9k · 🧩 skill · 📄 Apache-2.0 · 🌐 [web](https://goo.gle/modern-web-guidance) · 🐙 [GitHub](https://github.com/GoogleChrome/modern-web-guidance)
+⭐ 28.6k · 🧩 skill · 📄 Apache-2.0 · 🌐 [web](https://goo.gle/modern-web-guidance) · 🐙 [GitHub](https://github.com/GoogleChrome/modern-web-guidance)
 
 🎥 Visto en: [@midu.dev](https://www.instagram.com/reel/DfzxGd3AilI/)
 
@@ -1371,7 +1446,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Proyecto React; StyleX.
 
-⭐ 34k · 📚 librería · 📄 MIT · 🌐 [web](http://astryx.atmeta.com) · 🐙 [GitHub](https://github.com/meta/astryx)
+⭐ 34.4k · 📚 librería · 📄 MIT · 🌐 [web](http://astryx.atmeta.com) · 🐙 [GitHub](https://github.com/meta/astryx)
 
 🎥 Visto en: [@javiniguezoficial](https://www.instagram.com/reel/DfuTCPWKo21/)
 
@@ -1399,7 +1474,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno; cada clone trae los suyos.
 
-⭐ 37.3k · 🗂️ colección · 📄 AGPL-3.0 · 🐙 [GitHub](https://github.com/GorvGoyl/Clone-Wars)
+⭐ 37.4k · 🗂️ colección · 📄 AGPL-3.0 · 🐙 [GitHub](https://github.com/GorvGoyl/Clone-Wars)
 
 🎥 Visto en: [@javiniguezoficial](https://www.instagram.com/reel/DdbWmxmKjtO/)
 
@@ -1413,7 +1488,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** React.
 
-⭐ 53k · 📚 librería · 🌐 [web](https://reactbits.dev) · 🐙 [GitHub](https://github.com/DavidHDev/react-bits)
+⭐ 53.3k · 📚 librería · 🌐 [web](https://reactbits.dev) · 🐙 [GitHub](https://github.com/DavidHDev/react-bits)
 
 🎥 Visto en: [@capazeroo](https://www.instagram.com/reel/DgF_fSFFUrD/)
 
@@ -1427,9 +1502,9 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code u otro agente; Rust si se compila.
 
-⭐ 46.1k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/storytold/craft-anything)
+⭐ 47.2k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/storytold/craft-anything)
 
-🎥 Visto en: [@marketingaagency](https://www.instagram.com/reel/DgNlwPLhJsb/), [@santiremedio](https://www.instagram.com/reel/DgOfMdBvMRK/)
+🎥 Visto en: [@marketingaagency](https://www.instagram.com/reel/DgNlwPLhJsb/), [@santiremedio](https://www.instagram.com/reel/DgOfMdBvMRK/), [@hugocamacho.ai](https://www.instagram.com/reel/DgaX9m1RVRz/)
 
 </details>
 <details>
@@ -1441,7 +1516,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Rust.
 
-⭐ 8.9k · 📚 librería · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/anomalyco/rune)
+⭐ 9.3k · 📚 librería · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/anomalyco/rune)
 
 🎥 Visto en: [@reporadar.ig](https://www.instagram.com/reel/DgQoZFLPdIx/)
 
@@ -1455,7 +1530,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** React. `npm install thinking-orbs`.
 
-⭐ 4.1k · 📚 librería · 📄 MIT · 🌐 [web](https://orbs.jakubantalik.com) · 🐙 [GitHub](https://github.com/Jakubantalik/thinking-orbs)
+⭐ 4.2k · 📚 librería · 📄 MIT · 🌐 [web](https://orbs.jakubantalik.com) · 🐙 [GitHub](https://github.com/Jakubantalik/thinking-orbs)
 
 🎥 Visto en: [@rmfoundersia](https://www.instagram.com/reel/DgU4-7tu2jh/)
 
@@ -1481,10 +1556,11 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** (`xcode`) | 48.7k | 🧷 plugin | Plugin oficial de Apple: Claude compila, testea y lee errores de Xcode (solo con Mac) |
+| **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** (`xcode`) | 49k | 🧷 plugin | Plugin oficial de Apple: Claude compila, testea y lee errores de Xcode (solo con Mac) |
 | **[MobAI-App/ios-builder](https://github.com/MobAI-App/ios-builder)** | 1.3k | ⌨️ CLI | Compilar apps iOS (nativo, RN, Expo, Flutter) desde Windows o Linux con una Mac en la nube |
-| **[expo/expo](https://github.com/expo/expo)** 🆕 | 53.9k | 📚 librería | Apps para iPhone y Android con React; se prueban en el teléfono con un QR |
-| **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** 🆕 | 34.9k | 🛠️ otro | Agente de programación DeepSeek en el celular Android, o control remoto del de la PC |
+| **[expo/expo](https://github.com/expo/expo)** | 53.9k | 📚 librería | Apps para iPhone y Android con React; se prueban en el teléfono con un QR |
+| **[ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)** 🆕 | 36.6k | 🛠️ otro | Agente de programación DeepSeek en el celular Android, o control remoto del de la PC |
+| **[floothq/mcp](https://github.com/floothq/mcp)** ⚠️ 🆕 | 3 | 🔌 MCP | Construye y despliega apps web y mobile con base de datos, login, pagos y hosting desde Claude (servicio pago) |
 
 <details>
 <summary>📖 <b>anthropics/claude-plugins-official</b> — ficha completa</summary>
@@ -1495,9 +1571,9 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Mac con Xcode actualizado, el proyecto abierto y «permitir agentes externos» activado en Xcode.
 
-⭐ 48.7k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://code.claude.com/docs/en/plugins) · 🐙 [GitHub](https://github.com/anthropics/claude-plugins-official)
+⭐ 49k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://code.claude.com/docs/en/plugins) · 🐙 [GitHub](https://github.com/anthropics/claude-plugins-official)
 
-🎥 Visto en: [@noticiasde.ia](https://www.instagram.com/reel/Df1iZaSOzvS/)
+🎥 Visto en: [@noticiasde.ia](https://www.instagram.com/reel/Df1iZaSOzvS/), [@antonspain_ia](https://www.instagram.com/reel/DgZyJxLTl4r/)
 
 </details>
 <details>
@@ -1537,9 +1613,23 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Android 8 o superior.
 
-⭐ 34.9k · 🛠️ otro · 📄 AGPL-3.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/ccch1mneyyy/dsh-Go)
+⭐ 36.6k · 🛠️ otro · 📄 AGPL-3.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/ccch1mneyyy/dsh-Go)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/DgPhjBsxC5M/)
+
+</details>
+<details>
+<summary>📖 <b>floothq/mcp</b> — ficha completa</summary>
+
+**Qué hace:** Servidor MCP de Floot para construir y desplegar apps web y mobile completas desde Claude, ChatGPT, Codex o Cursor, con base de datos, login, email, pagos y hosting incluidos.
+
+**Cómo se instala:** `claude mcp add --transport http floot https://mcp.floot.com/mcp`
+
+**Requisitos:** Cuenta de Floot (servicio pago). Publicar en tiendas requiere cuentas de desarrollador.
+
+⭐ 3 · 🔌 MCP · 📄 sin declarar · 🌐 [web](https://floot.com/integrations/mcp) · 🐙 [GitHub](https://github.com/floothq/mcp)
+
+🎥 Visto en: [@floothq](https://www.instagram.com/reel/Dezrj7wsxDZ/)
 
 </details>
 
@@ -1562,11 +1652,11 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** | 40.3k | 🔌 MCP | Manejar el navegador desde el agente |
-| **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** | 59.9k | 🔌 MCP | Chrome DevTools para agentes: depurar y automatizar el navegador |
-| **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** 🆕 | 54.7k | ⌨️ CLI | El agente maneja un navegador de verdad desde la terminal (abrir, llenar formularios, apretar botones), sin cargar un MCP |
-| **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** 🆕 | 38.3k | ⌨️ CLI | Navegador headless en Rust para agentes y scraping: poca memoria y bloqueo de rastreadores |
-| **[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)** 🆕 | 27.5k | ⌨️ CLI | Un agente usa las apps de escritorio leyendo sus botones (accesibilidad), sin capturas ni tomar tu mouse |
+| **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** | 40.4k | 🔌 MCP | Manejar el navegador desde el agente |
+| **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** | 60.2k | 🔌 MCP | Chrome DevTools para agentes: depurar y automatizar el navegador |
+| **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** 🆕 | 55.1k | ⌨️ CLI | El agente maneja un navegador de verdad desde la terminal (abrir, llenar formularios, apretar botones), sin cargar un MCP |
+| **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** 🆕 | 38.6k | ⌨️ CLI | Navegador headless en Rust para agentes y scraping: poca memoria y bloqueo de rastreadores |
+| **[vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)** 🆕 | 27.8k | ⌨️ CLI | Un agente usa las apps de escritorio leyendo sus botones (accesibilidad), sin capturas ni tomar tu mouse |
 
 <details>
 <summary>📖 <b>microsoft/playwright-mcp</b> — ficha completa</summary>
@@ -1577,7 +1667,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node 18 o más.
 
-⭐ 40.3k · 🔌 MCP · 📄 Apache-2.0 · 🌐 [web](https://www.npmjs.com/package/@playwright/mcp) · 🐙 [GitHub](https://github.com/microsoft/playwright-mcp)
+⭐ 40.4k · 🔌 MCP · 📄 Apache-2.0 · 🌐 [web](https://www.npmjs.com/package/@playwright/mcp) · 🐙 [GitHub](https://github.com/microsoft/playwright-mcp)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM)
 
@@ -1591,7 +1681,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node y Chrome.
 
-⭐ 59.9k · 🔌 MCP · 📄 Apache-2.0 · 🌐 [web](https://developer.chrome.com/docs/devtools/agents) · 🐙 [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+⭐ 60.2k · 🔌 MCP · 📄 Apache-2.0 · 🌐 [web](https://developer.chrome.com/docs/devtools/agents) · 🐙 [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM)
 
@@ -1605,7 +1695,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node (`npm install -g agent-browser` o `npx agent-browser open <url>`).
 
-⭐ 54.7k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/vercel-labs/agent-browser)
+⭐ 55.1k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/vercel-labs/agent-browser)
 
 🎥 Visto en: [@bencorde](https://www.instagram.com/reel/DgGhb2CMP5X/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
@@ -1619,7 +1709,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 38.3k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://obscura.sh) · 🐙 [GitHub](https://github.com/h4ckf0r0day/obscura)
+⭐ 38.6k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://obscura.sh) · 🐙 [GitHub](https://github.com/h4ckf0r0day/obscura)
 
 🎥 Visto en: [@nicoespinola.ai](https://www.instagram.com/reel/DgMCHsAieog/), [@marketingaagency](https://www.instagram.com/reel/DgOV-ShBC6U/)
 
@@ -1633,7 +1723,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** macOS, Windows o Linux.
 
-⭐ 27.5k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://agent-browser.dev/desktop) · 🐙 [GitHub](https://github.com/vercel-labs/agent-desktop)
+⭐ 27.8k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://agent-browser.dev/desktop) · 🐙 [GitHub](https://github.com/vercel-labs/agent-desktop)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/DgNl9I8SkTc/)
 
@@ -1649,50 +1739,53 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 146.5k | 🛠️ otro | App de escritorio, móvil y remota para correr varios agentes CLI en paralelo con worktrees, editor y un CLI de orquestación |
-| **[vercel-labs/skills](https://github.com/vercel-labs/skills)** | 41.5k | ⌨️ CLI | `npx skills`, el instalador de skills de skills.sh |
-| **[ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)** | 64.6k | 🛠️ otro | Terminal rápida con aceleración por GPU, base de la terminal de Orca |
-| **[herdrdev/herdr](https://github.com/herdrdev/herdr)** ⚠️ | 53.6k | 🛠️ otro | Runtime y terminal multiagente en Rust, liviano y con SSH; alternativa a Orca |
-| **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** ⚠️ | 118.3k | 🛠️ otro | Gestor open source de agentes para el trabajo; solo se menciona en un comentario |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 150.7k | 🛠️ otro | App de escritorio, móvil y remota para correr varios agentes CLI en paralelo con worktrees, editor y un CLI de orquestación |
+| **[vercel-labs/skills](https://github.com/vercel-labs/skills)** | 41.8k | ⌨️ CLI | `npx skills`, el instalador de skills de skills.sh |
+| **[ghostty-org/ghostty](https://github.com/ghostty-org/ghostty)** | 64.7k | 🛠️ otro | Terminal rápida con aceleración por GPU, base de la terminal de Orca |
+| **[herdrdev/herdr](https://github.com/herdrdev/herdr)** ⚠️ | 53.9k | 🛠️ otro | Runtime y terminal multiagente en Rust, liviano y con SSH; alternativa a Orca |
+| **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** ⚠️ | 118.8k | 🛠️ otro | Gestor open source de agentes para el trabajo; solo se menciona en un comentario |
 | **[alacritty/alacritty](https://github.com/alacritty/alacritty)** ⚠️ | 66.4k | 🛠️ otro | Terminal OpenGL multiplataforma |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** ⚠️ | 267.2k | 🤖 agente | Agente CLI de Nous Research, compatible con Orca |
-| **[cloudflare/agents](https://github.com/cloudflare/agents)** (`packages/codemode`) 🆕 | 6.2k | 📚 librería | Code Mode: el modelo escribe un script que encadena tus herramientas y corre en sandbox, en vez de una llamada por herramienta |
-| **[aaif-goose/goose](https://github.com/aaif-goose/goose)** 🆕 | 57.2k | 🤖 agente | Agente open source de código, extensible y con cualquier LLM |
-| **[midudev/better-claude](https://github.com/midudev/better-claude)** 🆕 | 297 | 🧷 plugin | Plugins chicos para Claude Code: consumo, contexto, commits con Haiku, voz, snapshots y más |
-| **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** 🆕 | 68.5k | ⌨️ CLI | Le arma una CLI a cualquier programa para que el agente lo maneje sin MCP; ya trae Blender, Godot, Shotcut, n8n, Obsidian y más |
-| **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** 🆕 | 94.6k | 🤖 agente | Agente open source que programa, alternativa abierta a Claude Code |
-| **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** 🆕 | 88.3k | ⌨️ CLI | Recorta la salida de los comandos antes de que la lea el agente: entre 60 y 90 % menos tokens |
-| **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** 🆕 | 155.2k | ⌨️ CLI | Convierte el repo en un grafo consultable para que el agente no relea cada archivo |
-| **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** 🆕 | 201.9k | 🧩 skill | Modo «senior perezoso»: el cambio mínimo que resuelve, sin sobreingeniería |
-| **[affaan-m/ECC](https://github.com/affaan-m/ECC)** 🆕 | 313.3k | 🗂️ colección | Configuración enorme para Claude Code (71 agentes, 314 skills, ~100 comandos): sirve como cantera para sacar piezas sueltas |
-| **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** 🆕 | 5k | ⌨️ CLI | Encuentra las funciones lentas de tu app (Python, Node, Ruby y más), el agente las pasa a Rust y no las prende hasta que 500 llamadas reales den igual |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** ⚠️ | 267.7k | 🤖 agente | Agente CLI de Nous Research, compatible con Orca |
+| **[cloudflare/agents](https://github.com/cloudflare/agents)** (`packages/codemode`) | 6.2k | 📚 librería | Code Mode: el modelo escribe un script que encadena tus herramientas y corre en sandbox, en vez de una llamada por herramienta |
+| **[aaif-goose/goose](https://github.com/aaif-goose/goose)** | 57.2k | 🤖 agente | Agente open source de código, extensible y con cualquier LLM |
+| **[midudev/better-claude](https://github.com/midudev/better-claude)** | 301 | 🧷 plugin | Plugins chicos para Claude Code: consumo, contexto, commits con Haiku, voz, snapshots y más |
+| **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** | 69.7k | ⌨️ CLI | Le arma una CLI a cualquier programa para que el agente lo maneje sin MCP; ya trae Blender, Godot, Shotcut, n8n, Obsidian y más |
+| **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** | 94.7k | 🤖 agente | Agente open source que programa, alternativa abierta a Claude Code |
+| **[rtk-ai/rtk](https://github.com/rtk-ai/rtk)** | 88.5k | ⌨️ CLI | Recorta la salida de los comandos antes de que la lea el agente: entre 60 y 90 % menos tokens |
+| **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** | 156.1k | ⌨️ CLI | Convierte el repo en un grafo consultable para que el agente no relea cada archivo |
+| **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | 203.3k | 🧩 skill | Modo «senior perezoso»: el cambio mínimo que resuelve, sin sobreingeniería |
+| **[affaan-m/ECC](https://github.com/affaan-m/ECC)** | 314.9k | 🗂️ colección | Configuración enorme para Claude Code (71 agentes, 314 skills, ~100 comandos): sirve como cantera para sacar piezas sueltas |
+| **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** 🆕 | 5.4k | ⌨️ CLI | Encuentra las funciones lentas de tu app (Python, Node, Ruby y más), el agente las pasa a Rust y no las prende hasta que 500 llamadas reales den igual |
 | **[ZeframLou/call-me](https://github.com/ZeframLou/call-me)** 🆕 | 2.7k | 🧷 plugin | Claude Code te llama al celular cuando termina o necesita una decisión, y tu respuesta hablada vuelve como texto |
-| **[anthropics/skills](https://github.com/anthropics/skills)** 🆕 | 202.6k | 🗂️ colección | Las skills oficiales de Anthropic: frontend-design, theme-factory, canvas-design, web-artifacts-builder, skill-creator, docx, pdf, pptx, xlsx y más |
+| **[anthropics/skills](https://github.com/anthropics/skills)** 🆕 | 203.5k | 🗂️ colección | Las skills oficiales de Anthropic: frontend-design, theme-factory, canvas-design, web-artifacts-builder, skill-creator, docx, pdf, pptx, xlsx y más |
 | **[ast-grep/ast-grep](https://github.com/ast-grep/ast-grep)** 🆕 | 16.8k | ⌨️ CLI | Busca y reemplaza código entendiendo su estructura (no solo texto); ideal para refactors grandes con el agente |
-| **[mksglu/context-mode](https://github.com/mksglu/context-mode)** 🆕 | 34.6k | 🧷 plugin | Saca las salidas grandes de las herramientas del contexto: las guarda aparte y el agente busca solo lo que necesita |
-| **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** 🆕 | 123.8k | 🧩 skill | Skill y proxy local para que el agente hable menos y lea menos: respuestas cortas y logs comprimidos (~33 % menos tokens de entrada) |
-| **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** 🆕 | 81.2k | 📚 librería | Comprime logs, JSON, archivos y resultados de búsqueda antes de que lleguen al modelo |
+| **[mksglu/context-mode](https://github.com/mksglu/context-mode)** 🆕 | 34.7k | 🧷 plugin | Saca las salidas grandes de las herramientas del contexto: las guarda aparte y el agente busca solo lo que necesita |
+| **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** 🆕 | 124.3k | 🧩 skill | Skill y proxy local para que el agente hable menos y lea menos: respuestas cortas y logs comprimidos (~33 % menos tokens de entrada) |
+| **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** 🆕 | 81.3k | 📚 librería | Comprime logs, JSON, archivos y resultados de búsqueda antes de que lleguen al modelo |
 | **[tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph)** 🆕 | 33k | 🔌 MCP | Grafo local del código para que el agente sepa qué archivos toca un cambio sin explorar todo |
 | **[elara-labs/code-context-engine](https://github.com/elara-labs/code-context-engine)** 🆕 | 471 | 🔌 MCP | Indexa el proyecto para que el agente busque la función exacta en vez de leer archivos enteros |
-| **[diegosouzapw/OmniGlyph](https://github.com/diegosouzapw/OmniGlyph)** ⚠️ 🆕 | 184 | 🛠️ otro | Proxy que convierte contexto pesado (docs, historial) en imágenes densas para pagar menos tokens; experimental |
-| **[morluto/rea](https://github.com/morluto/rea)** 🆕 | 484.1k | 🔌 MCP | Ingeniería inversa de apps con agentes (de lo que se ve hasta el binario), con Rizin, Frida y GDB, y la evidencia de cada conclusión |
-| **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** 🆕 | 28.3k | ⌨️ CLI | Escáner de seguridad de NVIDIA: revisa una skill antes de instalarla y detecta patrones maliciosos y vulnerabilidades |
-| **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** 🆕 | 29.4k | 🧷 plugin | 84 skills para buscar vulnerabilidades y hacer red team autorizado: 681 patrones de reportes públicos, Burp por MCP y carpeta por trabajo |
-| **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** 🆕 | 34.4k | 🗂️ colección | Catálogo y CLI para instalar agentes, comandos, skills, hooks y MCPs de Claude Code con un comando |
+| **[diegosouzapw/OmniGlyph](https://github.com/diegosouzapw/OmniGlyph)** ⚠️ 🆕 | 185 | 🛠️ otro | Proxy que convierte contexto pesado (docs, historial) en imágenes densas para pagar menos tokens; experimental |
+| **[morluto/rea](https://github.com/morluto/rea)** 🆕 | 486.7k | 🔌 MCP | Ingeniería inversa de apps con agentes (de lo que se ve hasta el binario), con Rizin, Frida y GDB, y la evidencia de cada conclusión |
+| **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** 🆕 | 28.5k | ⌨️ CLI | Escáner de seguridad de NVIDIA: revisa una skill antes de instalarla y detecta patrones maliciosos y vulnerabilidades |
+| **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** 🆕 | 32.4k | 🧷 plugin | 84 skills para buscar vulnerabilidades y hacer red team autorizado: 681 patrones de reportes públicos, Burp por MCP y carpeta por trabajo |
+| **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** 🆕 | 34.7k | 🗂️ colección | Catálogo y CLI para instalar agentes, comandos, skills, hooks y MCPs de Claude Code con un comando |
 | **[karanb192/awesome-claude-code-mods](https://github.com/karanb192/awesome-claude-code-mods)** 🆕 | 1.1k | 🗂️ colección | Catálogo de más de 9000 mods de Claude Code (medidores de uso y contexto, guardas, barras de estado) con lo que cada uno puede tocar |
-| **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** 🆕 | 237.4k | 🛠️ otro | Reglas en un CLAUDE.md para que Claude Code piense antes, haga lo mínimo y toque solo lo pedido |
-| **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** 🆕 | 9.2k | 🛠️ otro | Un Android viejo como panel táctil de la PC: atajos, estado del equipo y avisos y permisos de Claude Code |
-| **[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** ⚠️ 🆕 | 45.5k | 🧩 skill | Unas 90 skills de ingeniería inversa (Android, iOS, Windows, web, firmware) con procedimiento fijo y reporte; solo uso autorizado |
-| **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** 🆕 | 79.2k | 🔌 MCP | Grafo local del código (funciones, llamadas, imports) que Claude consulta en vez de abrir archivos |
+| **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** 🆕 | 238k | 🛠️ otro | Reglas en un CLAUDE.md para que Claude Code piense antes, haga lo mínimo y toque solo lo pedido |
+| **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** 🆕 | 10.4k | 🛠️ otro | Un Android viejo como panel táctil de la PC: atajos, estado del equipo y avisos y permisos de Claude Code |
+| **[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** ⚠️ 🆕 | 45.6k | 🧩 skill | Unas 90 skills de ingeniería inversa (Android, iOS, Windows, web, firmware) con procedimiento fijo y reporte; solo uso autorizado |
+| **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** 🆕 | 79.4k | 🔌 MCP | Grafo local del código (funciones, llamadas, imports) que Claude consulta en vez de abrir archivos |
 | **[openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc)** 🆕 | 35.6k | 🧷 plugin | Usar Codex desde Claude Code para revisar código o delegarle tareas |
-| **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⚠️ 🆕 | 11.8k | ⌨️ CLI | Reescribe una app de TypeScript, JavaScript o Python a Rust por partes, comparando cada pieza con la original |
-| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** 🆕 | 395.5k | 🤖 agente | Asistente de IA que corre en tu compu y al que le escribís desde WhatsApp, Telegram y otros chats para que haga tareas |
-| **[huggingface/transformers](https://github.com/huggingface/transformers)** 🆕 | 169.4k | 📚 librería | Librería de Python para usar miles de modelos de texto, imagen y audio en pocas líneas |
-| **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** 🆕 | 150.2k | 📚 librería | Framework para armar agentes que conectan un modelo con tus documentos y herramientas |
+| **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⚠️ 🆕 | 12.9k | ⌨️ CLI | Reescribe una app de TypeScript, JavaScript o Python a Rust por partes, comparando cada pieza con la original |
+| **[openclaw/openclaw](https://github.com/openclaw/openclaw)** 🆕 | 395.6k | 🤖 agente | Asistente de IA que corre en tu compu y al que le escribís desde WhatsApp, Telegram y otros chats para que haga tareas |
+| **[huggingface/transformers](https://github.com/huggingface/transformers)** 🆕 | 169.5k | 📚 librería | Librería de Python para usar miles de modelos de texto, imagen y audio en pocas líneas |
+| **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** 🆕 | 150.3k | 📚 librería | Framework para armar agentes que conectan un modelo con tus documentos y herramientas |
 | **[Gentleman-Programming/gentle-shell](https://github.com/Gentleman-Programming/gentle-shell)** ⚠️ 🆕 | 3.1k | ⌨️ CLI | Entorno de trabajo sobre el agente pi con agentes de código en paralelo; su autor lo mide contra Claude Code y Codex |
-| **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** 🆕 | 84.5k | 🛠️ otro | Panel único para Claude Code, Codex, Cursor y OpenCode, con worktree por tarea, PR con un botón y app de celular para aprobar a distancia |
-| **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** 🆕 | 86k | 🤖 agente | Superagente abierto para tareas largas de investigación, código y creación, con sandbox, memoria, skills y subagentes |
+| **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** 🆕 | 86.8k | 🛠️ otro | Panel único para Claude Code, Codex, Cursor y OpenCode, con worktree por tarea, PR con un botón y app de celular para aprobar a distancia |
+| **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** 🆕 | 86.1k | 🤖 agente | Superagente abierto para tareas largas de investigación, código y creación, con sandbox, memoria, skills y subagentes |
 | **[cline/cline](https://github.com/cline/cline)** 🆕 | 72k | 🤖 agente | Agente de código en VS Code o CLI que pide permiso en cada paso, con el modelo que elijas (en vez de Cursor) |
+| **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** 🆕 | 81.4k | 🧩 skill | Auditoría de seguridad en varias fases que solo reporta vulnerabilidades explotables y verificadas |
+| **[google-research/harness2](https://github.com/google-research/harness2)** 🆕 | 26.4k | 📚 librería | Prueba variantes del harness (prompt, memoria, herramientas, skills), se queda con la mejor y guarda lecciones |
+| **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** 🆕 | 1.9k | 🧷 plugin | Graba pantalla y voz y lo deja como contexto `.arec` para el agente; también mira videos de YouTube y Loom |
 
 <details>
 <summary>📖 <b>stablyai/orca</b> — ficha completa</summary>
@@ -1703,7 +1796,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Tus propias suscripciones de los agentes.
 
-⭐ 146.5k · 🛠️ otro · 📄 MIT · 🌐 [web](https://orca.dev) · 🐙 [GitHub](https://github.com/stablyai/orca)
+⭐ 150.7k · 🛠️ otro · 📄 MIT · 🌐 [web](https://orca.dev) · 🐙 [GitHub](https://github.com/stablyai/orca)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM), [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA), [@gitrepo.es](https://www.instagram.com/reel/DgVo42xu0XI/)
 
@@ -1717,7 +1810,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.
 
-⭐ 41.5k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://skills.sh) · 🐙 [GitHub](https://github.com/vercel-labs/skills)
+⭐ 41.8k · ⌨️ CLI · 📄 MIT · 🌐 [web](https://skills.sh) · 🐙 [GitHub](https://github.com/vercel-labs/skills)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM), [@oscarboix.ia](https://www.instagram.com/reel/DgF6775imXJ/), [@tiberiu.ai](https://www.instagram.com/reel/DgMhuT3I8kH/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
@@ -1731,7 +1824,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Mac o Linux.
 
-⭐ 64.6k · 🛠️ otro · 📄 MIT · 🌐 [web](https://ghostty.org) · 🐙 [GitHub](https://github.com/ghostty-org/ghostty)
+⭐ 64.7k · 🛠️ otro · 📄 MIT · 🌐 [web](https://ghostty.org) · 🐙 [GitHub](https://github.com/ghostty-org/ghostty)
 
 🎥 Visto en: [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA)
 
@@ -1745,7 +1838,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 53.6k · 🛠️ otro · 📄 Apache-2.0 · 🌐 [web](https://herdr.dev) · 🐙 [GitHub](https://github.com/herdrdev/herdr)
+⭐ 53.9k · 🛠️ otro · 📄 Apache-2.0 · 🌐 [web](https://herdr.dev) · 🐙 [GitHub](https://github.com/herdrdev/herdr)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM)
 
@@ -1759,7 +1852,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 118.3k · 🛠️ otro · 📄 MIT · 🌐 [web](https://paperclip.ing) · 🐙 [GitHub](https://github.com/paperclipai/paperclip)
+⭐ 118.8k · 🛠️ otro · 📄 MIT · 🌐 [web](https://paperclip.ing) · 🐙 [GitHub](https://github.com/paperclipai/paperclip)
 
 🎥 Visto en: [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM)
 
@@ -1787,7 +1880,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 267.2k · 🤖 agente · 📄 MIT · 🌐 [web](https://hermes-agent.nousresearch.com) · 🐙 [GitHub](https://github.com/NousResearch/hermes-agent)
+⭐ 267.7k · 🤖 agente · 📄 MIT · 🌐 [web](https://hermes-agent.nousresearch.com) · 🐙 [GitHub](https://github.com/NousResearch/hermes-agent)
 
 🎥 Visto en: [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA), [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/)
 
@@ -1829,7 +1922,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code con plugins.
 
-⭐ 297 · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/midudev/better-claude)
+⭐ 301 · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/midudev/better-claude)
 
 🎥 Visto en: [@midu.dev](https://www.instagram.com/reel/DeroLlfiFNh/)
 
@@ -1843,7 +1936,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python; la app que quieras controlar.
 
-⭐ 68.5k · ⌨️ CLI · 📄 Apache-2.0 · 🌐 [web](https://hkuds.github.io/CLI-Anything/) · 🐙 [GitHub](https://github.com/HKUDS/CLI-Anything)
+⭐ 69.7k · ⌨️ CLI · 📄 Apache-2.0 · 🌐 [web](https://hkuds.github.io/CLI-Anything/) · 🐙 [GitHub](https://github.com/HKUDS/CLI-Anything)
 
 🎥 Visto en: [@santiremedio](https://www.instagram.com/reel/DgEDxdcTYRG/), [@santiremedio](https://www.instagram.com/reel/DgOcY_ghiAJ/), [@marketingaagency](https://www.instagram.com/reel/DgQisbbha9Z/)
 
@@ -1857,7 +1950,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Docker o la CLI; una API key de modelo.
 
-⭐ 94.6k · 🤖 agente · 📄 MIT · 🐙 [GitHub](https://github.com/OpenHands/OpenHands)
+⭐ 94.7k · 🤖 agente · 📄 MIT · 🐙 [GitHub](https://github.com/OpenHands/OpenHands)
 
 🎥 Visto en: [@rogelioserrano.ai](https://www.instagram.com/reel/DgG3SRwBSyr/)
 
@@ -1871,7 +1964,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno; se engancha a Claude Code con un hook.
 
-⭐ 88.3k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/rtk-ai/rtk)
+⭐ 88.5k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/rtk-ai/rtk)
 
 🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [@stj.taneja](https://www.instagram.com/reel/DgG34V_uEGZ/), [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -1885,7 +1978,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README.
 
-⭐ 155.2k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Graphify-Labs/graphify)
+⭐ 156.1k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/Graphify-Labs/graphify)
 
 🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -1899,9 +1992,9 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills.
 
-⭐ 201.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/DietrichGebert/ponytail)
+⭐ 203.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/DietrichGebert/ponytail)
 
-🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
+🎥 Visto en: [@maxjohnscn](https://www.instagram.com/reel/DgF95XQtfjU/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/), [@antonspain_ia](https://www.instagram.com/reel/DgZyJxLTl4r/)
 
 </details>
 <details>
@@ -1913,7 +2006,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code u otro agente compatible.
 
-⭐ 313.3k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/affaan-m/ECC)
+⭐ 314.9k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/affaan-m/ECC)
 
 🎥 Visto en: [@sergivalencia.ai](https://www.instagram.com/reel/DgH1xMDt6hN/), [@xabatz](https://www.instagram.com/reel/DgP5uLhoI6s/), [@antonspain_ia](https://www.instagram.com/reel/DgPkdwKhKKx/)
 
@@ -1927,7 +2020,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node, Rust instalado y un agente (Claude Code, Codex…). Solo funciones simples con datos planos.
 
-⭐ 5k · ⌨️ CLI · 📄 MIT · 🐙 [GitHub](https://github.com/EL4CTEO/fast-anything)
+⭐ 5.4k · ⌨️ CLI · 📄 MIT · 🐙 [GitHub](https://github.com/EL4CTEO/fast-anything)
 
 🎥 Visto en: [@tinrovicai](https://www.instagram.com/reel/DgJTh-BhSeT/), [@git.loco](https://www.instagram.com/reel/DgRuT3yvUUJ/)
 
@@ -1955,7 +2048,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (`/plugin marketplace add anthropics/skills`) o la app con plan pago (subir la carpeta en .zip).
 
-⭐ 202.6k · 🗂️ colección · 📄 cada skill trae la suya · 🐙 [GitHub](https://github.com/anthropics/skills)
+⭐ 203.5k · 🗂️ colección · 📄 cada skill trae la suya · 🐙 [GitHub](https://github.com/anthropics/skills)
 
 🎥 Visto en: [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/), [@paidbyfacu](https://www.instagram.com/reel/DgVVbwWhzha/)
 
@@ -1983,7 +2076,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node (`npm i -g context-mode`).
 
-⭐ 34.6k · 🧷 plugin · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/mksglu/context-mode)
+⭐ 34.7k · 🧷 plugin · 📄 sin reconocer en GitHub (revisar) · 🐙 [GitHub](https://github.com/mksglu/context-mode)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -1997,7 +2090,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node (`npx skills add JuliusBrussee/caveman -g`).
 
-⭐ 123.8k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/JuliusBrussee/caveman)
+⭐ 124.3k · 🧩 skill · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/JuliusBrussee/caveman)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -2011,7 +2104,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python (`pip install headroom-ai`).
 
-⭐ 81.2k · 📚 librería · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/headroomlabs-ai/headroom)
+⭐ 81.3k · 📚 librería · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/headroomlabs-ai/headroom)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -2053,7 +2146,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node (`npx omniglyph`).
 
-⭐ 184 · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/diegosouzapw/OmniGlyph)
+⭐ 185 · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/diegosouzapw/OmniGlyph)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -2067,7 +2160,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node (`npx rea-agents setup`). Solo en apps propias o con permiso.
 
-⭐ 484.1k · 🔌 MCP · 📄 MIT · 🐙 [GitHub](https://github.com/morluto/rea)
+⭐ 486.7k · 🔌 MCP · 📄 MIT · 🐙 [GitHub](https://github.com/morluto/rea)
 
 🎥 Visto en: [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/), [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/), [@tobi.tecnologia](https://www.instagram.com/reel/DgMCH5HsBUO/)
 
@@ -2081,7 +2174,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python 3.13 con uv.
 
-⭐ 28.3k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/NVIDIA/SkillSpector)
+⭐ 28.5k · ⌨️ CLI · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/NVIDIA/SkillSpector)
 
 🎥 Visto en: [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
@@ -2095,7 +2188,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (`/plugin marketplace add elementalsouls/Claude-BugHunter`); HackerOne opcional.
 
-⭐ 29.4k · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/elementalsouls/Claude-BugHunter)
+⭐ 32.4k · 🧷 plugin · 📄 MIT · 🐙 [GitHub](https://github.com/elementalsouls/Claude-BugHunter)
 
 🎥 Visto en: [Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/)
 
@@ -2109,7 +2202,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js y Claude Code.
 
-⭐ 34.4k · 🗂️ colección · 📄 MIT. · 🌐 [web](https://www.aitmpl.com) · 🐙 [GitHub](https://github.com/davila7/claude-code-templates)
+⭐ 34.7k · 🗂️ colección · 📄 MIT. · 🌐 [web](https://www.aitmpl.com) · 🐙 [GitHub](https://github.com/davila7/claude-code-templates)
 
 🎥 Visto en: [@danielsan_avila](https://www.instagram.com/reel/Df5jHKPqhQ8/)
 
@@ -2137,7 +2230,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code.
 
-⭐ 237.4k · 🛠️ otro · 📄 no declarada. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
+⭐ 238k · 🛠️ otro · 📄 no declarada. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/multica-ai/andrej-karpathy-skills)
 
 🎥 Visto en: [@francisco__miranda](https://www.instagram.com/reel/DgLO-e7BPX5/)
 
@@ -2151,7 +2244,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, macOS o Linux y un Android 5 o superior.
 
-⭐ 9.2k · 🛠️ otro · 📄 MIT. · 🌐 [web](https://ersinkoc.github.io/phonebox/) · 🐙 [GitHub](https://github.com/ersinkoc/phonebox)
+⭐ 10.4k · 🛠️ otro · 📄 MIT. · 🌐 [web](https://ersinkoc.github.io/phonebox/) · 🐙 [GitHub](https://github.com/ersinkoc/phonebox)
 
 🎥 Visto en: [@andres.rodev](https://www.instagram.com/reel/DgMvxjBBzp1/), [@acr_ccc](https://www.instagram.com/reel/DgWLPQKEayA/)
 
@@ -2165,7 +2258,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code y las herramientas de cada método.
 
-⭐ 45.5k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/zhaoxuya520/reverse-skill)
+⭐ 45.6k · 🧩 skill · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/zhaoxuya520/reverse-skill)
 
 🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/DgOSnETAD2e/)
 
@@ -2179,7 +2272,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js y un agente compatible.
 
-⭐ 79.2k · 🔌 MCP · 📄 MIT. · 🌐 [web](https://colbymchenry.github.io/codegraph/) · 🐙 [GitHub](https://github.com/colbymchenry/codegraph)
+⭐ 79.4k · 🔌 MCP · 📄 MIT. · 🌐 [web](https://colbymchenry.github.io/codegraph/) · 🐙 [GitHub](https://github.com/colbymchenry/codegraph)
 
 🎥 Visto en: [@cookin.code](https://www.instagram.com/reel/DgOY-7gCRHp/)
 
@@ -2207,9 +2300,9 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Rust o Node.js y un agente como Claude Code.
 
-⭐ 11.8k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://rustanything.ai) · 🐙 [GitHub](https://github.com/erkamyaman/rust-anything)
+⭐ 12.9k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://rustanything.ai) · 🐙 [GitHub](https://github.com/erkamyaman/rust-anything)
 
-🎥 Visto en: [@marketingaagency](https://www.instagram.com/reel/DgOeemthjk7/)
+🎥 Visto en: [@marketingaagency](https://www.instagram.com/reel/DgOeemthjk7/), [@charlieautomates](https://www.instagram.com/reel/Dgars0fgaa9/)
 
 </details>
 <details>
@@ -2221,7 +2314,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Node.js y una clave de algún modelo.
 
-⭐ 395.5k · 🤖 agente · 📄 MIT. · 🌐 [web](https://openclaw.ai) · 🐙 [GitHub](https://github.com/openclaw/openclaw)
+⭐ 395.6k · 🤖 agente · 📄 MIT. · 🌐 [web](https://openclaw.ai) · 🐙 [GitHub](https://github.com/openclaw/openclaw)
 
 🎥 Visto en: [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/)
 
@@ -2235,7 +2328,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python.
 
-⭐ 169.4k · 📚 librería · 📄 Apache-2.0. · 🌐 [web](https://huggingface.co/docs/transformers) · 🐙 [GitHub](https://github.com/huggingface/transformers)
+⭐ 169.5k · 📚 librería · 📄 Apache-2.0. · 🌐 [web](https://huggingface.co/docs/transformers) · 🐙 [GitHub](https://github.com/huggingface/transformers)
 
 🎥 Visto en: [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/)
 
@@ -2249,7 +2342,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Python o JavaScript.
 
-⭐ 150.2k · 📚 librería · 📄 MIT. · 🌐 [web](https://www.langchain.com) · 🐙 [GitHub](https://github.com/langchain-ai/langchain)
+⭐ 150.3k · 📚 librería · 📄 MIT. · 🌐 [web](https://www.langchain.com) · 🐙 [GitHub](https://github.com/langchain-ai/langchain)
 
 🎥 Visto en: [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/)
 
@@ -2277,7 +2370,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** macOS, Windows o Linux, y al menos un agente instalado con sesión iniciada (por ejemplo `claude auth login`). Usa tus suscripciones; no revende tokens.
 
-⭐ 84.5k · 🛠️ otro · 📄 MIT · 🌐 [web](https://t3.codes) · 🐙 [GitHub](https://github.com/pingdotgg/t3code)
+⭐ 86.8k · 🛠️ otro · 📄 MIT · 🌐 [web](https://t3.codes) · 🐙 [GitHub](https://github.com/pingdotgg/t3code)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/DgVUP9niqVp/)
 
@@ -2291,7 +2384,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Docker (recomendado), o Node.js 22+, pnpm, uv y nginx para correrlo local; claves de los modelos que uses.
 
-⭐ 86k · 🤖 agente · 📄 MIT · 🌐 [web](https://deerflow.tech) · 🐙 [GitHub](https://github.com/bytedance/deer-flow)
+⭐ 86.1k · 🤖 agente · 📄 MIT · 🌐 [web](https://deerflow.tech) · 🐙 [GitHub](https://github.com/bytedance/deer-flow)
 
 🎥 Visto en: [@modelboxsi](https://www.instagram.com/reel/DgV1jUWB_OQ/)
 
@@ -2308,6 +2401,48 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 ⭐ 72k · 🤖 agente · 📄 Apache-2.0 · 🌐 [web](https://cline.bot) · 🐙 [GitHub](https://github.com/cline/cline)
 
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
+
+</details>
+<details>
+<summary>📖 <b>cloudflare/security-audit-skill</b> — ficha completa</summary>
+
+**Qué hace:** Skill de Cloudflare que convierte al agente en auditor de seguridad: corre una auditoría en varias fases con perspectivas de atacante y solo reporta vulnerabilidades explotables, verificadas y en un JSON legible por máquina.
+
+**Cómo se instala:** `npx skills add https://github.com/cloudflare/security-audit-skill`
+
+**Requisitos:** Un agente compatible con skills (Claude Code, Codex, etc.).
+
+⭐ 81.4k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/cloudflare/security-audit-skill)
+
+🎥 Visto en: [@guillemv.ia](https://www.instagram.com/reel/DgXj1XQggH_/)
+
+</details>
+<details>
+<summary>📖 <b>google-research/harness2</b> — ficha completa</summary>
+
+**Qué hace:** Framework de Google Research para mejorar el harness de un agente de forma recursiva: prueba variantes de prompt, memoria, herramientas y skills sobre la tarea, se queda con la que mejor funciona y guarda lecciones para las siguientes.
+
+**Cómo se instala:** `uv pip install -e '.[render]'` (Linux, Python 3.12)
+
+**Requisitos:** Linux, Python 3.12 y uv; ejecutores para OpenCode y Codex.
+
+⭐ 26.4k · 📚 librería · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/google-research/harness2)
+
+🎥 Visto en: [@al.ghaili.ai](https://www.instagram.com/reel/Dga0hdczug8/), [@adriaestevez.ai](https://www.instagram.com/reel/DgaktuKh5MD/)
+
+</details>
+<details>
+<summary>📖 <b>clipy-recorder/clipy</b> — ficha completa</summary>
+
+**Qué hace:** Grabador de pantalla pensado para agentes: graba pantalla, cámara y voz, transcribe en tu máquina, detecta momentos clave con capturas y lo guarda como un archivo `.arec` en texto plano. También puede mirar videos de YouTube y Loom y responder con marcas de tiempo.
+
+**Cómo se instala:** `npm i -g @clipy/cli` o `/plugin marketplace add clipy-recorder/clipy`
+
+**Requisitos:** Node (CLI), app de escritorio o extensión de Chrome.
+
+⭐ 1.9k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://clipy.online) · 🐙 [GitHub](https://github.com/clipy-recorder/clipy)
+
+🎥 Visto en: [@reporadar.ig](https://www.instagram.com/reel/Dgbke6QMmWK/)
 
 </details>
 
@@ -2353,13 +2488,13 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | 24.1k | 🧷 plugin | Un agente con contexto planifica y revisores sin contexto le buscan los huecos antes de construir |
-| **[aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council)** 🆕 | 3.3k | 🧩 skill | Consejo de 5 asesores con revisión cruzada y veredicto, para no decidir con un Claude que te da la razón |
-| **[tenfoldmarc/llm-council-skill](https://github.com/tenfoldmarc/llm-council-skill)** 🆕 | 1.1k | 🧩 skill | El mismo consejo adaptado a subagentes de Claude Code |
-| **[obra/superpowers](https://github.com/obra/superpowers)** 🆕 | 330.3k | 🧷 plugin | Metodología de desarrollo con skills: planes, TDD, debugging, worktrees y subagentes con revisor por tarea y registro en disco |
-| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** 🆕 | 77.9k | 🧩 skill | Investiga qué se dijo de un tema en los últimos 30 días en Reddit, X, YouTube, HN y Polymarket |
-| **[tt-a1i/archify](https://github.com/tt-a1i/archify)** 🆕 | 101.6k | 🧩 skill | Convierte un código o una idea en un diagrama interactivo (arquitectura, flujos, recorrido de un PR) |
-| **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** 🆕 | 545.2k | 🗂️ colección | Índice de listas «awesome» por tema para encontrar herramientas y recursos |
+| **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | 24.5k | 🧷 plugin | Un agente con contexto planifica y revisores sin contexto le buscan los huecos antes de construir |
+| **[aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council)** | 3.4k | 🧩 skill | Consejo de 5 asesores con revisión cruzada y veredicto, para no decidir con un Claude que te da la razón |
+| **[tenfoldmarc/llm-council-skill](https://github.com/tenfoldmarc/llm-council-skill)** | 1.1k | 🧩 skill | El mismo consejo adaptado a subagentes de Claude Code |
+| **[obra/superpowers](https://github.com/obra/superpowers)** | 331k | 🧷 plugin | Metodología de desarrollo con skills: planes, TDD, debugging, worktrees y subagentes con revisor por tarea y registro en disco |
+| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** 🆕 | 79.3k | 🧩 skill | Investiga qué se dijo de un tema en los últimos 30 días en Reddit, X, YouTube, HN y Polymarket |
+| **[tt-a1i/archify](https://github.com/tt-a1i/archify)** 🆕 | 102.3k | 🧩 skill | Convierte un código o una idea en un diagrama interactivo (arquitectura, flujos, recorrido de un PR) |
+| **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** 🆕 | 546.3k | 🗂️ colección | Índice de listas «awesome» por tema para encontrar herramientas y recursos |
 
 <details>
 <summary>📖 <b>google/elephant-goldfish-model</b> — ficha completa</summary>
@@ -2370,9 +2505,9 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code con soporte de plugins. Reiniciar la sesión después de instalar.
 
-⭐ 24.1k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://egm.dev) · 🐙 [GitHub](https://github.com/google/elephant-goldfish-model)
+⭐ 24.5k · 🧷 plugin · 📄 Apache-2.0 · 🌐 [web](https://egm.dev) · 🐙 [GitHub](https://github.com/google/elephant-goldfish-model)
 
-🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Dfzrv8tDyCQ/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
+🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Dfzrv8tDyCQ/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/), [@antonspain_ia](https://www.instagram.com/reel/DgZyJxLTl4r/)
 
 </details>
 <details>
@@ -2384,7 +2519,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude (app o Claude Code). Se activa con frases como «consultá al consejo».
 
-⭐ 3.3k · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/aiwithremy/claude-skills-llm-council)
+⭐ 3.4k · 🧩 skill · 📄 sin declarar · 🐙 [GitHub](https://github.com/aiwithremy/claude-skills-llm-council)
 
 🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Df41R_HpUxD/)
 
@@ -2412,7 +2547,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code u otro agente con skills.
 
-⭐ 330.3k · 🧷 plugin · 📄 MIT · 🌐 [web](https://claude.com/plugins/superpowers) · 🐙 [GitHub](https://github.com/obra/superpowers)
+⭐ 331k · 🧷 plugin · 📄 MIT · 🌐 [web](https://claude.com/plugins/superpowers) · 🐙 [GitHub](https://github.com/obra/superpowers)
 
 🎥 Visto en: [@orbit.builders](https://www.instagram.com/reel/DgG4rwDDUfe/), [@_mati.alvez](https://www.instagram.com/reel/DgJShIVEjAJ/), [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/), [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/)
 
@@ -2426,7 +2561,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code (`/plugin marketplace add mvanhorn/last30days-skill`).
 
-⭐ 77.9k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/mvanhorn/last30days-skill)
+⭐ 79.3k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/mvanhorn/last30days-skill)
 
 🎥 Visto en: [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/)
 
@@ -2440,7 +2575,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code, Codex, Cursor, OpenCode o Copilot.
 
-⭐ 101.6k · 🧩 skill · 📄 Apache-2.0. · 🌐 [web](https://archify.si) · 🐙 [GitHub](https://github.com/tt-a1i/archify)
+⭐ 102.3k · 🧩 skill · 📄 Apache-2.0. · 🌐 [web](https://archify.si) · 🐙 [GitHub](https://github.com/tt-a1i/archify)
 
 🎥 Visto en: [@nycolabs](https://www.instagram.com/reel/DgJG294Fdcl/), [@gitrepo.es](https://www.instagram.com/reel/DgSvkXAM-IF/)
 
@@ -2454,7 +2589,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno.
 
-⭐ 545.2k · 🗂️ colección · 📄 CC0-1.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/sindresorhus/awesome)
+⭐ 546.3k · 🗂️ colección · 📄 CC0-1.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/sindresorhus/awesome)
 
 🎥 Visto en: [@lucasns.ia](https://www.instagram.com/reel/DgLOP9IReeY/)
 
@@ -2488,28 +2623,29 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** 🆕 | 37k | 🛠️ otro | Imágenes y video con más de 600 modelos (en vez de Higgsfield) |
-| **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** 🆕 | 120.6k | 🛠️ otro | Voces, clonación y doblaje 100 % local (en vez de ElevenLabs) |
-| **[every-app/open-seo](https://github.com/every-app/open-seo)** 🆕 | 29.3k | 🛠️ otro | Rankings, backlinks y auditorías SEO (en vez de Semrush o Ahrefs) |
-| **[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** 🆕 | 79.8k | 🛠️ otro | Notas, docs y wikis con IA local (en vez de Notion) |
-| **[OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)** 🆕 | 12.4k | 🛠️ otro | Dictado por voz a cualquier app, sin internet (en vez de Wispr Flow) |
-| **[opf/openproject](https://github.com/opf/openproject)** 🆕 | 17.9k | 🛠️ otro | Gestión de proyectos en tu servidor (en vez de Asana o Jira) |
-| **[calcom/cal.diy](https://github.com/calcom/cal.diy)** 🆕 | 50.5k | 🛠️ otro | Agenda de reuniones con Google y Outlook (en vez de Calendly) |
-| **[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)** 🆕 | 40.8k | 🛠️ otro | Mensajes de clientes en una sola bandeja (en vez de Intercom) |
-| **[CapSoftware/Cap](https://github.com/CapSoftware/Cap)** 🆕 | 25.8k | 🛠️ otro | Grabar la pantalla y compartirla con un link (en vez de Loom) |
-| **[WordPress/openverse](https://github.com/WordPress/openverse)** 🆕 | 890 | 🛠️ otro | Buscador de sonidos, música e imágenes con licencia libre (en vez de bancos pagos) |
-| **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** ⚠️ 🆕 | 60.5k | 🛠️ otro | Servidor local compatible con la API de Anthropic que reparte entre modelos gratis (Gemini, Grok, Kimi, Qwen…): Claude Code sin suscripción, pero sin modelos de Claude |
-| **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** ⚠️ 🆕 | 74.6k | 🛠️ otro | Puente para usar Claude Code, Codex u OpenCode con modelos gratis de 61 proveedores, con cambio automático si uno se cae (no son modelos de Claude) |
-| **[ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway)** 🆕 | 302 | 🛠️ otro | Pasarela única para 30+ proveedores de IA: manda cada pedido al más barato y cachea respuestas repetidas (para apps con API) |
-| **[storytold/wordcraft](https://github.com/storytold/wordcraft)** 🆕 | 18.8k | 🛠️ otro | Procesador de textos libre que abre y guarda .docx, con control de cambios, citas y PDF; reemplaza a Word |
-| **[libracoder/kiri](https://github.com/libracoder/kiri)** ⚠️ 🆕 | 14.5k | ⌨️ CLI | Reemplazo liviano de Docker Desktop en Rust, con los mismos comandos, túnel público y HTTPS local |
-| **[RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart)** 🆕 | 10.6k | 🛠️ otro | Apps de Android en Windows como programas comunes: doble clic al APK, ventana e ícono propios |
-| **[ollama/ollama](https://github.com/ollama/ollama)** 🆕 | 188.6k | ⌨️ CLI | Correr modelos abiertos (Gemma, DeepSeek, Qwen…) en tu compu con un comando, sin suscripción |
-| **[wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)** ⚠️ 🆕 | 7.3k | 🛠️ otro | Estudio web de imagen y video con 38 modelos en una barra de prompt (en vez de Higgsfield); la generación se paga con tu key |
+| **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** | 37.4k | 🛠️ otro | Imágenes y video con más de 600 modelos (en vez de Higgsfield) |
+| **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** | 121.6k | 🛠️ otro | Voces, clonación y doblaje 100 % local (en vez de ElevenLabs) |
+| **[every-app/open-seo](https://github.com/every-app/open-seo)** | 29.5k | 🛠️ otro | Rankings, backlinks y auditorías SEO (en vez de Semrush o Ahrefs) |
+| **[AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** | 79.9k | 🛠️ otro | Notas, docs y wikis con IA local (en vez de Notion) |
+| **[OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr)** | 12.5k | 🛠️ otro | Dictado por voz a cualquier app, sin internet (en vez de Wispr Flow) |
+| **[opf/openproject](https://github.com/opf/openproject)** | 17.9k | 🛠️ otro | Gestión de proyectos en tu servidor (en vez de Asana o Jira) |
+| **[calcom/cal.diy](https://github.com/calcom/cal.diy)** | 50.5k | 🛠️ otro | Agenda de reuniones con Google y Outlook (en vez de Calendly) |
+| **[chatwoot/chatwoot](https://github.com/chatwoot/chatwoot)** | 40.9k | 🛠️ otro | Mensajes de clientes en una sola bandeja (en vez de Intercom) |
+| **[CapSoftware/Cap](https://github.com/CapSoftware/Cap)** | 25.9k | 🛠️ otro | Grabar la pantalla y compartirla con un link (en vez de Loom) |
+| **[WordPress/openverse](https://github.com/WordPress/openverse)** | 919 | 🛠️ otro | Buscador de sonidos, música e imágenes con licencia libre (en vez de bancos pagos) |
+| **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** ⚠️ | 61.3k | 🛠️ otro | Servidor local compatible con la API de Anthropic que reparte entre modelos gratis (Gemini, Grok, Kimi, Qwen…): Claude Code sin suscripción, pero sin modelos de Claude |
+| **[Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)** ⚠️ | 75.8k | 🛠️ otro | Puente para usar Claude Code, Codex u OpenCode con modelos gratis de 61 proveedores, con cambio automático si uno se cae (no son modelos de Claude) |
+| **[ferro-labs/ai-gateway](https://github.com/ferro-labs/ai-gateway)** 🆕 | 305 | 🛠️ otro | Pasarela única para 30+ proveedores de IA: manda cada pedido al más barato y cachea respuestas repetidas (para apps con API) |
+| **[storytold/wordcraft](https://github.com/storytold/wordcraft)** 🆕 | 18.9k | 🛠️ otro | Procesador de textos libre que abre y guarda .docx, con control de cambios, citas y PDF; reemplaza a Word |
+| **[libracoder/kiri](https://github.com/libracoder/kiri)** ⚠️ 🆕 | 15.3k | ⌨️ CLI | Reemplazo liviano de Docker Desktop en Rust, con los mismos comandos, túnel público y HTTPS local |
+| **[RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart)** 🆕 | 11k | 🛠️ otro | Apps de Android en Windows como programas comunes: doble clic al APK, ventana e ícono propios |
+| **[ollama/ollama](https://github.com/ollama/ollama)** 🆕 | 188.8k | ⌨️ CLI | Correr modelos abiertos (Gemma, DeepSeek, Qwen…) en tu compu con un comando, sin suscripción |
+| **[wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield)** ⚠️ 🆕 | 7.5k | 🛠️ otro | Estudio web de imagen y video con 38 modelos en una barra de prompt (en vez de Higgsfield); la generación se paga con tu key |
 | **[ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane)** 🆕 | 38.4k | 🛠️ otro | Buscador con IA que responde citando fuentes, antes Perplexica (en vez de Perplexity Pro) |
-| **[twentyhq/twenty](https://github.com/twentyhq/twenty)** 🆕 | 61.7k | 🛠️ otro | CRM abierto y autoalojado (en vez de HubSpot o Salesforce) |
+| **[twentyhq/twenty](https://github.com/twentyhq/twenty)** 🆕 | 61.8k | 🛠️ otro | CRM abierto y autoalojado (en vez de HubSpot o Salesforce) |
 | **[knadh/listmonk](https://github.com/knadh/listmonk)** 🆕 | 24.5k | 🛠️ otro | Newsletters y listas de correo autoalojadas (en vez de Mailchimp) |
 | **[documenso/documenso](https://github.com/documenso/documenso)** 🆕 | 16k | 🛠️ otro | Firma de documentos abierta (en vez de DocuSign) |
+| **[toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)** 🆕 | 81.5k | 🛠️ otro | Alternativa abierta a Notion + Miro: documentos, pizarra infinita y tablas, local-first y con colaboración |
 
 <details>
 <summary>📖 <b>Anil-matcha/Open-Generative-AI</b> — ficha completa</summary>
@@ -2520,7 +2656,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** API key de los proveedores que uses.
 
-⭐ 37k · 🛠️ otro · 📄 MIT · 🌐 [web](https://muapi.ai/open-generative-ai) · 🐙 [GitHub](https://github.com/Anil-matcha/Open-Generative-AI)
+⭐ 37.4k · 🛠️ otro · 📄 MIT · 🌐 [web](https://muapi.ai/open-generative-ai) · 🐙 [GitHub](https://github.com/Anil-matcha/Open-Generative-AI)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/)
 
@@ -2534,7 +2670,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README (modelos locales).
 
-⭐ 120.6k · 🛠️ otro · 📄 AGPL-3.0 · 🐙 [GitHub](https://github.com/debpalash/VoiceStudio)
+⭐ 121.6k · 🛠️ otro · 📄 AGPL-3.0 · 🐙 [GitHub](https://github.com/debpalash/VoiceStudio)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@javiniguezoficial](https://www.instagram.com/reel/DdBmsT-KOyp/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/)
 
@@ -2548,7 +2684,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Clave de DataForSEO para los datos.
 
-⭐ 29.3k · 🛠️ otro · 📄 MIT · 🌐 [web](https://openseo.so) · 🐙 [GitHub](https://github.com/every-app/open-seo)
+⭐ 29.5k · 🛠️ otro · 📄 MIT · 🌐 [web](https://openseo.so) · 🐙 [GitHub](https://github.com/every-app/open-seo)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/)
 
@@ -2562,7 +2698,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Escritorio o móvil.
 
-⭐ 79.8k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://appflowy.com) · 🐙 [GitHub](https://github.com/AppFlowy-IO/AppFlowy)
+⭐ 79.9k · 🛠️ otro · 📄 AGPL-3.0 · 🌐 [web](https://appflowy.com) · 🐙 [GitHub](https://github.com/AppFlowy-IO/AppFlowy)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/)
 
@@ -2576,7 +2712,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Escritorio (Mac, Windows o Linux).
 
-⭐ 12.4k · 🛠️ otro · 📄 MIT · 🌐 [web](https://openwhispr.com) · 🐙 [GitHub](https://github.com/OpenWhispr/openwhispr)
+⭐ 12.5k · 🛠️ otro · 📄 MIT · 🌐 [web](https://openwhispr.com) · 🐙 [GitHub](https://github.com/OpenWhispr/openwhispr)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/)
 
@@ -2618,7 +2754,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Servidor propio o Docker.
 
-⭐ 40.8k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://www.chatwoot.com) · 🐙 [GitHub](https://github.com/chatwoot/chatwoot)
+⭐ 40.9k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://www.chatwoot.com) · 🐙 [GitHub](https://github.com/chatwoot/chatwoot)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -2632,7 +2768,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Escritorio (Mac o Windows).
 
-⭐ 25.8k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://cap.so) · 🐙 [GitHub](https://github.com/CapSoftware/Cap)
+⭐ 25.9k · 🛠️ otro · 📄 propia (open source, revisar) · 🌐 [web](https://cap.so) · 🐙 [GitHub](https://github.com/CapSoftware/Cap)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DgESYOCNWwV/), [@santiremedio](https://www.instagram.com/reel/Df8RKL_zqcw/), [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/), [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -2646,7 +2782,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ninguno; se usa desde la web.
 
-⭐ 890 · 🛠️ otro · 📄 MIT · 🌐 [web](https://openverse.org) · 🐙 [GitHub](https://github.com/WordPress/openverse)
+⭐ 919 · 🛠️ otro · 📄 MIT · 🌐 [web](https://openverse.org) · 🐙 [GitHub](https://github.com/WordPress/openverse)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/), [@theneuraldrop](https://www.instagram.com/reel/DgFjAdakgOL/)
 
@@ -2660,7 +2796,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** ver README; cuentas gratis en los proveedores.
 
-⭐ 60.5k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/tashfeenahmed/freellmapi)
+⭐ 61.3k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/tashfeenahmed/freellmapi)
 
 🎥 Visto en: [@pietrodrame.ai](https://www.instagram.com/reel/DgHzQqZs1wR/)
 
@@ -2674,7 +2810,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, Mac o Linux; una key gratis de algún proveedor.
 
-⭐ 74.6k · 🛠️ otro · 🐙 [GitHub](https://github.com/Alishahryar1/free-claude-code)
+⭐ 75.8k · 🛠️ otro · 🐙 [GitHub](https://github.com/Alishahryar1/free-claude-code)
 
 🎥 Visto en: [@_mati.alvez](https://www.instagram.com/reel/DfXQZ2XxJDF/)
 
@@ -2688,7 +2824,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Docker.
 
-⭐ 302 · 🛠️ otro · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/ferro-labs/ai-gateway)
+⭐ 305 · 🛠️ otro · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/ferro-labs/ai-gateway)
 
 🎥 Visto en: [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/)
 
@@ -2702,7 +2838,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, macOS, Linux, BSD o navegador (WebAssembly).
 
-⭐ 18.8k · 🛠️ otro · 📄 MIT o Apache-2.0. · 🌐 [web](https://getartcraft.com/apps/wordcraft) · 🐙 [GitHub](https://github.com/storytold/wordcraft)
+⭐ 18.9k · 🛠️ otro · 📄 MIT o Apache-2.0. · 🌐 [web](https://getartcraft.com/apps/wordcraft) · 🐙 [GitHub](https://github.com/storytold/wordcraft)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/Df7kYBJCH9U/)
 
@@ -2716,7 +2852,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, macOS o Linux.
 
-⭐ 14.5k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://runkiri.com) · 🐙 [GitHub](https://github.com/libracoder/kiri)
+⭐ 15.3k · ⌨️ CLI · 📄 Apache-2.0. · 🌐 [web](https://runkiri.com) · 🐙 [GitHub](https://github.com/libracoder/kiri)
 
 🎥 Visto en: [@soybrandux](https://www.instagram.com/reel/DgI54Ybqe0z/)
 
@@ -2730,7 +2866,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows 10 u 11.
 
-⭐ 10.6k · 🛠️ otro · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/RoutineMiku/apkstart)
+⭐ 11k · 🛠️ otro · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/RoutineMiku/apkstart)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/DgN6duKpubf/), [@gitrepo.es](https://www.instagram.com/reel/DgXP2vtP4HF/)
 
@@ -2744,7 +2880,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, macOS o Linux; GPU recomendada.
 
-⭐ 188.6k · ⌨️ CLI · 📄 MIT. · 🌐 [web](https://ollama.com) · 🐙 [GitHub](https://github.com/ollama/ollama)
+⭐ 188.8k · ⌨️ CLI · 📄 MIT. · 🌐 [web](https://ollama.com) · 🐙 [GitHub](https://github.com/ollama/ollama)
 
 🎥 Visto en: [@davidev.tech](https://www.instagram.com/reel/DgOn4mgt3IF/)
 
@@ -2758,7 +2894,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** navegador (versión hosteada) o Node.js con pnpm para correrlo vos; key de la plataforma de modelos.
 
-⭐ 7.3k · 🛠️ otro · 🌐 [web](https://openhiggsfield.ai) · 🐙 [GitHub](https://github.com/wide-trace/open-higgsfield)
+⭐ 7.5k · 🛠️ otro · 🌐 [web](https://openhiggsfield.ai) · 🐙 [GitHub](https://github.com/wide-trace/open-higgsfield)
 
 🎥 Visto en: [@santiremedio](https://www.instagram.com/reel/DgVV0p6gtWv/)
 
@@ -2786,7 +2922,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Docker y un servidor propio (o su versión en la nube).
 
-⭐ 61.7k · 🛠️ otro · 📄 AGPL-3.0 con partes comerciales · 🌐 [web](https://twenty.com) · 🐙 [GitHub](https://github.com/twentyhq/twenty)
+⭐ 61.8k · 🛠️ otro · 📄 AGPL-3.0 con partes comerciales · 🌐 [web](https://twenty.com) · 🐙 [GitHub](https://github.com/twentyhq/twenty)
 
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
@@ -2819,6 +2955,20 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 🎥 Visto en: [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/)
 
 </details>
+<details>
+<summary>📖 <b>toeverything/AFFiNE</b> — ficha completa</summary>
+
+**Qué hace:** Base de conocimiento abierta que junta documentos, pizarra infinita y tablas en un mismo espacio. Es local-first, permite colaborar en tiempo real y trae IA para pasar esquemas a diapositivas o artículos a mapas mentales.
+
+**Cómo se instala:** app de escritorio o self-host (ver README)
+
+**Requisitos:** App de escritorio, web o self-host.
+
+⭐ 81.5k · 🛠️ otro · 📄 propia (ver repo) · 🌐 [web](https://affine.pro) · 🐙 [GitHub](https://github.com/toeverything/AFFiNE)
+
+🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/Dgad0XHtqpx/)
+
+</details>
 
 <details>
 <summary><b>💡 1 tips de alternativas gratis</b></summary>
@@ -2843,14 +2993,15 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)** 🆕 | 41.5k | 🗂️ colección | Estudio de juegos en Claude Code: de una frase a un prototipo jugable en el navegador |
-| **[spytheeuclidean-a11y/knoxmap](https://github.com/spytheeuclidean-a11y/knoxmap)** 🆕 | 409 | 🛠️ otro | Mapas jugables de Project Zomboid desde cualquier lugar real (OpenStreetMap); referencia de generación procedural |
-| **[gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** 🆕 | 12.4k | 🗂️ colección | 79 skills de game dev para 12 motores (Godot, Unity, Unreal, Roblox, three.js, Phaser…) con un router que carga las justas según el motor y la tarea |
-| **[Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden)** 🆕 | 3.1k | 🛠️ otro | Mundo submarino entero hecho solo con código en WebGPU (un archivo de 97 kB): referencia para generar terreno, vegetación y sonido sin assets |
+| **[Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)** | 41.8k | 🗂️ colección | Estudio de juegos en Claude Code: de una frase a un prototipo jugable en el navegador |
+| **[spytheeuclidean-a11y/knoxmap](https://github.com/spytheeuclidean-a11y/knoxmap)** | 412 | 🛠️ otro | Mapas jugables de Project Zomboid desde cualquier lugar real (OpenStreetMap); referencia de generación procedural |
+| **[gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** | 12.8k | 🗂️ colección | 79 skills de game dev para 12 motores (Godot, Unity, Unreal, Roblox, three.js, Phaser…) con un router que carga las justas según el motor y la tarea |
+| **[Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden)** | 3.2k | 🛠️ otro | Mundo submarino entero hecho solo con código en WebGPU (un archivo de 97 kB): referencia para generar terreno, vegetación y sonido sin assets |
 | **[renpy/renpy](https://github.com/renpy/renpy)** | 7.1k | 🛠️ otro | Motor de novelas visuales: diálogos, decisiones, guardado y exportación a PC, Mac, Android y web; el más usado en juegos narrativos |
 | **[PWhiddy/PokemonRedExperiments](https://github.com/PWhiddy/PokemonRedExperiments)** 🆕 | 7.9k | 🛠️ otro | Una IA que aprende a jugar Pokémon Rojo con aprendizaje por refuerzo; referencia para diseñar recompensas |
-| **[jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)** | 415 | 🛠️ otro | Alternativa gratis a Spine: huesos, mallas con pesos, armado automático desde un PSD por capas y runtimes para Unity, Godot, Ren'Py, Phaser y más. Muy nuevo (oct-2026) |
-| **[iamgatz/Bone-2D](https://github.com/iamgatz/Bone-2D)** ⚠️ | 77 | 🛠️ otro | Editor de esqueletos 2D en el navegador, con mallas, IK y física, que guarda en formato Spine 4.3. Ojo: los runtimes oficiales de Spine piden licencia de Spine, así que sin pagar sirve para exportar GIF o sprite sheets |
+| **[jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)** | 434 | 🛠️ otro | Alternativa gratis a Spine: huesos, mallas con pesos, armado automático desde un PSD por capas y runtimes para Unity, Godot, Ren'Py, Phaser y más. Muy nuevo (oct-2026) |
+| **[iamgatz/Bone-2D](https://github.com/iamgatz/Bone-2D)** ⚠️ | 86 | 🛠️ otro | Editor de esqueletos 2D en el navegador, con mallas, IK y física, que guarda en formato Spine 4.3. Ojo: los runtimes oficiales de Spine piden licencia de Spine, así que sin pagar sirve para exportar GIF o sprite sheets |
+| **[cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything)** 🆕 | 2.3k | 🔌 MCP | El agente busca, arregla o crea un mod co-op para un juego de un jugador, con conexión por Steam |
 
 <details>
 <summary>📖 <b>Donchitos/Claude-Code-Game-Studios</b> — ficha completa</summary>
@@ -2861,7 +3012,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Claude Code y Bash (en Windows, Git for Windows).
 
-⭐ 41.5k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/Donchitos/Claude-Code-Game-Studios)
+⭐ 41.8k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/Donchitos/Claude-Code-Game-Studios)
 
 🎥 Visto en: [@gitrepo.es](https://www.instagram.com/reel/Df67F0rAplI/), [@luatech.ia](https://www.instagram.com/reel/DfcOvgtFfn7/), [@quadstar.ai](https://www.instagram.com/reel/DgQKsGxCa39/), [@marketingaagency](https://www.instagram.com/reel/DgS2XIeBDh_/)
 
@@ -2875,7 +3026,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Project Zomboid Build 42.
 
-⭐ 409 · 🛠️ otro · 🐙 [GitHub](https://github.com/spytheeuclidean-a11y/knoxmap)
+⭐ 412 · 🛠️ otro · 🐙 [GitHub](https://github.com/spytheeuclidean-a11y/knoxmap)
 
 🎥 Visto en: [@luis.gamingg](https://www.instagram.com/reel/DfYWF1Ixob3/)
 
@@ -2889,7 +3040,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un agente que lea skills; el motor que uses.
 
-⭐ 12.4k · 🗂️ colección · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+⭐ 12.8k · 🗂️ colección · 📄 Apache-2.0 · 🐙 [GitHub](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
 
 🎥 Visto en: [@tivadarsimonai](https://www.instagram.com/reel/Df1xnHIDmT5/)
 
@@ -2903,7 +3054,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Chrome o Edge en una computadora (necesita WebGPU).
 
-⭐ 3.1k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/Noniv/abyssal-garden)
+⭐ 3.2k · 🛠️ otro · 📄 MIT · 🐙 [GitHub](https://github.com/Noniv/abyssal-garden)
 
 🎥 Visto en: [@motionreel.dev](https://www.instagram.com/reel/DgISEs0CQtX/)
 
@@ -2943,7 +3094,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Windows, macOS o Linux.
 
-⭐ 415 · 🛠️ otro · 📄 Apache-2.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/jaisurya-dev-art/rigby2d)
+⭐ 434 · 🛠️ otro · 📄 Apache-2.0. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/jaisurya-dev-art/rigby2d)
 
 </details>
 <details>
@@ -2955,7 +3106,21 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** un navegador.
 
-⭐ 77 · 🛠️ otro · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/iamgatz/Bone-2D)
+⭐ 86 · 🛠️ otro · 📄 MIT. · 🌐 [web](—) · 🐙 [GitHub](https://github.com/iamgatz/Bone-2D)
+
+</details>
+<details>
+<summary>📖 <b>cranebeaker/coop-anything</b> — ficha completa</summary>
+
+**Qué hace:** Playbook y servidor MCP para que el agente agregue modo cooperativo online a juegos de un jugador. Busca un mod co-op existente, lo revive si está abandonado o arranca uno nuevo; los amigos se conectan por el relay de Steam, sin IP ni abrir puertos.
+
+**Cómo se instala:** `claude mcp add coop-anything -- python <clone>/tools/mcp/coop_mcp.py`
+
+**Requisitos:** Claude Code u otro agente con MCP, Python y el juego instalado.
+
+⭐ 2.3k · 🔌 MCP · 📄 MIT · 🌐 [web](https://coopanything.app) · 🐙 [GitHub](https://github.com/cranebeaker/coop-anything)
+
+🎥 Visto en: [@fran_carosia](https://www.instagram.com/reel/DgX_5HczTQb/)
 
 </details>
 
@@ -2979,14 +3144,14 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 | Repo | ⭐ | Tipo | Para qué sirve |
 |---|:-:|---|---|
-| **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** 🆕 | 3.4k | 🗂️ colección | Flujos profesionales de Blender 5.3 como skills: modelado, UVs, PBR, rigging, animación |
-| **[Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks)** 🆕 | 1.4k | 📚 librería | Partículas y VFX para three.js |
-| **[pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing)** 🆕 | 1.9k | 📚 librería | Bloom, profundidad de campo y look de film en react-three-fiber |
-| **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** 🆕 | 5.4k | 🗂️ colección | 94 skills de Blender con un director que planifica y lleva el pedido del modelado a la exportación al motor de juego, vía MCP |
-| **[Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)** 🆕 | 15.6k | 📚 librería | Assets 3D de alta resolución a partir de una imagen o un texto; sirve para poblar un juego |
-| **[Tencent-Hunyuan/Hunyuan3D-WorldClaw](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw)** ⚠️ 🆕 | 1.5k | 🛠️ otro | Mundo 3D entero desde un prompt, con cada objeto como asset editable; por ahora solo paper, sin código |
-| **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)** 🆕 | 4.6k | 🧩 skill | Conocimiento actual de three.js para Claude (escenas, luces, cámaras, partículas, GLTF) para que el código corra en la versión que instalaste |
-| **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** 🆕 | 36.4k | 🔌 MCP | Claude maneja Blender y arma escenas 3D a pedido (antes «blender-mcp») |
+| **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** | 4.2k | 🗂️ colección | Flujos profesionales de Blender 5.3 como skills: modelado, UVs, PBR, rigging, animación |
+| **[Alchemist0823/three.quarks](https://github.com/Alchemist0823/three.quarks)** | 1.4k | 📚 librería | Partículas y VFX para three.js |
+| **[pmndrs/react-postprocessing](https://github.com/pmndrs/react-postprocessing)** | 1.9k | 📚 librería | Bloom, profundidad de campo y look de film en react-three-fiber |
+| **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** | 5.7k | 🗂️ colección | 94 skills de Blender con un director que planifica y lleva el pedido del modelado a la exportación al motor de juego, vía MCP |
+| **[Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2)** | 15.6k | 📚 librería | Assets 3D de alta resolución a partir de una imagen o un texto; sirve para poblar un juego |
+| **[Tencent-Hunyuan/Hunyuan3D-WorldClaw](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw)** ⚠️ | 1.5k | 🛠️ otro | Mundo 3D entero desde un prompt, con cada objeto como asset editable; por ahora solo paper, sin código |
+| **[CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)** 🆕 | 4.7k | 🧩 skill | Conocimiento actual de three.js para Claude (escenas, luces, cámaras, partículas, GLTF) para que el código corra en la versión que instalaste |
+| **[ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)** 🆕 | 36.7k | 🔌 MCP | Claude maneja Blender y arma escenas 3D a pedido (antes «blender-mcp») |
 
 <details>
 <summary>📖 <b>EL4CTEO/blender-skills</b> — ficha completa</summary>
@@ -2997,7 +3162,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Blender y un agente que lea skills (Claude Code, Codex, Gemini CLI, Cursor).
 
-⭐ 3.4k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/EL4CTEO/blender-skills)
+⭐ 4.2k · 🗂️ colección · 📄 MIT · 🐙 [GitHub](https://github.com/EL4CTEO/blender-skills)
 
 🎥 Visto en: [@mihad.builds](https://www.instagram.com/reel/Df-cDj_DFDc/)
 
@@ -3039,7 +3204,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Blender abierto con el addon MCP; un agente que lea skills.
 
-⭐ 5.4k · 🗂️ colección · 📄 MIT · 🌐 [web](https://blender-skills.vercel.app) · 🐙 [GitHub](https://github.com/arjun988/blender-skills)
+⭐ 5.7k · 🗂️ colección · 📄 MIT · 🌐 [web](https://blender-skills.vercel.app) · 🐙 [GitHub](https://github.com/arjun988/blender-skills)
 
 🎥 Visto en: [@aldopaucaria](https://www.instagram.com/reel/Df8RBPgjvTt/)
 
@@ -3081,7 +3246,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** `npx skills add cloudai-x/threejs-skills`.
 
-⭐ 4.6k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CloudAI-X/threejs-skills)
+⭐ 4.7k · 🧩 skill · 📄 MIT · 🐙 [GitHub](https://github.com/CloudAI-X/threejs-skills)
 
 🎥 Visto en: [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/)
 
@@ -3095,7 +3260,7 @@ Cada semana aparecen en reels y videos decenas de «el repo que cambia todo». C
 
 **Requisitos:** Blender y uv. `uvx mcp-for-blender setup` instala el addon y configura Claude Desktop, Claude Code, Codex, Cursor y otros clientes.
 
-⭐ 36.4k · 🔌 MCP · 📄 GPL-3.0 · 🌐 [web](https://www.mcp-for-blender.com/) · 🐙 [GitHub](https://github.com/ahujasid/mcp-for-blender)
+⭐ 36.7k · 🔌 MCP · 📄 GPL-3.0 · 🌐 [web](https://www.mcp-for-blender.com/) · 🐙 [GitHub](https://github.com/ahujasid/mcp-for-blender)
 
 🎥 Visto en: [@crowmotion.ai](https://www.instagram.com/reel/DgTfut-T7oD/)
 
@@ -3150,7 +3315,7 @@ flowchart LR
 
 ## 🎥 Fuentes
 
-Gracias a quienes los mostraron primero: [@gitrepo.es](https://www.instagram.com/gitrepo.es/) <sub>×12</sub> · [@santiremedio](https://www.instagram.com/santiremedio/) <sub>×8</sub> · [@marketingaagency](https://www.instagram.com/marketingaagency/) <sub>×5</sub> · [@aldopaucaria](https://www.instagram.com/aldopaucaria/) <sub>×4</sub> · [@javiniguezoficial](https://www.instagram.com/javiniguezoficial/) <sub>×4</sub> · [@_mati.alvez](https://www.instagram.com/_mati.alvez/) <sub>×3</sub> · [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/) <sub>×2</sub> · [@antonspain_ia](https://www.instagram.com/antonspain_ia/) <sub>×2</sub> · [@carlosai_](https://www.instagram.com/carlosai_/) <sub>×2</sub> · [@francisco__miranda](https://www.instagram.com/francisco__miranda/) <sub>×2</sub> · [Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/) <sub>×2</sub> · [@jamessotovalle](https://www.instagram.com/jamessotovalle/) <sub>×2</sub> · [@midu.dev](https://www.instagram.com/midu.dev/) <sub>×2</sub> · [@orbit.builders](https://www.instagram.com/orbit.builders/) <sub>×2</sub> · [@theneuraldrop](https://www.instagram.com/theneuraldrop/) <sub>×2</sub> · [@acr_ccc](https://www.instagram.com/acr_ccc/) · [@adriaestevez.ai](https://www.instagram.com/adriaestevez.ai/) · [@agustin.ruppel](https://www.instagram.com/agustin.ruppel/) · [@ai.lution](https://www.instagram.com/ai.lution/) · [@aimortal.ig](https://www.instagram.com/aimortal.ig/) · [@alexmcarrera](https://www.instagram.com/alexmcarrera/) · [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/) · [@andres.rodev](https://www.instagram.com/andres.rodev/) · [@bencorde](https://www.instagram.com/bencorde/) · [@capazeroo](https://www.instagram.com/capazeroo/) · [▶ Claude Code Edits Your Videos Now — video-use (17.5K⭐ Git…](https://www.youtube.com/watch?v=TkjEZEA84Go) · [@codigollamingo](https://www.instagram.com/codigollamingo/) · [@cookin.code](https://www.instagram.com/cookin.code/) · [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/) · [@cromeda.studio](https://www.instagram.com/cromeda.studio/) · [@crowmotion.ai](https://www.instagram.com/crowmotion.ai/) · [@danielsan_avila](https://www.instagram.com/danielsan_avila/) · [@davidev.tech](https://www.instagram.com/davidev.tech/) · [@duncanrogoff](https://www.instagram.com/duncanrogoff/) · [Falconi](https://www.instagram.com/reel/Dfzx3AGjZFA/) · [@frames.explains](https://www.instagram.com/frames.explains/) · [@gentlemanprogramming](https://www.instagram.com/gentlemanprogramming/) · [@git.loco](https://www.instagram.com/git.loco/) · [@iaconangel](https://www.instagram.com/iaconangel/) · [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/) · [@isa_marcial](https://www.instagram.com/isa_marcial/) · [@jamesoceb](https://www.instagram.com/jamesoceb/) · [@joseaitomatik](https://www.instagram.com/joseaitomatik/) · [@kspmn](https://www.instagram.com/kspmn/) · [@leodeverasoficial](https://www.instagram.com/leodeverasoficial/) · [@luatech.ia](https://www.instagram.com/luatech.ia/) · [@lucasns.ia](https://www.instagram.com/lucasns.ia/) · [@luis.gamingg](https://www.instagram.com/luis.gamingg/) · [@lynxstudiosbcn](https://www.instagram.com/lynxstudiosbcn/) · [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/) · [@marcosdiaz.es](https://www.instagram.com/marcosdiaz.es/) · [@maximobrunosen6](https://www.instagram.com/maximobrunosen6/) · [@maxjohnscn](https://www.instagram.com/maxjohnscn/) · [@mihad.builds](https://www.instagram.com/mihad.builds/) · [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/) · [@modelboxsi](https://www.instagram.com/modelboxsi/) · [@motionreel.dev](https://www.instagram.com/motionreel.dev/) · [@mr.eflow](https://www.instagram.com/mr.eflow/) · [@nacho.mirandap](https://www.instagram.com/nacho.mirandap/) · [@nicoespinola.ai](https://www.instagram.com/nicoespinola.ai/) · [@ninodirector](https://www.instagram.com/ninodirector/) · [@nocode.serch](https://www.instagram.com/nocode.serch/) · [@noisy.ia](https://www.instagram.com/noisy.ia/) · [@noticiasde.ia](https://www.instagram.com/noticiasde.ia/) · [@nycolabs](https://www.instagram.com/nycolabs/) · [@nzstudio__._](https://www.instagram.com/nzstudio__._/) · [@ojitodigital](https://www.instagram.com/ojitodigital/) · [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM) · [@oscarboix.ia](https://www.instagram.com/oscarboix.ia/) · [@paidbyfacu](https://www.instagram.com/paidbyfacu/) · [@pietrodrame.ai](https://www.instagram.com/pietrodrame.ai/) · [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA) · [@promptenespanol](https://www.instagram.com/promptenespanol/) · [@quadstar.ai](https://www.instagram.com/quadstar.ai/) · [@ramonibarra.k](https://www.instagram.com/ramonibarra.k/) · [@relyviews](https://www.instagram.com/relyviews/) · [@reporadar.ig](https://www.instagram.com/reporadar.ig/) · [@rmfoundersia](https://www.instagram.com/rmfoundersia/) · [@rogelioserrano.ai](https://www.instagram.com/rogelioserrano.ai/) · [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/) · [@sergivalencia.ai](https://www.instagram.com/sergivalencia.ai/) · [@silvesttre.ai](https://www.instagram.com/silvesttre.ai/) · [@skool_com](https://www.instagram.com/skool_com/) · [@soybrandux](https://www.instagram.com/soybrandux/) · [@stj.taneja](https://www.instagram.com/stj.taneja/) · [@tecnologiadescubierta](https://www.instagram.com/tecnologiadescubierta/) · [@tiberiu.ai](https://www.instagram.com/tiberiu.ai/) · [@tinrovicai](https://www.instagram.com/tinrovicai/) · [@tivadarsimonai](https://www.instagram.com/tivadarsimonai/) · [@tobi.tecnologia](https://www.instagram.com/tobi.tecnologia/) · [@tonyshev.es](https://www.instagram.com/tonyshev.es/) · [@ux.jonathan](https://www.instagram.com/ux.jonathan/) · [@visualizemy_](https://www.instagram.com/visualizemy_/) · [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/) · [@xabatz](https://www.instagram.com/xabatz/) · [@yeffduran](https://www.instagram.com/yeffduran/)
+Gracias a quienes los mostraron primero: [@gitrepo.es](https://www.instagram.com/gitrepo.es/) <sub>×13</sub> · [@santiremedio](https://www.instagram.com/santiremedio/) <sub>×8</sub> · [@marketingaagency](https://www.instagram.com/marketingaagency/) <sub>×5</sub> · [@aldopaucaria](https://www.instagram.com/aldopaucaria/) <sub>×4</sub> · [@javiniguezoficial](https://www.instagram.com/javiniguezoficial/) <sub>×4</sub> · [@_mati.alvez](https://www.instagram.com/_mati.alvez/) <sub>×3</sub> · [@antonspain_ia](https://www.instagram.com/antonspain_ia/) <sub>×3</sub> · [Aashish Pahwa](https://www.instagram.com/reel/DfZZX4PExF5/) <sub>×2</sub> · [@adriaestevez.ai](https://www.instagram.com/adriaestevez.ai/) <sub>×2</sub> · [@carlosai_](https://www.instagram.com/carlosai_/) <sub>×2</sub> · [@francisco__miranda](https://www.instagram.com/francisco__miranda/) <sub>×2</sub> · [Github Projects](https://www.instagram.com/reel/DfoioTRhRTr/) <sub>×2</sub> · [@jamessotovalle](https://www.instagram.com/jamessotovalle/) <sub>×2</sub> · [@midu.dev](https://www.instagram.com/midu.dev/) <sub>×2</sub> · [@orbit.builders](https://www.instagram.com/orbit.builders/) <sub>×2</sub> · [@reporadar.ig](https://www.instagram.com/reporadar.ig/) <sub>×2</sub> · [@theneuraldrop](https://www.instagram.com/theneuraldrop/) <sub>×2</sub> · [@acr_ccc](https://www.instagram.com/acr_ccc/) · [@agustin.ruppel](https://www.instagram.com/agustin.ruppel/) · [@ai.lution](https://www.instagram.com/ai.lution/) · [@aimortal.ig](https://www.instagram.com/aimortal.ig/) · [@al.ghaili.ai](https://www.instagram.com/al.ghaili.ai/) · [@alexmcarrera](https://www.instagram.com/alexmcarrera/) · [Altin Morina](https://www.instagram.com/reel/DfrsUrYiPFW/) · [@andres.rodev](https://www.instagram.com/andres.rodev/) · [@bencorde](https://www.instagram.com/bencorde/) · [@capazeroo](https://www.instagram.com/capazeroo/) · [@charlieautomates](https://www.instagram.com/charlieautomates/) · [▶ Claude Code Edits Your Videos Now — video-use (17.5K⭐ Git…](https://www.youtube.com/watch?v=TkjEZEA84Go) · [@codigollamingo](https://www.instagram.com/codigollamingo/) · [@cookin.code](https://www.instagram.com/cookin.code/) · [Cristian](https://www.instagram.com/reel/DgE57NGE3L5/) · [@cromeda.studio](https://www.instagram.com/cromeda.studio/) · [@crowmotion.ai](https://www.instagram.com/crowmotion.ai/) · [@danielsan_avila](https://www.instagram.com/danielsan_avila/) · [@davidev.tech](https://www.instagram.com/davidev.tech/) · [@duncanrogoff](https://www.instagram.com/duncanrogoff/) · [Falconi](https://www.instagram.com/reel/Dfzx3AGjZFA/) · [@floothq](https://www.instagram.com/floothq/) · [@frames.explains](https://www.instagram.com/frames.explains/) · [@fran_carosia](https://www.instagram.com/fran_carosia/) · [@gentlemanprogramming](https://www.instagram.com/gentlemanprogramming/) · [@git.loco](https://www.instagram.com/git.loco/) · [@github.wizard](https://www.instagram.com/github.wizard/) · [@guillemv.ia](https://www.instagram.com/guillemv.ia/) · [@hugocamacho.ai](https://www.instagram.com/hugocamacho.ai/) · [@iaconangel](https://www.instagram.com/iaconangel/) · [Ignacio Rodriguez](https://www.instagram.com/reel/Df2BpVhFlK2/) · [@isa_marcial](https://www.instagram.com/isa_marcial/) · [@jamesoceb](https://www.instagram.com/jamesoceb/) · [@joseaitomatik](https://www.instagram.com/joseaitomatik/) · [@kspmn](https://www.instagram.com/kspmn/) · [@leodeverasoficial](https://www.instagram.com/leodeverasoficial/) · [@luatech.ia](https://www.instagram.com/luatech.ia/) · [@lucasns.ia](https://www.instagram.com/lucasns.ia/) · [@luis.gamingg](https://www.instagram.com/luis.gamingg/) · [@lynxstudiosbcn](https://www.instagram.com/lynxstudiosbcn/) · [Madiyar Begenov](https://www.instagram.com/reel/DgAH1s2DREU/) · [@marcosdiaz.es](https://www.instagram.com/marcosdiaz.es/) · [@maximobrunosen6](https://www.instagram.com/maximobrunosen6/) · [@maxjohnscn](https://www.instagram.com/maxjohnscn/) · [@mihad.builds](https://www.instagram.com/mihad.builds/) · [Miss Dani AI](https://www.instagram.com/reel/Df-yWMimVsx/) · [@modelboxsi](https://www.instagram.com/modelboxsi/) · [@motionreel.dev](https://www.instagram.com/motionreel.dev/) · [@mr.eflow](https://www.instagram.com/mr.eflow/) · [@nacho.mirandap](https://www.instagram.com/nacho.mirandap/) · [@nicoespinola.ai](https://www.instagram.com/nicoespinola.ai/) · [@ninodirector](https://www.instagram.com/ninodirector/) · [@nocode.serch](https://www.instagram.com/nocode.serch/) · [@noisy.ia](https://www.instagram.com/noisy.ia/) · [@noticiasde.ia](https://www.instagram.com/noticiasde.ia/) · [@nycolabs](https://www.instagram.com/nycolabs/) · [@nzstudio__._](https://www.instagram.com/nzstudio__._/) · [@ojitodigital](https://www.instagram.com/ojitodigital/) · [▶ Orca: la app open source que une TODOS tus agentes de IA …](https://www.youtube.com/watch?v=ze7AgvWfRwM) · [@oscarboix.ia](https://www.instagram.com/oscarboix.ia/) · [@paidbyfacu](https://www.instagram.com/paidbyfacu/) · [@pietrodrame.ai](https://www.instagram.com/pietrodrame.ai/) · [▶ Probando Orca ADE: Cómo programar con MÚLTIPLES Agentes d…](https://www.youtube.com/watch?v=KbOKUlUd9mA) · [@promptenespanol](https://www.instagram.com/promptenespanol/) · [@quadstar.ai](https://www.instagram.com/quadstar.ai/) · [@ramonibarra.k](https://www.instagram.com/ramonibarra.k/) · [@relyviews](https://www.instagram.com/relyviews/) · [@rmfoundersia](https://www.instagram.com/rmfoundersia/) · [@rogelioserrano.ai](https://www.instagram.com/rogelioserrano.ai/) · [Sergi](https://www.instagram.com/reel/DgSFt1qDXhg/) · [@sergivalencia.ai](https://www.instagram.com/sergivalencia.ai/) · [@silvesttre.ai](https://www.instagram.com/silvesttre.ai/) · [@skool_com](https://www.instagram.com/skool_com/) · [@soybrandux](https://www.instagram.com/soybrandux/) · [@srjavi.stark](https://www.instagram.com/srjavi.stark/) · [@stj.taneja](https://www.instagram.com/stj.taneja/) · [@tecnologiadescubierta](https://www.instagram.com/tecnologiadescubierta/) · [@tiberiu.ai](https://www.instagram.com/tiberiu.ai/) · [@tinrovicai](https://www.instagram.com/tinrovicai/) · [@tivadarsimonai](https://www.instagram.com/tivadarsimonai/) · [@tobi.tecnologia](https://www.instagram.com/tobi.tecnologia/) · [@tonyshev.es](https://www.instagram.com/tonyshev.es/) · [@ux.jonathan](https://www.instagram.com/ux.jonathan/) · [@visualizemy_](https://www.instagram.com/visualizemy_/) · [Volkan Erdogan](https://www.instagram.com/reel/DgDFRgujJJ0/) · [@xabatz](https://www.instagram.com/xabatz/) · [@yeffduran](https://www.instagram.com/yeffduran/)
 
 <p align="center"><img src="assets/divisor.svg" width="100%"></p>
 
